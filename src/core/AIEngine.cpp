@@ -3,6 +3,7 @@
 #include "OpeningBook.h"
 #include "LightFeatures.h"
 #include "StylePreference.h"
+#include "StylePolicy.h"
 #include <algorithm>
 #include <climits>
 #include <cstring>
@@ -34,6 +35,7 @@ void AIEngine::RememberOpeningFamily(int family) {
 
 AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<bool>* cancellation) {
     m_cancellation = cancellation;
+    StylePolicy::Current(); // 在限时搜索前一次性加载可选小模型。
     if (board.IsGameOver() || (cancellation && cancellation->load()))
         return ToPublicMove(ChessMove{});
     ChessBoard working(board);
@@ -111,8 +113,9 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
                     for (const auto& tested : completedSafeMoves)
                         if (IsSameMove(move, tested)) safe = true;
                     if (!safe) continue;
-                    const int weight = family == lastOpeningFamily.load() ?
+                    int weight = family == lastOpeningFamily.load() ?
                         (std::max)(1, OpeningBook::Weight(family) / 8) : OpeningBook::Weight(family);
+                    weight = StylePolicy::Weight(board, move, weight);
                     choices.push_back({family, move, weight}); total += weight;
                     break;
                 }
@@ -171,7 +174,8 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
             if (move.fromX == m_planMove.toX && move.fromY == m_planMove.toY) {
                 weight = move.toX == m_planMove.fromX && move.toY == m_planMove.fromY ? 1 : 6;
             }
-            weight += StylePreference::Bonus(board, move);
+            weight = StylePolicy::Current().active ? StylePolicy::Weight(board, move, weight) :
+                weight + StylePreference::Bonus(board, move);
             weights.push_back(weight); total += weight;
         }
         static thread_local std::mt19937 random(std::random_device{}());
