@@ -1,0 +1,87 @@
+{
+  "schema": "xiangqi-recent-source-index-v1",
+  "checked_date": "2026-12-02",
+  "player": "王天一",
+  "purpose": "近期棋谱来源与准入审查；不是已收录的训练棋谱",
+  "latest_candidate_game_date": "2024-04-06",
+  "latest_accepted_training_date": "2013-04-17",
+  "new_training_started": false,
+  "publication_scope": "仅公开来源链接、事实性日期线索和审查状态，不镜像网页、评注、视频或着法合集",
+  "candidates": [
+    {
+      "id": "2024-04-06-hu-chengrong-wang-tianyi",
+      "reported_game_date": "2024-04-06",
+      "event": "2024年安徽无为公益擂台赛",
+      "red": "胡成荣",
+      "black": "王天一",
+      "sources": [
+        "https://www.dpxq.com/hldcg/share/chess_大师对局/按棋手姓名/王天一/全部对局/",
+        "https://www.xqipu.com/qipu/a815f41a-9563-44a7-84a9-dee6729440ca"
+      ],
+      "date_evidence": "东萍公开搜索索引列出该日期；象棋谱另有同名76步记录。尚未取得并验证完整原谱及赛事日期证明。",
+      "event_type": "公益擂台，不直接当作标准慢棋比赛",
+      "access_status": "东萍完整页面要求登录；未绕过访问限制",
+      "rights_status": "未确认训练及GitHub再分发许可",
+      "move_validation": "未运行",
+      "training_admitted": false
+    },
+    {
+      "id": "2024-01-11-lvqin-wang-series",
+      "reported_game_date": "2024-01-11",
+      "event": "吕钦、于幼华与王天一三番棋约战",
+      "sources": [
+        "https://www.xiangqiqipu.com/Article/View-39597.html",
+        "https://www.xiangqiqipu.com/Category/View-39598.html",
+        "https://www.xiangqiqipu.com/Category/List-124-222.html",
+        "https://www.youtube.com/watch?v=eMuUcRmDYJo"
+      ],
+      "date_evidence": "赛前公告与当日直播说明均标为1月11日；棋谱文章发表于1月12日，不能把文章发布日期当比赛日期。",
+      "event_type": "20分钟加5秒、含多人联手的约战，需与一对一标准慢棋分组",
+      "access_status": "部分页面可公开读取",
+      "rights_status": "网站要求事先书面授权；直播说明另有禁止未经许可转载的声明",
+      "rights_url": "https://xiangqiqipu.com/article/page/statement",
+      "move_validation": "未运行",
+      "training_admitted": false
+    },
+    {
+      "id": "2023-05-07-national-final",
+      "reported_game_date": "2023-05-07",
+      "event": "全国个人赛王天一对孟辰",
+      "sources": [
+        "https://sachess.com/zh-cn/xiangqi-players/wang-tianyi/",
+        "https://www.gdchess.com/Article/List.asp?ID=17510"
+      ],
+      "date_evidence": "棋手档案有2023-05-07对局，广象网有赛事报道；尚未完成全谱与独立日期交叉核验",
+      "rights_status": "赛事报道或公开回放不自动等于数据再分发授权",
+      "move_validation": "未运行",
+      "training_admitted": false
+    }
+  ],
+  "repositories_checked": [
+    {
+      "source": "https://github.com/chasoft/community-xiangqi-games-database",
+      "finding": "README欢迎fork和贡献，但未发现明确的训练与再分发许可；不能当作MIT数据集",
+      "training_admitted": false
+    },
+    {
+      "source": "https://github.com/CGLemon/chinese-chess-PGN",
+      "finding": "有棋谱下载入口，但未确认数据许可，不因GitHub公开即视为自由再分发",
+      "training_admitted": false
+    },
+    {
+      "source": "https://github.com/jxsword/qp-corpus",
+      "finding": "汇集其他来源，README要求看各上游许可，不能替代原始授权",
+      "training_admitted": false
+    }
+  ],
+  "rejected_as_wrong_data_type": [
+    {
+      "source": "https://huggingface.co/datasets/ysong18/xiangqi-dataset",
+      "reason": "数据卡说明来自Pikafish/px0轨迹，不是王天一本人比赛，不能冒作其棋风标签"
+    },
+    {
+      "source": "https://huggingface.co/datasets/ElectronicSlams/eslams-xiangqi-archive",
+      "reason": "数据卡明确为引用索引与脚本回放示例，没有本人历史比赛着法，不能用于补齐此任务"
+    }
+  ]
+}
