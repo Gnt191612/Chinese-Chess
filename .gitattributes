@@ -9,4 +9,6 @@
 *.vcxproj text eol=crlf
 *.vcxproj.filters text eol=crlf
 *.bat text eol=crlf
+research/wang-tianyi/ccpd-368a47a/*.pgn -text
+research/wang-tianyi/ccpd-368a47a/CCPD-* -text
 
