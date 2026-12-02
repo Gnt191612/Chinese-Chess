@@ -3,12 +3,12 @@
   #error 请指定当前源码构建的GameExe
 #endif
 #ifndef StyleRoot
-  #define StyleRoot "..\..\research\wang-tianyi\policy-v2"
+  #define StyleRoot "..\..\research\wang-tianyi\policy-v3\deployment"
 #endif
 [Setup]
 AppId={{6F2C6581-A34E-487C-8692-AF5A332CD3A1}
 AppName=中国象棋-王天一历史棋风实验
-AppVersion=0.2.0-style-experiment
+AppVersion=0.3.0-style-experiment
 AppPublisher=Gnt191612
 DefaultDirName={localappdata}\Programs\ChineseChessStyle
 DefaultGroupName=中国象棋-棋风实验

@@ -30,6 +30,9 @@ int main(int argc, char**) {
     assert(!StylePolicy::Load(file).active);
     const auto extended = StylePolicy::Load(L"research/wang-tianyi/policy-v2/style.xqpolicy");
     assert(extended.active && extended.contextual);
+    const auto recent = StylePolicy::Load(L"research/wang-tianyi/policy-v3/style.xqpolicy");
+    const auto deployment = StylePolicy::Load(L"research/wang-tianyi/policy-v3/deployment/style.xqpolicy");
+    assert(recent.active && recent.contextual && deployment.active && deployment.contextual);
     StyleContext::Grid geometry;
     geometry.fill(-1);
     geometry[4*9+4] = PIECE_R_HORSE;

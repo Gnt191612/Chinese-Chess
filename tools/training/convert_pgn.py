@@ -127,7 +127,7 @@ def convert(path, probe):
                         'fen': fen, 'human_move': move, 'split': split,
                         'features': features, 'base_score_red': base,
                         'source_file': path.name, 'source_sha256': game_id,
-                        'source_license': 'CC-BY-4.0', 'feature_schema': 'XQEV1'})
+                        'source_license': tags.get('SourceLicense', 'CC-BY-4.0'), 'feature_schema': 'XQEV1'})
         fen = apply(fen, move)
     return records
 

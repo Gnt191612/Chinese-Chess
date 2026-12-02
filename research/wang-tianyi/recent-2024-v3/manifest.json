@@ -1,0 +1,1974 @@
+{
+  "player": "王天一",
+  "games": [
+    {
+      "file": "734d8f633f7d7d952aba195394eb98a3a4fe89b3c7a0bd7586c4b20a5a96506d.pgn",
+      "date": "2004-11-25",
+      "side": "w",
+      "sequence_sha256": "ddec18e1e85a02d53d35b9b07d69bf19f790536d4ac17f3a993b865d98ec6b91",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/中炮局/00003188.pgn",
+        "sha256": "734d8f633f7d7d952aba195394eb98a3a4fe89b3c7a0bd7586c4b20a5a96506d",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2004年第13屆亞洲象棋錦標賽少年個人組第 7 輪 中國 王天一 勝 菲律賓 蔡培青 中炮過河車七路馬對屏風馬兩頭蛇",
+          "Round": "",
+          "Date": "20041125",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "蔡培青",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "C21",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.01140523947105387,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "b5b56b91a1ae1a5dcfc11dc8e13fe4146cc631504f0bf537817e140cb9585f83.pgn",
+      "date": "2006-07-22",
+      "side": "b",
+      "sequence_sha256": "3c90fdc6c31e1afd7dce8e3152eb3af6328520eb2f16c47222fa3985c6680a29",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/起傌局/00000249.pgn",
+        "sha256": "b5b56b91a1ae1a5dcfc11dc8e13fe4146cc631504f0bf537817e140cb9585f83",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2006年南開杯京津冀中國象棋對抗賽 天津 韓大勇 負 北京 王天一",
+          "Round": "",
+          "Date": "2006-07-22",
+          "Site": "",
+          "Red": "天津 韓大勇",
+          "RedTeam": "",
+          "Black": "北京 王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "A40",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.016712513002007236,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "32e51b9d27dbd364b3fb9d0a10f222b376bf214759633bed1c4b0306d63e4507.pgn",
+      "date": "2009-06-20",
+      "side": "b",
+      "sequence_sha256": "1b1906ca7b2dc853edef33ac1d44c217569ca43185bb62d2a0baf283f588a849",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001622.pgn",
+        "sha256": "32e51b9d27dbd364b3fb9d0a10f222b376bf214759633bed1c4b0306d63e4507",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R1 王斌(先和)王天一 中炮對屏風馬雙炮過河",
+          "Round": "",
+          "Date": "20-6-2009",
+          "Site": "",
+          "Red": "王斌",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C04",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03276085557398469,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "cf23a5343dff406efe009dda257fa65f2da75b779b644786aa63f4685065eda6.pgn",
+      "date": "2009-06-21",
+      "side": "w",
+      "sequence_sha256": "725fef0aa99d437f387520f8870369019907fa823795f0db1b2455d29c1dbc41",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001807.pgn",
+        "sha256": "cf23a5343dff406efe009dda257fa65f2da75b779b644786aa63f4685065eda6",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R2 王天一(先勝)陳富傑 對兵局",
+          "Round": "",
+          "Date": "21-6-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "陳富傑",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E46",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.032781586347516385,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "94db2acd2fcf1c472d8b669923238973eb1f37e7b7f82ab5e3a17b3103175c0e.pgn",
+      "date": "2009-06-23",
+      "side": "w",
+      "sequence_sha256": "2cf9159b26b502bd5ff0ca5cc0cb3ebfa93f31abd1a4a30a3229db7673e0ff95",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001863.pgn",
+        "sha256": "94db2acd2fcf1c472d8b669923238973eb1f37e7b7f82ab5e3a17b3103175c0e",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R4 王天一(先和)程吉俊 上象對還中炮",
+          "Round": "",
+          "Date": "23-6-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "程吉俊",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A27",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03282308725761967,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "67f87f4163e7285355780bb3e20dcf5f153fb255ed5e414c950480a5a29dba4a.pgn",
+      "date": "2009-07-01",
+      "side": "b",
+      "sequence_sha256": "9196820ef61396c9e7dd1198af9c2be8bf73471fa5865caa768fe4e8b5f4cc2c",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001884.pgn",
+        "sha256": "67f87f4163e7285355780bb3e20dcf5f153fb255ed5e414c950480a5a29dba4a",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R5 莊玉庭(先和)王天一 仙人指路",
+          "Round": "",
+          "Date": "1-7-2009",
+          "Site": "",
+          "Red": "莊玉庭",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E04",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03298961695779559,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "9628bd1f4794fabb55de63aa139c97dd96389999bef15482b94a7d9a05f968f8.pgn",
+      "date": "2009-07-08",
+      "side": "w",
+      "sequence_sha256": "610cd2486696bcb99c18102ce0b4ff4e9022a5754a28666d8525e65340df5fde",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001909.pgn",
+        "sha256": "9628bd1f4794fabb55de63aa139c97dd96389999bef15482b94a7d9a05f968f8",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R6 王天一(先勝)孫勇徵 中炮局",
+          "Round": "",
+          "Date": "8-7-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "孫勇徵",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "C99",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03313602337903976,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "a80a298116c69b466e73d35ba14db99e919c3f20aea3711e6ed71dd072d2b0ac.pgn",
+      "date": "2009-07-22",
+      "side": "w",
+      "sequence_sha256": "e7a561f212fb43d12016c34f08ac9cd245a859afc1e8407b93bdae689206619f",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001959.pgn",
+        "sha256": "a80a298116c69b466e73d35ba14db99e919c3f20aea3711e6ed71dd072d2b0ac",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R8 王天一(先和)武俊強 上馬對挺卒",
+          "Round": "",
+          "Date": "22-7-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "武俊強",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03343078834020449,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "9a57969eb877ec08f128c9d78094515f9a8ace866750e4f1d288dc0eef4e2ddd.pgn",
+      "date": "2009-07-29",
+      "side": "b",
+      "sequence_sha256": "05b96948e0e342b836b66f1120294183bae115c0b4054a6fc03b896f947567cf",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001975.pgn",
+        "sha256": "9a57969eb877ec08f128c9d78094515f9a8ace866750e4f1d288dc0eef4e2ddd",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R9 苗利明(先勝)王天一 上象對過宮炮",
+          "Round": "",
+          "Date": "29-7-2009",
+          "Site": "",
+          "Red": "苗利明",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A34",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03357915266000007,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "cbb1486fe9914d1923c6b2daf12449fb155c714097cb1249c2f8fdcee1f2179c.pgn",
+      "date": "2009-08-02",
+      "side": "w",
+      "sequence_sha256": "274728e532c4032a4d0a70c9d066a8178bc1c2315f57f8e380a2afa3c14be9c8",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004198.pgn",
+        "sha256": "cbb1486fe9914d1923c6b2daf12449fb155c714097cb1249c2f8fdcee1f2179c",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)單德成 仙人指路卒底炮",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "單德成",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E25",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03366422770766312,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "0fda3628325d5424b47d5d9f3fa35f92ef860bb4931ed4cfb146a5912652f0dd.pgn",
+      "date": "2009-08-02",
+      "side": "w",
+      "sequence_sha256": "6f5355d1da646b6f21c996fc0609d687555c932969d739add6e9bd59bc1c28fc",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004199.pgn",
+        "sha256": "0fda3628325d5424b47d5d9f3fa35f92ef860bb4931ed4cfb146a5912652f0dd",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)金波 仙人指路卒底炮",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "金波",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03366422770766312,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "dfdf696d152c97fc566867064c74b71e47669ab144a7b2f815d82adba1eda571.pgn",
+      "date": "2009-08-02",
+      "side": "b",
+      "sequence_sha256": "a6d44404e4d293e27f29944da7917566d714ed87a26aa26ec8bec25d93a73673",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005403.pgn",
+        "sha256": "dfdf696d152c97fc566867064c74b71e47669ab144a7b2f815d82adba1eda571",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 鞠豔軍(先負)王天一 上馬對挺卒",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "鞠豔軍",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "A41",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03366422770766312,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "f3c96771205ada7eed94f933a94b1c556575560569c91f0cd0f81170557c7174.pgn",
+      "date": "2009-08-02",
+      "side": "b",
+      "sequence_sha256": "e0f25d964aef5bc17ef6922744335be6443af6303154d0a77b1b446d60ecf131",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005266.pgn",
+        "sha256": "f3c96771205ada7eed94f933a94b1c556575560569c91f0cd0f81170557c7174",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 金松(先和)王天一 對兵局",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "金松",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03366422770766312,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "f669cd204bf4da12d0af37109980110eec64a2fa2cf80ceb1b5f873da855f829.pgn",
+      "date": "2009-08-03",
+      "side": "w",
+      "sequence_sha256": "5e44377a125e7e2b603d8c0a44867ce816ed6c4f0fa1e74a83c4cd5eff46463c",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004200.pgn",
+        "sha256": "f669cd204bf4da12d0af37109980110eec64a2fa2cf80ceb1b5f873da855f829",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)馬權 對兵局",
+          "Round": "",
+          "Date": "3-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "馬權",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03368553012692232,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "531e0477e8e64498a17c48aed92d46c22e6d8103b64913f278e72cddd64d1758.pgn",
+      "date": "2009-08-03",
+      "side": "b",
+      "sequence_sha256": "913259aa358e1fb61204486f58ae16476e10e81718ca0801e91b786df2505aa0",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005201.pgn",
+        "sha256": "531e0477e8e64498a17c48aed92d46c22e6d8103b64913f278e72cddd64d1758",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 郝繼超(先負)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "3-8-2009",
+          "Site": "盤錦市",
+          "Red": "郝繼超",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "E40",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03368553012692232,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "596f4a32cdabdf7dd5b3d68c6c2370a7761e99dff0935906c6b7450e43de9896.pgn",
+      "date": "2009-08-04",
+      "side": "b",
+      "sequence_sha256": "1b5c82a13fd6f9fda690b095d46c04e609537faab86315e597527ac324837251",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004120.pgn",
+        "sha256": "596f4a32cdabdf7dd5b3d68c6c2370a7761e99dff0935906c6b7450e43de9896",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 潘振波(先和)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "4-8-2009",
+          "Site": "盤錦市",
+          "Red": "潘振波",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E40",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03370684602616003,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "7ddaf661da528a560677c3887fe593459899643449ba2960f8dea93e8d2a4ed5.pgn",
+      "date": "2009-08-04",
+      "side": "w",
+      "sequence_sha256": "86f985f5df72aa355a04390eebc0070ffd0deb02505a289cf0c7a75d31c7f84b",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004197.pgn",
+        "sha256": "7ddaf661da528a560677c3887fe593459899643449ba2960f8dea93e8d2a4ed5",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)劉宗澤 五六炮對反宮馬",
+          "Round": "",
+          "Date": "4-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "劉宗澤",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "B44",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03370684602616003,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "f15f65845b31faee576e43bd91bcebd8da1bf968e6d7e1db45797c754a80b002.pgn",
+      "date": "2009-08-04",
+      "side": "b",
+      "sequence_sha256": "a07a83c3e089f9395434afb6cc6ff408793e86f62aad5bb2c10ff89cb640714b",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00003056.pgn",
+        "sha256": "f15f65845b31faee576e43bd91bcebd8da1bf968e6d7e1db45797c754a80b002",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 姚洪新(先和)王天一 順手炮局",
+          "Round": "",
+          "Date": "4-8-2009",
+          "Site": "盤錦市",
+          "Red": "姚洪新",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "D03",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03370684602616003,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "d9ef8103f9cf6698f7d52a3fabf06eb869dfa17ed7d39191c4a5522d9bce2f91.pgn",
+      "date": "2009-08-05",
+      "side": "w",
+      "sequence_sha256": "00115903b58d56f37c4b27ceb0a8fbdb70d4f07a7fa011d49ee6ed2f41dc1db2",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004201.pgn",
+        "sha256": "d9ef8103f9cf6698f7d52a3fabf06eb869dfa17ed7d39191c4a5522d9bce2f91",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先和)趙金成 仙人指路",
+          "Round": "",
+          "Date": "5-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "趙金成",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E05",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03372817541390627,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "0fd5af973ada129f2db8f6e16a0ded2e7f183c66ad50890eb21b6de2379ab7be.pgn",
+      "date": "2009-08-05",
+      "side": "b",
+      "sequence_sha256": "0084ac81d9828e5a1e97a30e8e6b5458bad2cc00c595d717dfe94a030a4ac961",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00003606.pgn",
+        "sha256": "0fd5af973ada129f2db8f6e16a0ded2e7f183c66ad50890eb21b6de2379ab7be",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 李邁新(先負)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "5-8-2009",
+          "Site": "盤錦市",
+          "Red": "李邁新",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "C77",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03372817541390627,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "f6ecdd5a055e31c4f8f7bf7b75cf1b50319f10a620897df5c97987bbbcc920fa.pgn",
+      "date": "2009-08-18",
+      "side": "b",
+      "sequence_sha256": "f003610436b0a72314f633def76a255eef9eab5305eb6f0bea25bb409cc1a52f",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001640.pgn",
+        "sha256": "f6ecdd5a055e31c4f8f7bf7b75cf1b50319f10a620897df5c97987bbbcc920fa",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R10 李雪松(先和)王天一 對兵局",
+          "Round": "",
+          "Date": "18-8-2009",
+          "Site": "",
+          "Red": "李雪松",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03400668879987593,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "62362e03b3cf31c60492740cefa343dcbf5ad663ee319b2e2dfac16a4737adc6.pgn",
+      "date": "2009-08-21",
+      "side": "b",
+      "sequence_sha256": "aac029f3c90aa93e702c2a7e78f3398a3cbb2f2e7149eac07d2c199f8be82b34",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001686.pgn",
+        "sha256": "62362e03b3cf31c60492740cefa343dcbf5ad663ee319b2e2dfac16a4737adc6",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R12 金波(先和)王天一 中炮對屏風馬",
+          "Round": "",
+          "Date": "21-8-2009",
+          "Site": "",
+          "Red": "金波",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C60",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03407128703645399,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "cb40118c26360e4ff25ee8b6e8979db3144adee3b0f6240bfe036e3f863c7e34.pgn",
+      "date": "2009-08-22",
+      "side": "w",
+      "sequence_sha256": "5d62d6dcbcfbf7a1a859f243f687cbeed23bac758be2637a371eef6d6eb53b9d",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001698.pgn",
+        "sha256": "cb40118c26360e4ff25ee8b6e8979db3144adee3b0f6240bfe036e3f863c7e34",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R13 王天一(先和)李雪松 對兵局",
+          "Round": "",
+          "Date": "22-8-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "李雪松",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03409284703918014,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "f102d105c8ccb3eb762f4924277eb23ca7686175c65554c31b3329f6c3347315.pgn",
+      "date": "2009-09-16",
+      "side": "b",
+      "sequence_sha256": "2fd0f0249e7f1875b599ccef699f5c03c2b7d8069f270b8eebbdae706b410c36",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001747.pgn",
+        "sha256": "f102d105c8ccb3eb762f4924277eb23ca7686175c65554c31b3329f6c3347315",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R15 黨斐(先和)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "16-9-2009",
+          "Site": "",
+          "Red": "黨斐",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C77",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.034636303602304734,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "2631e74af45c5bbb35d7ced86ddcaa3b16fd20c57b860355df95469c59ed600b.pgn",
+      "date": "2009-10-14",
+      "side": "w",
+      "sequence_sha256": "1fb2c1b270d09883c714d9b25e71d095bbb05b24bec5567e8589adce900901fa",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001757.pgn",
+        "sha256": "2631e74af45c5bbb35d7ced86ddcaa3b16fd20c57b860355df95469c59ed600b",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R16 王天一(先勝)趙國榮 仙人指路卒底炮",
+          "Round": "",
+          "Date": "14-10-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "趙國榮",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03525526615625237,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "55718371db0c6bb728959ce9f2d88e4eb3f73687d9eb9e406771f536054188bc.pgn",
+      "date": "2009-10-21",
+      "side": "b",
+      "sequence_sha256": "c2dfb55d0fc3b76b76650fdc2f2882227fb74611b0d52fa0f5437cd0aaee6b64",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001768.pgn",
+        "sha256": "55718371db0c6bb728959ce9f2d88e4eb3f73687d9eb9e406771f536054188bc",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R17 孫勇徵(先和)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "21-10-2009",
+          "Site": "",
+          "Red": "孫勇徵",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C77",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03541172742570424,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "f183b1f6d043ff68e626036b5b322252e0b215aa711d198a85cb150d3bd921ca.pgn",
+      "date": "2009-11-20",
+      "side": "w",
+      "sequence_sha256": "0747b50c011b48528f063f1f46328942b24d7147d0436e472ae31a6154a96795",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/世界智力運動會/00000324.pgn",
+        "sha256": "f183b1f6d043ff68e626036b5b322252e0b215aa711d198a85cb150d3bd921ca",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年第一屆全國智力運動會象棋青年男子團體賽第7輪 2009120 智運男團 7-1 北京王天一 勝 湖北黨  斐",
+          "Round": "",
+          "Date": "20091120-09：00",
+          "Site": "成都體院體育館",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "黨  斐",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A16",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03609017882856357,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "e78d111bdb37770a6340119359b5345fa0673c51e77e1881eaadfff371fd0eb4.pgn",
+      "date": "2010-04-17",
+      "side": "b",
+      "sequence_sha256": "6614e1daa80db9e80a31bb0e65415e60ac6d369cb230c16d6c65306f1c8c60c5",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005379.pgn",
+        "sha256": "e78d111bdb37770a6340119359b5345fa0673c51e77e1881eaadfff371fd0eb4",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年迎省運惠州華軒桃花源杯象棋公開賽 陽江 陳球 和 北京 王天一",
+          "Round": "",
+          "Date": "2010-04-17 14:0",
+          "Site": "惠州市金華悅商",
+          "Red": "陽江 陳球",
+          "RedTeam": "",
+          "Black": "北京 王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A61",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03963229111446212,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "9785fd1122326c8175e762cfbf8834ff0142802e5f244cc531050f337eaaca47.pgn",
+      "date": "2010-04-17",
+      "side": "b",
+      "sequence_sha256": "9ea472c467c015de833c260ce14f60eff6f742f26b7fcb0fe6b1f6f89da53ff2",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004022.pgn",
+        "sha256": "9785fd1122326c8175e762cfbf8834ff0142802e5f244cc531050f337eaaca47",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年迎省運惠州華軒桃花源杯象棋公開賽 深圳 黃向暉 負 北京 王天一",
+          "Round": "",
+          "Date": "2010-04-17 19:3",
+          "Site": "惠州",
+          "Red": "深圳 黃向暉",
+          "RedTeam": "",
+          "Black": "北京 王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "C73",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03963229111446212,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "9c08607cb27a23f7f226d87d9b78590813c183062cdd8f7cefe7e5d9377ac515.pgn",
+      "date": "2010-04-17",
+      "side": "b",
+      "sequence_sha256": "f60c1eb7c5db2870f96e187cd836c4243fc4bf0c37b2ac0e038fd0f6841db9ac",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00003441.pgn",
+        "sha256": "9c08607cb27a23f7f226d87d9b78590813c183062cdd8f7cefe7e5d9377ac515",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年迎省運惠州華軒桃花源杯象棋公開賽 惠州 梁敏峰 負 北京 王天一",
+          "Round": "",
+          "Date": "2010-04-17 08:3",
+          "Site": "惠州",
+          "Red": "惠州 梁敏峰",
+          "RedTeam": "",
+          "Black": "北京 王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "E15",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.03963229111446212,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "a4c1bcf086097898e712337a1a35f25eaabb655997b42c5b4bb55c75821de88e.pgn",
+      "date": "2010-04-18",
+      "side": "w",
+      "sequence_sha256": "91bdb6e9b4c26fe448e2d12e04146956b427ced8eca5a21e7509120a11e00b34",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00002787.pgn",
+        "sha256": "a4c1bcf086097898e712337a1a35f25eaabb655997b42c5b4bb55c75821de88e",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年迎省運惠州華軒桃花源杯象棋公開賽 北京 王天一 和 廣東 黃海林",
+          "Round": "",
+          "Date": "2010-04-18 13:3",
+          "Site": "惠州",
+          "Red": "北京 王天一",
+          "RedTeam": "",
+          "Black": "廣東 黃海林",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A61",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.039657370070345324,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "adc051cff9eebb88e70e39f73622321bee97494428ede8cb47576c09dd4a1922.pgn",
+      "date": "2010-04-18",
+      "side": "b",
+      "sequence_sha256": "a50000b3f20caf30d78d424d20e81ec600b176c7b2c4b2b2500ecdd2399640ea",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00003494.pgn",
+        "sha256": "adc051cff9eebb88e70e39f73622321bee97494428ede8cb47576c09dd4a1922",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年迎省運惠州華軒桃花源杯象棋公開賽 揭陽 許國義 和 北京 王天一",
+          "Round": "",
+          "Date": "2010-04-18 15:0",
+          "Site": "惠州",
+          "Red": "揭陽 許國義",
+          "RedTeam": "",
+          "Black": "北京 王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E38",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.039657370070345324,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "d46f0842d65a33803f979386532fff944667e7f897e3bd60640efd67cf25e45a.pgn",
+      "date": "2010-05-07",
+      "side": "w",
+      "sequence_sha256": "c07e60175a87d2ad21b6660c61ee0deafb312de8933a30e8dd683659adf77136",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00001349.pgn",
+        "sha256": "d46f0842d65a33803f979386532fff944667e7f897e3bd60640efd67cf25e45a",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年“伊泰杯”全國象棋精英賽第6輪 20100507 伊泰杯 6-5 北京王天一 負 廣東許銀川",
+          "Round": "",
+          "Date": "20100507-15:00",
+          "Site": "鄂爾多斯",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "A15",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.040136896961103945,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "1c7e2c3ee4c6387af767e77b40b3b1955dcb39d30cd33a930a073a3dbbf1b09d.pgn",
+      "date": "2010-05-24",
+      "side": "w",
+      "sequence_sha256": "248e9b316efc6823ec44fcbabeb289737ff6e1885b82989e52dd679cd9bfa782",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002988.pgn",
+        "sha256": "1c7e2c3ee4c6387af767e77b40b3b1955dcb39d30cd33a930a073a3dbbf1b09d",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年第04屆全國體育大會 第256局 遼寧省 王天一 負 廣東省 許銀川",
+          "Round": "菴08謫",
+          "Date": "2010-05-24 13:00",
+          "Site": "合肥聖大國際酒店",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.04057086017638715,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "ff2e419c154e715e88d13818b7432404d703ac93ed60b6d37e34ac334dbebf0c.pgn",
+      "date": "2010-08-14",
+      "side": "b",
+      "sequence_sha256": "fcd803ff6ab0ec3b8f6aecce56f094a3976022fe49a11c09e21990987ca934d0",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002962.pgn",
+        "sha256": "ff2e419c154e715e88d13818b7432404d703ac93ed60b6d37e34ac334dbebf0c",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年楠溪江杯全國象棋甲級聯賽 第232局 廣東碧桂園 許銀川 勝 境之谷瀋陽 王天一",
+          "Round": "菴10謫",
+          "Date": "2010-08-14",
+          "Site": "浙江永嘉",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A42",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.042730909242714346,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "718dfee1aa836016dd1b3be02c27accb5781ff1e016ab3c721d7fd73d0bc6800.pgn",
+      "date": "2010-08-17",
+      "side": "w",
+      "sequence_sha256": "09caa897b79155b96f4f85b6d3b7574cbf34b198729914dce1fe7d1241495655",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002957.pgn",
+        "sha256": "718dfee1aa836016dd1b3be02c27accb5781ff1e016ab3c721d7fd73d0bc6800",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年楠溪江杯全國象棋甲級聯賽 第229局 境之谷瀋陽 王天一 和 廣東碧桂園 許銀川",
+          "Round": "菴13謫",
+          "Date": "2010-08-17 13:00",
+          "Site": "浙江永嘉",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A26",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.04281207978538905,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "5b6ee6e4ca56df163583e9c2c47675f68bc0ae9bf231d10c9ff0b23e160615bf.pgn",
+      "date": "2010-09-16",
+      "side": "w",
+      "sequence_sha256": "dbe343ea4360e0323e8c3de2348edfd62a315903e5f1bfece9c716ab04189e48",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002527.pgn",
+        "sha256": "5b6ee6e4ca56df163583e9c2c47675f68bc0ae9bf231d10c9ff0b23e160615bf",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年第04屆楊官璘杯全國象棋公開賽 第03輪 北京 王天一 和 廣東 許銀川",
+          "Round": "",
+          "Date": "2010-09-16 09:0",
+          "Site": "楊官磷象棋館",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A15",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.04363231414562083,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "4728d7e7952e07adfb98535efeb6f72e3140c388c9508a2c9e4cb15402070a0e.pgn",
+      "date": "2012-05-10",
+      "side": "b",
+      "sequence_sha256": "66e33ac83e68415fa6d8d05db3f80f85db29d33c3a1f5966a50c16e83342fc29",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00003542.pgn",
+        "sha256": "4728d7e7952e07adfb98535efeb6f72e3140c388c9508a2c9e4cb15402070a0e",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2012年伊泰杯全國象棋甲級聯賽 第98局 廣東碧桂園 許銀川 和 北京威凱建設 王天一",
+          "Round": "菴03謫",
+          "Date": "2012-05-10 13:00",
+          "Site": "呼和浩特",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.06385518034000037,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "b3648a8a7b0d49bdbc1102184af212abd3b6b755ce4c8963e40d944b8766723d.pgn",
+      "date": "2012-10-15",
+      "side": "b",
+      "sequence_sha256": "a6ecbc668651c2d27005435c704d1ef976c552b1e811c9a1c565ecc04b5b9450",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00003154.pgn",
+        "sha256": "b3648a8a7b0d49bdbc1102184af212abd3b6b755ce4c8963e40d944b8766723d",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2012年磐安偉業杯全國象棋個人賽 第41局 廣東碧桂園象棋隊 許銀川 和 北京威凱建設象棋隊 王天一",
+          "Round": "菴06謫",
+          "Date": "2012-10-15 13:00",
+          "Site": "浙江磐安縣偉業大酒店",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E21",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.07056731415661713,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "2e42e97c6832389028b87ee16c735b3b5f562af77b2f2aa222b90e926376753b.pgn",
+      "date": "2013-04-17",
+      "side": "b",
+      "sequence_sha256": "8b303ae13df70f85a7f95a09a5b72324fbc47a8c8e9e211693efdc49f10e352d",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00003134.pgn",
+        "sha256": "2e42e97c6832389028b87ee16c735b3b5f562af77b2f2aa222b90e926376753b",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2013年第05屆句容茅山·餘坤杯全國象棋冠軍邀請賽 第3局 廣東 許銀川 和 北京 王天一",
+          "Round": "菴01謫",
+          "Date": "2013-04-17 09:30",
+          "Site": "江蘇省句容市",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A60",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.07927824711495032,
+      "data_source": "CCPD",
+      "format_weight": 1.0
+    },
+    {
+      "file": "dpxq-127990.pgn",
+      "date": "2023-08-02",
+      "side": "b",
+      "sequence_sha256": "86cbe9d895a0b0bd8cee523a1339eeaccb6994d9633ab8e37b67cc563a654bd3",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 43,
+      "normalized_sha256": "b60b28a1bf93e98a73da22d56a203c8e2153898a3f21eaab58186ee7e12df919",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "127990",
+        "navigation": "javascript:view('owner=m&id=127990#f=0')",
+        "event": "2023年“棋聚梧桐山，相约车轮战”王天一1对15车轮表演赛",
+        "class": "盲棋车轮擂台表演友谊赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.213701117014539
+    },
+    {
+      "file": "dpxq-127991.pgn",
+      "date": "2023-08-02",
+      "side": "b",
+      "sequence_sha256": "cb361d9599e3ba5599e5b96629b46dd198853e3b009a600ee4c792818322478a",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 56,
+      "normalized_sha256": "71a17cea0b1f89480467971b82710d536ad2dd01044ee05c622b38af264ebd65",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "127991",
+        "navigation": "javascript:view('owner=m&id=127991#f=0')",
+        "event": "2023年“棋聚梧桐山，相约车轮战”王天一1对15车轮表演赛",
+        "class": "盲棋车轮擂台表演友谊赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.213701117014539
+    },
+    {
+      "file": "dpxq-127989.pgn",
+      "date": "2023-08-02",
+      "side": "b",
+      "sequence_sha256": "f0b1a1ba357c99d7b36cb1111c091d564cc409e5e20ccdee8cd4d8bba94642a0",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 42,
+      "normalized_sha256": "4f495401f9c7f91a83f27a8320b8480d47c0d74f8ffcaa3f8884f103d93bdd53",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "127989",
+        "navigation": "javascript:view('owner=m&id=127989#f=0')",
+        "event": "2023年“棋聚梧桐山，相约车轮战”王天一1对15车轮表演赛",
+        "class": "盲棋车轮擂台表演友谊赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.213701117014539
+    },
+    {
+      "file": "dpxq-127988.pgn",
+      "date": "2023-08-02",
+      "side": "b",
+      "sequence_sha256": "f8ecd3b7b15e975387102d129828889a6960ae72972164f12fbf04e1c90c2b79",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 73,
+      "normalized_sha256": "d5463778c481d89f58e1a3c55e520943381cf5b6a2693590671d3c970ec7c707",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "127988",
+        "navigation": "javascript:view('owner=m&id=127988#f=0')",
+        "event": "2023年“棋聚梧桐山，相约车轮战”王天一1对15车轮表演赛",
+        "class": "盲棋车轮擂台表演友谊赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.213701117014539
+    },
+    {
+      "file": "dpxq-124389.pgn",
+      "date": "2023-08-19",
+      "side": "w",
+      "sequence_sha256": "835a0cb6756b55697fd409aab046fe8b1972231c48e0812eba7de26abf2cdcbb",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 270,
+      "normalized_sha256": "cf59d0ab3f0fa3b281d44a1eb48386a513c1bda49a78c236c954fffdd9a30e0a",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124389",
+        "navigation": "javascript:view('owner=m&id=124389#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8640466796759717
+    },
+    {
+      "file": "dpxq-124435.pgn",
+      "date": "2023-08-20",
+      "side": "b",
+      "sequence_sha256": "c182ccc28a5723ec621d6b30c1644cc992bbb1001ad8921401fcfea3a84f9fa9",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 70,
+      "normalized_sha256": "1b711b6d6f5a42b901a96af4241b9b9f24f8386ecbca96336dd7767c8d27134e",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124435",
+        "navigation": "javascript:view('owner=m&id=124435#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8645934406113424
+    },
+    {
+      "file": "dpxq-124451.pgn",
+      "date": "2023-08-21",
+      "side": "w",
+      "sequence_sha256": "46f06a2523e03489594643a5b1905fcd78fb6c4229d516c2db1f3eca4957738d",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 103,
+      "normalized_sha256": "da17b402bce64768735073d262489f12cb2c39e05eeea3f74215b56647ad36a0",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124451",
+        "navigation": "javascript:view('owner=m&id=124451#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.865140547532095
+    },
+    {
+      "file": "dpxq-124491.pgn",
+      "date": "2023-08-22",
+      "side": "b",
+      "sequence_sha256": "418c520e9eaf3401900009cee6bc8ed5d7701278c090484353d83a3f7fb90dfd",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 52,
+      "normalized_sha256": "7f968947f67ecd17dd470a7bb38f94ab6248620876f073dfedba86966b940d36",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124491",
+        "navigation": "javascript:view('owner=m&id=124491#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8656880006571659
+    },
+    {
+      "file": "dpxq-124489.pgn",
+      "date": "2023-08-22",
+      "side": "w",
+      "sequence_sha256": "e03fc593f5ca36118b4becd084e7ca49d6545e5fca0fa33faa0589b96a593dba",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 106,
+      "normalized_sha256": "eea568a5b901ccaa6f8618ce315c24f5e1347d3a7d21d8d02c8167b70e476d22",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124489",
+        "navigation": "javascript:view('owner=m&id=124489#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5194128003942995
+    },
+    {
+      "file": "dpxq-124492.pgn",
+      "date": "2023-08-22",
+      "side": "w",
+      "sequence_sha256": "e08c4ef5d1c9fac9d7cb8f86259e519ebc040a80b2b74503c700cca4641c0d56",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 164,
+      "normalized_sha256": "fd07b497f6fb052c80609363a6cbc95241e7055159b1f555a8f1b840d40adb15",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124492",
+        "navigation": "javascript:view('owner=m&id=124492#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5194128003942995
+    },
+    {
+      "file": "dpxq-124555.pgn",
+      "date": "2023-08-23",
+      "side": "b",
+      "sequence_sha256": "2df2e44d10cd126f1f0eaa3b7d8ac3f69d88e4448efe9c0b402e790f9e493ed4",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 89,
+      "normalized_sha256": "2311435ab57ee56745f1022386579bf2b98f7c52842e5a26b5492e79ce917f00",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124555",
+        "navigation": "javascript:view('owner=m&id=124555#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5197414801233781
+    },
+    {
+      "file": "dpxq-124556.pgn",
+      "date": "2023-08-23",
+      "side": "b",
+      "sequence_sha256": "4728d0a167f52772b99986a4279572d88e373c26534415bbb5f3ceb2d482ba33",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 106,
+      "normalized_sha256": "72e9b8c92781df627920db8eaf6f520c8cde66d620c10b3b39002456702d5129",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124556",
+        "navigation": "javascript:view('owner=m&id=124556#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5197414801233781
+    },
+    {
+      "file": "dpxq-124554.pgn",
+      "date": "2023-08-23",
+      "side": "w",
+      "sequence_sha256": "59ef1d285225dfadbba737d7a6e37615079d0278d11502ec9e49414ab9282ba0",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 208,
+      "normalized_sha256": "0f3746b76963f0a86b6d70e578e9dccfe38e7419decd51bae2034aae16b7fc2f",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124554",
+        "navigation": "javascript:view('owner=m&id=124554#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8662358002056301
+    },
+    {
+      "file": "dpxq-124582.pgn",
+      "date": "2023-08-24",
+      "side": "b",
+      "sequence_sha256": "a1980b3b2718ce51cbc8d2ef9e89a9150a58ff0721954ef80e1b10233a5cebc8",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 120,
+      "normalized_sha256": "34aa46d7e89fbe5f52a30eb8efd9d71b5eab815fb1a5d0d3dfbdbe2881f74b6b",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124582",
+        "navigation": "javascript:view('owner=m&id=124582#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8667839463967012
+    },
+    {
+      "file": "dpxq-124600.pgn",
+      "date": "2023-08-25",
+      "side": "w",
+      "sequence_sha256": "da14a7f5b21243b7ad826578a1c79f7a7de8a694f508852367173d5be27e0186",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 63,
+      "normalized_sha256": "581e4eb3ac7df67ada637fa34470157ddaa8d077c7d99f075c641e2bdd166605",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124600",
+        "navigation": "javascript:view('owner=m&id=124600#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8673324394497315
+    },
+    {
+      "file": "dpxq-124671.pgn",
+      "date": "2023-08-26",
+      "side": "w",
+      "sequence_sha256": "6d77ef33b106ef2402e573708463b453370579646bc8ddfbaaf0355d82e6d6aa",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 129,
+      "normalized_sha256": "dc58b0bef092307f161f9d4131fe1084c682b7986f24fc8516c1a2670f915cac",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124671",
+        "navigation": "javascript:view('owner=m&id=124671#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5207287677505272
+    },
+    {
+      "file": "dpxq-124669.pgn",
+      "date": "2023-08-26",
+      "side": "b",
+      "sequence_sha256": "be5b43c370d7c96a3591f8eea16e413039ea15c9b2480ef5dea964159e5aeb06",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 49,
+      "normalized_sha256": "5063e4594b68815c5232d194b8ac3038bd07624441a8152687b020cbecc2a03a",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124669",
+        "navigation": "javascript:view('owner=m&id=124669#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.8678812795842121
+    },
+    {
+      "file": "dpxq-124670.pgn",
+      "date": "2023-08-26",
+      "side": "w",
+      "sequence_sha256": "f3a16e9011d158bd58d91951850a5dc006fec4b150875c7e311ab9ea4b2c984c",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 77,
+      "normalized_sha256": "a666aa6eb92b76f95a09b673d115ed4e91af2dba1915b3505523a58d939b5631",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "124670",
+        "navigation": "javascript:view('owner=m&id=124670#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5207287677505272
+    },
+    {
+      "file": "dpxq-125947.pgn",
+      "date": "2023-11-11",
+      "side": "w",
+      "sequence_sha256": "a930f05b26112c1ccd9dd22ec27a71913b94b484bd5e76dda632d2337aa4a0ba",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 59,
+      "normalized_sha256": "a5b63ecca7d9f3af6a9a2191262cca695769363004aa3dd228cb5e29bad2e766",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "125947",
+        "navigation": "javascript:view('owner=m&id=125947#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9112018344708946
+    },
+    {
+      "file": "dpxq-126159.pgn",
+      "date": "2023-11-12",
+      "side": "w",
+      "sequence_sha256": "704a51efda13776fd2e4b29f018bfb899614471e4d26c612242980fe3e0c066b",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 127,
+      "normalized_sha256": "489feb3813c048673ccc0dc4b066271a4539d9bdf58cf22917f3448fc8dc1ce6",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126159",
+        "navigation": "javascript:view('owner=m&id=126159#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5470670608574062
+    },
+    {
+      "file": "dpxq-126158.pgn",
+      "date": "2023-11-12",
+      "side": "b",
+      "sequence_sha256": "cf9742ef9c3045c08bc9de0aed9e3d7d1fe6a639e82dafda19948039d8a68870",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 49,
+      "normalized_sha256": "82e50b3a09c5343b8b72f9bec6ef0660d8f32eec09d87d9a02ae59a635c0cab3",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126158",
+        "navigation": "javascript:view('owner=m&id=126158#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9117784347623438
+    },
+    {
+      "file": "dpxq-126414.pgn",
+      "date": "2023-11-13",
+      "side": "w",
+      "sequence_sha256": "17b4cea37f384e36dca0ae0a2db91886788328407780f642be0cd8cea1c2735d",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 63,
+      "normalized_sha256": "af1bff638449c181c06b1f446b2b735fcd73cc069dc076e2a6230489e23b67c1",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126414",
+        "navigation": "javascript:view('owner=m&id=126414#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9123553999212498
+    },
+    {
+      "file": "dpxq-126473.pgn",
+      "date": "2023-11-14",
+      "side": "b",
+      "sequence_sha256": "95a92ddbff8a1d15c66d895442fd787f920f46f9962a8a583815b11db97fcb05",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 184,
+      "normalized_sha256": "87925696bd2e2606553c5eb0f32655a8e74b81a16d43d0f9925ac338b2320c92",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126473",
+        "navigation": "javascript:view('owner=m&id=126473#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9129327301784976
+    },
+    {
+      "file": "dpxq-126496.pgn",
+      "date": "2023-11-15",
+      "side": "w",
+      "sequence_sha256": "38c693185346d9775a73ce5bc3e26f87791487a6dd708026006f6a2398b9d713",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 57,
+      "normalized_sha256": "92c44f7bfefd35883b558f03cd2cf70bae48d99c80e16dec9f8e91184802945d",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126496",
+        "navigation": "javascript:view('owner=m&id=126496#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9135104257651182
+    },
+    {
+      "file": "dpxq-126817.pgn",
+      "date": "2023-12-06",
+      "side": "w",
+      "sequence_sha256": "016f12206427f25a10a4eae79e9adce388a427ced684cbb44bc424b1bb828882",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 90,
+      "normalized_sha256": "426f52f9602a234d3e6684f336285510e17101ba7a4f50f9022cfd50b2935fe4",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126817",
+        "navigation": "javascript:view('owner=m&id=126817#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5554361009294558
+    },
+    {
+      "file": "dpxq-126816.pgn",
+      "date": "2023-12-06",
+      "side": "b",
+      "sequence_sha256": "2703a2b2d9e78c12ef78bd57626209693a4227527383005593f2d04e9bc24be0",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 29,
+      "normalized_sha256": "0a581c98d3893157f58da63d26f881a5187c7e5e559f7b241b6d963cdc7085f1",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126816",
+        "navigation": "javascript:view('owner=m&id=126816#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9257268348824265
+    },
+    {
+      "file": "dpxq-126818.pgn",
+      "date": "2023-12-06",
+      "side": "b",
+      "sequence_sha256": "589e84dcb8e25c75243846a691f49d3b7b8abc8cb8bc79ca9f7a1c83281091e6",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 61,
+      "normalized_sha256": "2bb032facc5c945c7df5981186bc2d5a8e85aad5fd4bcf44bd6d816fb92fb654",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126818",
+        "navigation": "javascript:view('owner=m&id=126818#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5554361009294558
+    },
+    {
+      "file": "dpxq-126832.pgn",
+      "date": "2023-12-07",
+      "side": "w",
+      "sequence_sha256": "f3dbb5bac6eace27ea501329c0b75d6708bce89378bca379f5cc52cd34166813",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 81,
+      "normalized_sha256": "4032f5779f93d2592981466e3114754c66fcdf45b2639af8a88a729217f0632d",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126832",
+        "navigation": "javascript:view('owner=m&id=126832#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9263126264629553
+    },
+    {
+      "file": "dpxq-126841.pgn",
+      "date": "2023-12-08",
+      "side": "w",
+      "sequence_sha256": "ed27aa61b3e1b41bf324417cf72792e98b11c24edc82bdc6a4dfd3fcbe16be8d",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 63,
+      "normalized_sha256": "eca0d6f45a1915840e3d340e213777657bafce907860e2d7f36e8fd26a01964c",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126841",
+        "navigation": "javascript:view('owner=m&id=126841#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9268987887271058
+    },
+    {
+      "file": "dpxq-126849.pgn",
+      "date": "2023-12-09",
+      "side": "w",
+      "sequence_sha256": "1771382186743eeed9b97f5ba25cbc08a1b6450ef976b356ceb109dd4a0fffde",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 108,
+      "normalized_sha256": "8b5f50e5075ee5d2381eb9e7eb15b468de19351f07b06b5c649e16e561d4038a",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126849",
+        "navigation": "javascript:view('owner=m&id=126849#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5564911931456659
+    },
+    {
+      "file": "dpxq-126848.pgn",
+      "date": "2023-12-09",
+      "side": "b",
+      "sequence_sha256": "24db024353e5dba5f458b722a6358781e22967937290ba882c34262ba8c83d79",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 75,
+      "normalized_sha256": "4c7f2152848148fa600dfd2459bd0eca466eb7036bfec1cd7c3978688814f887",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126848",
+        "navigation": "javascript:view('owner=m&id=126848#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9274853219094432
+    },
+    {
+      "file": "dpxq-126858.pgn",
+      "date": "2023-12-10",
+      "side": "b",
+      "sequence_sha256": "0de5a138557ed427281e2019e58bbf5ad2cbf898e8ed675f03e3446230ebeb10",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 54,
+      "normalized_sha256": "d9cca6103ead4f73488a6e6c3d9d1dc6c69a5e1e78d21ef45fb851752857d2f7",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126858",
+        "navigation": "javascript:view('owner=m&id=126858#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5568433357468087
+    },
+    {
+      "file": "dpxq-126860.pgn",
+      "date": "2023-12-10",
+      "side": "b",
+      "sequence_sha256": "60b5f7bac2c22fd674b0ff3d5fbf216969284cf5f9ae9f8192cfe5363dca0c28",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 72,
+      "normalized_sha256": "1b0d0f50165cf8ba821d398210e0a3889d3ffda0946169a18243e8536143f890",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126860",
+        "navigation": "javascript:view('owner=m&id=126860#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5568433357468087
+    },
+    {
+      "file": "dpxq-126857.pgn",
+      "date": "2023-12-10",
+      "side": "w",
+      "sequence_sha256": "98d7f46c9923aed3f3e29a5a57887547028eabab48fc2c5d9018cca5c826fc81",
+      "data_source": "DPXQ",
+      "format_weight": 1.0,
+      "plies": 41,
+      "normalized_sha256": "e69909f086297a106620093a1eb59ed937369f44a8b10d348dc86d7805de0c75",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126857",
+        "navigation": "javascript:view('owner=m&id=126857#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.9280722262446811
+    },
+    {
+      "file": "dpxq-126859.pgn",
+      "date": "2023-12-10",
+      "side": "w",
+      "sequence_sha256": "c482252d63a97108dee13694fe145345aeaf84e3ce0042265077baa30d7bcf2c",
+      "data_source": "DPXQ",
+      "format_weight": 0.6,
+      "plies": 83,
+      "normalized_sha256": "5d25c1723eed52edb4e1a9fbe2da3458d1b96df9d756d18a8185cb9862137ff4",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "126859",
+        "navigation": "javascript:view('owner=m&id=126859#f=0')",
+        "event": "2023年腾讯棋牌天天象棋全国象棋甲级联赛",
+        "class": "全国象棋甲级联赛",
+        "gametype": "超快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.5568433357468087
+    },
+    {
+      "file": "dpxq-128324.pgn",
+      "date": "2024-01-11",
+      "side": "w",
+      "sequence_sha256": "8bb3bd35b061c5d9987a6d2fa071b48be71869f3a8b48b4cfb37eed8b62c90dc",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 117,
+      "normalized_sha256": "a774f3836ae30f202c9d739051b344d7d4e38c489288ef7bf4dea5da10bb8ebb",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "128324",
+        "navigation": "javascript:view('owner=m&id=128324#f=0')",
+        "event": "2024年王天一吕钦三番棋约战",
+        "class": "网络赛事",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.23676263650945456
+    },
+    {
+      "file": "dpxq-128323.pgn",
+      "date": "2024-01-11",
+      "side": "b",
+      "sequence_sha256": "bdabedbb231d357adb11058d431f039af62b4b4778020cfe2230c76813bdf1d2",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 62,
+      "normalized_sha256": "3b3adc38987bd5fdfb5a3635895257b130b67b3d2960ebf4583dce15abd2cea5",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "128323",
+        "navigation": "javascript:view('owner=m&id=128323#f=0')",
+        "event": "2024年王天一吕钦三番棋约战",
+        "class": "网络赛事",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.23676263650945456
+    },
+    {
+      "file": "dpxq-128325.pgn",
+      "date": "2024-01-11",
+      "side": "b",
+      "sequence_sha256": "e2e44d7ea48eed17ae5107b8edaacae888f97eb959996f56af24bba076f667cb",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 43,
+      "normalized_sha256": "51927df1a4f74b211ace8e7c5eb0817a1d9163dc74a736c4dcce8daade52d4a4",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "128325",
+        "navigation": "javascript:view('owner=m&id=128325#f=0')",
+        "event": "2024年王天一吕钦三番棋约战",
+        "class": "网络赛事",
+        "gametype": "慢棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.23676263650945456
+    },
+    {
+      "file": "dpxq-128311.pgn",
+      "date": "2024-04-06",
+      "side": "b",
+      "sequence_sha256": "c4f397ff0d1b5e035a732dd4989267c3efb692ee22210e1d25bf72f82b32abfb",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 58,
+      "normalized_sha256": "571c888e049587f434357854a026543af616d06c202bd863ca5b02c42a5cf571",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "128311",
+        "navigation": "javascript:view('owner=m&id=128311#f=0')",
+        "event": "2024年安徽无为公益擂台赛",
+        "class": "盲棋车轮擂台表演友谊赛",
+        "gametype": "快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.25
+    },
+    {
+      "file": "dpxq-128312.pgn",
+      "date": "2024-04-06",
+      "side": "b",
+      "sequence_sha256": "d1fe37da7b8b5ad860e71c545519c9a5288708dd8d56b7e700a55b22f46929e8",
+      "data_source": "DPXQ",
+      "format_weight": 0.25,
+      "plies": 76,
+      "normalized_sha256": "67e5778c8a916b8d55d2ad2f813f1a801ebe403cafc3a33be3e4959e4b5e69e8",
+      "source": {
+        "site": "https://www.dpxq.com/",
+        "id": "128312",
+        "navigation": "javascript:view('owner=m&id=128312#f=0')",
+        "event": "2024年安徽无为公益擂台赛",
+        "class": "盲棋车轮擂台表演友谊赛",
+        "gametype": "快棋",
+        "rights": "Third-party-terms-user-reported-training-permission",
+        "permission_evidence": "项目维护者在本次对话说明网站允许用于棋风训练；未声称取得站方书面开放许可"
+      },
+      "time_weight": 0.25
+    }
+  ],
+  "reference_date": "2024-04-06",
+  "half_life_years": 3,
+  "input_recent_records": 40,
+  "accepted_recent_records": 40,
+  "excluded_recent_records": [],
+  "source_batch_sha256": "1f05bbc1c5d35f701198afe956fe3cabb7b7231b55e7203cf7cbc850a0dae5b9",
+  "rights": "CCPD保持CC BY 4.0；东萍部分仅事实着法和必要元数据，按第三方条款及维护者提供的训练许可说明，不改标MIT/CC BY",
+  "raw_source_export_in_git": false,
+  "training_not_yet_run": true
+}

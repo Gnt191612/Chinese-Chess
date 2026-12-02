@@ -1,0 +1,12 @@
+[Game "Chinese Chess"]
+[Date "2023-11-14"]
+[Red "王廓"]
+[Black "王天一"]
+[Event "2023年腾讯棋牌天天象棋全国象棋甲级联赛"]
+[Result "0-1"]
+[FEN "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"]
+[Source "https://www.dpxq.com/"]
+[SourceID "126473"]
+[SourceLicense "Third-party-terms-user-reported-training-permission"]
+
+g0e2 c6c5 b2c2 c9e7 b0a2 g6g5 a0b0 b9d8 h0f1 h9g7 h2i2 g7f5 i0h0 h7f7 f1d2 a9b9 c2c1 i9i8 a3a4 b7b8 h0h6 i6i5 h6f6 f5g3 i2g2 g3h5 f6f4 g5g4 f4g4 h5i3 g4g3 i3g2 g3g2 d8b7 c1b1 b8b1 b0b1 b7d8 b1f1 f9e8 g2g4 i8i6 g4d4 d8b7 d4b4 e6e5 f1f5 b9c9 f5e5 c9c6 e5f5 b7d6 f5h5 f7f9 c3c4 d6f7 c4c5 e7c5 d0e1 g9e7 a2c3 i5i4 c3d5 e7g5 b4c4 i4i3 d2e4 g5e7 h5h9 c6h6 h9h6 i6h6 e4c3 i3h3 c4g4 h6d6 e3e4 e8d7 g4h4 h3g3 h4h5 d9e8 e2g4 e7g5 h5h2 g3f3 h2d2 g5e7 g4i2 f9h9 d2h2 h9g9 h2h3 f7g5 h3h4 f3g3 i2g4 g3f3 e4e5 g5f7 h4h5 d6g6 e5f5 g9g4 c0e2 g6h6 h5i5 g4h4 f5f6 f7g9 i5i3 h4h3 c3e4 h6h4 e2g0 h3h0 d5c3 h4f4 f6g6 h0h5 e4d2 f4g4 i3f3 g4g6 f3h3 h5i5 g0e2 g9f7 d2e4 g6e6 e4f2 f7g5 f2g4 i5i4 h3i3 e6b6 g4h2 i4i6 c3d5 i6e6 i3e3 b6b0 e1d0 b0b4 d5f6 b4f4 f6g8 f4f8 g8h6 f8f2 h2g4 f2e2 d0e1 e2a2 e0d0 a2a0 d0d1 a0a1 d1d0 a1a0 d0d1 a0a1 d1d0 a1a4 g4f2 a4d4 d0e0 d4b4 e0d0 b4d4 d0e0 d4b4 e0d0 b4d4 d0e0 d4b4 e0d0 a6a5 h6g8 e9d9 e3e5 b4d4 d0e0 e8f7 0-1

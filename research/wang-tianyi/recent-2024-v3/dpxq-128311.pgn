@@ -1,0 +1,12 @@
+[Game "Chinese Chess"]
+[Date "2024-04-06"]
+[Red "张明浩"]
+[Black "王天一"]
+[Event "2024年安徽无为公益擂台赛"]
+[Result "0-1"]
+[FEN "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"]
+[Source "https://www.dpxq.com/"]
+[SourceID "128311"]
+[SourceLicense "Third-party-terms-user-reported-training-permission"]
+
+h2e2 h9g7 h0g2 i9h9 i0h0 b9c7 c3c4 g6g5 h0h6 h7i7 h6g6 i7i8 e3e4 i8g8 g6f6 g7h5 f6g6 g8e8 g6g5 c9e7 g5g4 h5f6 g4f4 h9h6 b0c2 e8f8 f4i4 f8g8 c2e3 b7b4 e3g4 g8g5 e4e5 f6g4 g3g4 e6e5 g4g5 b4i4 i3i4 a9b9 b2c2 b9b3 c4c5 b3c3 c5c6 c3c2 c6c7 c2c7 a0b0 c7c3 b0b5 e5e4 b5e5 c3c4 e2d2 c4b4 g0e2 f9e8 0-1
