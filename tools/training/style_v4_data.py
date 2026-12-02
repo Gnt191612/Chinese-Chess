@@ -1,6 +1,7 @@
 """复用原生合法着与上下文；每盘单独缓存，避免填充至最大分支数。"""
 import hashlib
 import json
+import os
 from pathlib import Path
 import numpy as np
 from convert_pgn import Probe, convert, INITIAL, apply
@@ -44,10 +45,12 @@ def external(path):
     return games, exclusions
 
 
-def extract(games):
+def extract(games, sample_group=None):
     # 工具与提取代码任一变化都使缓存失效。
     version = hashlib.sha256(PROBE.read_bytes() + Path(__file__).read_bytes()).hexdigest()[:16]
     folder = CACHE / version
+    if sample_group:
+        folder = folder / sample_group
     folder.mkdir(parents=True, exist_ok=True)
     legal, ctx = Probe(PROBE), ContextProbe(PROBE)
     try:
@@ -61,6 +64,10 @@ def extract(games):
                         fen = apply(fen, m)
                 else:
                     rows = convert(DATA / game['file'], legal)
+                if sample_group:
+                    black_rows=[r for r in rows if r['fen'].split()[1]=='b' and len(legal.query(r['fen'])[2])>1]
+                    idx=np.linspace(0,len(black_rows)-1,min(12,len(black_rows)),dtype=int)
+                    rows=[black_rows[j] for j in idx]
                 all_x, squares, starts, labels, sides = [], [], [0], [], []
                 for row in rows:
                     fen = row['fen']
@@ -80,10 +87,11 @@ def extract(games):
                         squares.append([k+square(0), 700+k+square(2)])
                         all_x.append(v)
                     starts.append(len(all_x))
-                with dest.with_suffix('.partial').open('wb') as f:
+                temporary=dest.with_suffix(f'.{os.getpid()}.partial')
+                with temporary.open('wb') as f:
                     np.savez_compressed(f, x=np.asarray(all_x, dtype='f4'), sq=np.array(squares,'i2'),
                                         starts=np.array(starts), labels=np.array(labels), black=np.array(sides))
-                dest.with_suffix('.partial').replace(dest)
+                temporary.replace(dest)
             yield game, dest
             if (i+1)%10 == 0:
                 print(f'特征缓存：{i+1}/{len(games)}', flush=True)

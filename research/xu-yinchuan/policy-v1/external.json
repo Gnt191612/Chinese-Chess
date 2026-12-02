@@ -1,0 +1,1948 @@
+{
+  "training_games": 1474,
+  "rows": [
+    {
+      "id": "corpus-18391",
+      "date": "2019-12-04",
+      "event": "2019年第08届碧桂园杯全国象棋冠军邀请赛",
+      "sequence": "786e90abfd566389cc418423f6607da5dd25614191071a29966e49e703853885",
+      "black_is_target": false,
+      "black_plies": 37,
+      "n": 37,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.2086520248856387,
+          "top1": 15,
+          "top3": 21,
+          "early_nll_sum": 15.40982249679012,
+          "later_nll_sum": 66.31030242397853
+        },
+        "opponent": {
+          "nll": 2.194164081884487,
+          "top1": 15,
+          "top3": 24,
+          "early_nll_sum": 15.52672780147461,
+          "later_nll_sum": 65.65734322825142
+        },
+        "shared": {
+          "nll": 2.1980330549693976,
+          "top1": 15,
+          "top3": 21,
+          "early_nll_sum": 15.331704686981498,
+          "later_nll_sum": 65.99551834688621
+        }
+      }
+    },
+    {
+      "id": "corpus-18398",
+      "date": "2019-12-04",
+      "event": "2019年第08届碧桂园杯全国象棋冠军邀请赛",
+      "sequence": "644b2dedf0c5c43e99a2827f0f5d6daeca376915d66e564d3d430ef11601a5df",
+      "black_is_target": true,
+      "black_plies": 43,
+      "n": 43,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.8524972595836378,
+          "top1": 12,
+          "top3": 17,
+          "early_nll_sum": 24.926207010453638,
+          "later_nll_sum": 97.73117515164277
+        },
+        "opponent": {
+          "nll": 2.8990409366327192,
+          "top1": 9,
+          "top3": 18,
+          "early_nll_sum": 25.620269954032203,
+          "later_nll_sum": 99.0384903211747
+        },
+        "shared": {
+          "nll": 2.8758280300513674,
+          "top1": 10,
+          "top3": 16,
+          "early_nll_sum": 25.36223601342253,
+          "later_nll_sum": 98.29836927878625
+        }
+      }
+    },
+    {
+      "id": "corpus-18409",
+      "date": "2019-12-05",
+      "event": "2019年第08届碧桂园杯全国象棋冠军邀请赛",
+      "sequence": "5fc71f555d85b1fdef6b099c7580b7c61131efd5ea796560f1ce0a3cfa3a5ffe",
+      "black_is_target": false,
+      "black_plies": 47,
+      "n": 47,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.6062371621318365,
+          "top1": 18,
+          "top3": 22,
+          "early_nll_sum": 28.08538537677091,
+          "later_nll_sum": 94.4077612434254
+        },
+        "opponent": {
+          "nll": 2.614868933739246,
+          "top1": 17,
+          "top3": 24,
+          "early_nll_sum": 27.565420172458417,
+          "later_nll_sum": 95.33341971328615
+        },
+        "shared": {
+          "nll": 2.608273000753336,
+          "top1": 19,
+          "top3": 24,
+          "early_nll_sum": 27.7524757982097,
+          "later_nll_sum": 94.8363552371971
+        }
+      }
+    },
+    {
+      "id": "corpus-18415",
+      "date": "2019-12-05",
+      "event": "2019年第08届碧桂园杯全国象棋冠军邀请赛",
+      "sequence": "559f10c4de86d90270c2369e2b6100ac22909d91fe6986ca8e7fb74ae73beb7f",
+      "black_is_target": true,
+      "black_plies": 35,
+      "n": 35,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.603180653342711,
+          "top1": 9,
+          "top3": 15,
+          "early_nll_sum": 27.812050697584024,
+          "later_nll_sum": 63.29927216941084
+        },
+        "opponent": {
+          "nll": 2.5404335992006537,
+          "top1": 11,
+          "top3": 13,
+          "early_nll_sum": 26.340014703746565,
+          "later_nll_sum": 62.57516126827631
+        },
+        "shared": {
+          "nll": 2.5628075709650906,
+          "top1": 11,
+          "top3": 13,
+          "early_nll_sum": 26.794689136472737,
+          "later_nll_sum": 62.90357584730542
+        }
+      }
+    },
+    {
+      "id": "corpus-18416",
+      "date": "2019-12-05",
+      "event": "2019年第08届碧桂园杯全国象棋冠军邀请赛",
+      "sequence": "fcc3c42b45bbe8de33b6ee51dbf7d2bdb653abbcb6613ce2a33ad867dcd6e6c2",
+      "black_is_target": false,
+      "black_plies": 30,
+      "n": 30,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.6792617452906,
+          "top1": 6,
+          "top3": 13,
+          "early_nll_sum": 29.005242019026536,
+          "later_nll_sum": 51.37261033969146
+        },
+        "opponent": {
+          "nll": 2.614680012554631,
+          "top1": 8,
+          "top3": 12,
+          "early_nll_sum": 27.61048511980329,
+          "later_nll_sum": 50.82991525683564
+        },
+        "shared": {
+          "nll": 2.6357823336335864,
+          "top1": 7,
+          "top3": 12,
+          "early_nll_sum": 28.0715737797634,
+          "later_nll_sum": 51.00189622924419
+        }
+      }
+    },
+    {
+      "id": "corpus-26685",
+      "date": "2019-10-11",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "ef568dbc439bdbc179dd6960e7e0dad9e9aa1a28593fbe85492bae283b6635b8",
+      "black_is_target": true,
+      "black_plies": 63,
+      "n": 63,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.5709708002079,
+          "top1": 15,
+          "top3": 32,
+          "early_nll_sum": 31.772093230200714,
+          "later_nll_sum": 130.19906718289698
+        },
+        "opponent": {
+          "nll": 2.609147857913959,
+          "top1": 14,
+          "top3": 31,
+          "early_nll_sum": 33.084156908717,
+          "later_nll_sum": 131.29215813986244
+        },
+        "shared": {
+          "nll": 2.587071874748586,
+          "top1": 15,
+          "top3": 31,
+          "early_nll_sum": 32.288211199022356,
+          "later_nll_sum": 130.69731691013854
+        }
+      }
+    },
+    {
+      "id": "corpus-26739",
+      "date": "2019-10-13",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "7e1f4717b1f5dffa952412c9bf337634cd8f759646128e3c4e2b3a00db197387",
+      "black_is_target": true,
+      "black_plies": 44,
+      "n": 42,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4462270245226088,
+          "top1": 13,
+          "top3": 21,
+          "early_nll_sum": 31.13515562493795,
+          "later_nll_sum": 71.60637940501161
+        },
+        "opponent": {
+          "nll": 2.481372511719834,
+          "top1": 13,
+          "top3": 20,
+          "early_nll_sum": 30.506051808543457,
+          "later_nll_sum": 73.71159368368957
+        },
+        "shared": {
+          "nll": 2.459437636326077,
+          "top1": 13,
+          "top3": 20,
+          "early_nll_sum": 30.64302560772653,
+          "later_nll_sum": 72.6533551179687
+        }
+      }
+    },
+    {
+      "id": "corpus-34423",
+      "date": "2019-05-26",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "865fed5a6a3bebce4dd156e88b726fdf8a629c56b03a058b381932998c19871e",
+      "black_is_target": true,
+      "black_plies": 48,
+      "n": 48,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.3939009163514022,
+          "top1": 12,
+          "top3": 24,
+          "early_nll_sum": 7.4463067021685365,
+          "later_nll_sum": 107.46093728269875
+        },
+        "opponent": {
+          "nll": 2.3751547129484654,
+          "top1": 12,
+          "top3": 26,
+          "early_nll_sum": 7.776098595852831,
+          "later_nll_sum": 106.23132762567353
+        },
+        "shared": {
+          "nll": 2.3820036580727826,
+          "top1": 12,
+          "top3": 26,
+          "early_nll_sum": 7.571341339081511,
+          "later_nll_sum": 106.76483424841204
+        }
+      }
+    },
+    {
+      "id": "corpus-34453",
+      "date": "2019-05-27",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "a41426239da029dd91705ee89d73a533c2212d2498793faeadd324b16d576366",
+      "black_is_target": false,
+      "black_plies": 50,
+      "n": 50,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.342235476889288,
+          "top1": 16,
+          "top3": 32,
+          "early_nll_sum": 26.816511128455026,
+          "later_nll_sum": 90.29526271600938
+        },
+        "opponent": {
+          "nll": 2.3869478067459484,
+          "top1": 15,
+          "top3": 29,
+          "early_nll_sum": 27.50074244300437,
+          "later_nll_sum": 91.84664789429306
+        },
+        "shared": {
+          "nll": 2.3631266889625966,
+          "top1": 15,
+          "top3": 32,
+          "early_nll_sum": 27.121718031825587,
+          "later_nll_sum": 91.03461641630423
+        }
+      }
+    },
+    {
+      "id": "corpus-34500",
+      "date": "2019-05-28",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "a18ec144d8a514743fe0fc4d5b3e26434b08d5653af9c791fe53ad942bb56999",
+      "black_is_target": true,
+      "black_plies": 35,
+      "n": 34,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.63301498053529,
+          "top1": 11,
+          "top3": 18,
+          "early_nll_sum": 18.607646980393493,
+          "later_nll_sum": 70.91486235780638
+        },
+        "opponent": {
+          "nll": 2.6214416951838913,
+          "top1": 10,
+          "top3": 20,
+          "early_nll_sum": 18.923588334536188,
+          "later_nll_sum": 70.20542930171611
+        },
+        "shared": {
+          "nll": 2.624497781948956,
+          "top1": 10,
+          "top3": 19,
+          "early_nll_sum": 18.787350689407543,
+          "later_nll_sum": 70.44557389685697
+        }
+      }
+    },
+    {
+      "id": "corpus-34519",
+      "date": "2019-05-29",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "ac4faace35c84eb634df84ea8523c84a98e50f6e9a6961660e884b95d32769bb",
+      "black_is_target": false,
+      "black_plies": 35,
+      "n": 35,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.661088316386385,
+          "top1": 9,
+          "top3": 17,
+          "early_nll_sum": 24.50641315363527,
+          "later_nll_sum": 68.6316779198882
+        },
+        "opponent": {
+          "nll": 2.6191123711894404,
+          "top1": 10,
+          "top3": 18,
+          "early_nll_sum": 23.47860966574819,
+          "later_nll_sum": 68.19032332588222
+        },
+        "shared": {
+          "nll": 2.6344690944010436,
+          "top1": 9,
+          "top3": 16,
+          "early_nll_sum": 23.835701550268155,
+          "later_nll_sum": 68.37071675376836
+        }
+      }
+    },
+    {
+      "id": "corpus-34866",
+      "date": "2019-06-18",
+      "event": "2019年中国\\u00B7辉南“龙湾杯”全国象棋精英快棋赛",
+      "sequence": "0761d17de7e18833b15e8edc157559b1f31724af9524cdecd42b6cfa0f14b4b5",
+      "black_is_target": false,
+      "black_plies": 58,
+      "n": 53,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.8470488212854264,
+          "top1": 17,
+          "top3": 26,
+          "early_nll_sum": 31.889264159170136,
+          "later_nll_sum": 119.00432336895743
+        },
+        "opponent": {
+          "nll": 2.810888395871729,
+          "top1": 18,
+          "top3": 26,
+          "early_nll_sum": 32.394381913940734,
+          "later_nll_sum": 116.58270306726085
+        },
+        "shared": {
+          "nll": 2.8257684890024235,
+          "top1": 17,
+          "top3": 27,
+          "early_nll_sum": 32.10267002874341,
+          "later_nll_sum": 117.66305988838506
+        }
+      }
+    },
+    {
+      "id": "corpus-34869",
+      "date": "2019-06-18",
+      "event": "2019年中国\\u00B7辉南“龙湾杯”全国象棋精英快棋赛",
+      "sequence": "cb85178bdeb326500f2f2edc0f8fc68fb70a4bbdc47de670b4a1f404b4d2e657",
+      "black_is_target": true,
+      "black_plies": 24,
+      "n": 24,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.203410516587523,
+          "top1": 9,
+          "top3": 16,
+          "early_nll_sum": 27.544950286942107,
+          "later_nll_sum": 25.33690211115844
+        },
+        "opponent": {
+          "nll": 2.143578514402652,
+          "top1": 10,
+          "top3": 16,
+          "early_nll_sum": 26.295969002098907,
+          "later_nll_sum": 25.149915343564736
+        },
+        "shared": {
+          "nll": 2.1672920302080407,
+          "top1": 9,
+          "top3": 16,
+          "early_nll_sum": 26.824554068043074,
+          "later_nll_sum": 25.19045465694991
+        }
+      }
+    },
+    {
+      "id": "corpus-34870",
+      "date": "2019-06-18",
+      "event": "2019年中国\\u00B7辉南“龙湾杯”全国象棋精英快棋赛",
+      "sequence": "113c96cbfeec3b449aa28ae36ca518048cf59ad89a9a848410001459a470b7db",
+      "black_is_target": false,
+      "black_plies": 46,
+      "n": 45,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.350121756859364,
+          "top1": 20,
+          "top3": 26,
+          "early_nll_sum": 31.140854684864017,
+          "later_nll_sum": 74.61462437380736
+        },
+        "opponent": {
+          "nll": 2.3090981043584633,
+          "top1": 21,
+          "top3": 26,
+          "early_nll_sum": 29.59623511653463,
+          "later_nll_sum": 74.31317957959622
+        },
+        "shared": {
+          "nll": 2.323765758076922,
+          "top1": 20,
+          "top3": 26,
+          "early_nll_sum": 30.15707951588487,
+          "later_nll_sum": 74.41237959757662
+        }
+      }
+    },
+    {
+      "id": "corpus-34873",
+      "date": "2019-06-18",
+      "event": "2019年中国\\u00B7辉南“龙湾杯”全国象棋精英快棋赛",
+      "sequence": "480f44714c4402307b30ad8e9ae28a12870766a833fb0a66efe16f0b7171a6d9",
+      "black_is_target": true,
+      "black_plies": 92,
+      "n": 92,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4694383375025795,
+          "top1": 23,
+          "top3": 38,
+          "early_nll_sum": 22.442272877018727,
+          "later_nll_sum": 204.74605417321857
+        },
+        "opponent": {
+          "nll": 2.485537977051526,
+          "top1": 24,
+          "top3": 38,
+          "early_nll_sum": 22.73458300479079,
+          "later_nll_sum": 205.93491088394956
+        },
+        "shared": {
+          "nll": 2.4772953546604177,
+          "top1": 24,
+          "top3": 39,
+          "early_nll_sum": 22.532821953400603,
+          "later_nll_sum": 205.37835067535784
+        }
+      }
+    },
+    {
+      "id": "corpus-34882",
+      "date": "2019-06-19",
+      "event": "2019年中国\\u00B7辉南“龙湾杯”全国象棋精英快棋赛",
+      "sequence": "b5f4f1d748604b6c6a786066f6d47dfcf184c00da5bfbc954c9217f6ed310563",
+      "black_is_target": true,
+      "black_plies": 32,
+      "n": 32,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.5794291532198885,
+          "top1": 8,
+          "top3": 16,
+          "early_nll_sum": 26.167070073284293,
+          "later_nll_sum": 56.374662829752126
+        },
+        "opponent": {
+          "nll": 2.6130211396443532,
+          "top1": 8,
+          "top3": 16,
+          "early_nll_sum": 25.67533790277558,
+          "later_nll_sum": 57.941338565843736
+        },
+        "shared": {
+          "nll": 2.5921468846592193,
+          "top1": 8,
+          "top3": 17,
+          "early_nll_sum": 25.852818900120372,
+          "later_nll_sum": 57.09588140897466
+        }
+      }
+    },
+    {
+      "id": "corpus-34883",
+      "date": "2019-06-19",
+      "event": "2019年中国\\u00B7辉南“龙湾杯”全国象棋精英快棋赛",
+      "sequence": "aba622fbfcdb9f53bad8f104f5999dd25093ba638daade333ad83534d583ad8e",
+      "black_is_target": false,
+      "black_plies": 69,
+      "n": 67,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.6386188675974913,
+          "top1": 18,
+          "top3": 34,
+          "early_nll_sum": 38.92005875201197,
+          "later_nll_sum": 137.86740537701994
+        },
+        "opponent": {
+          "nll": 2.6131403785748892,
+          "top1": 19,
+          "top3": 35,
+          "early_nll_sum": 38.28873583015843,
+          "later_nll_sum": 136.79166953435913
+        },
+        "shared": {
+          "nll": 2.623361066671407,
+          "top1": 20,
+          "top3": 35,
+          "early_nll_sum": 38.4927088355228,
+          "later_nll_sum": 137.2724826314615
+        }
+      }
+    },
+    {
+      "id": "corpus-63088",
+      "date": "2019-10-23",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "1b493b5987ab9110176187075d0a7aef82f96bd7eccb462d2ef373fc9d1dde2b",
+      "black_is_target": true,
+      "black_plies": 27,
+      "n": 27,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.467251190611211,
+          "top1": 7,
+          "top3": 16,
+          "early_nll_sum": 24.297225168754437,
+          "later_nll_sum": 42.31855697774826
+        },
+        "opponent": {
+          "nll": 2.4859132309969367,
+          "top1": 7,
+          "top3": 17,
+          "early_nll_sum": 24.95892810705475,
+          "later_nll_sum": 42.160729129862546
+        },
+        "shared": {
+          "nll": 2.473107858763274,
+          "top1": 6,
+          "top3": 17,
+          "early_nll_sum": 24.567839577016983,
+          "later_nll_sum": 42.20607260959141
+        }
+      }
+    },
+    {
+      "id": "corpus-63110",
+      "date": "2019-10-24",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "9023b3ae93b2883b646c3311adbbca01a4371b4804b359b9a364b9aaa29697fa",
+      "black_is_target": false,
+      "black_plies": 38,
+      "n": 38,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.668760006904588,
+          "top1": 10,
+          "top3": 19,
+          "early_nll_sum": 31.245341951047923,
+          "later_nll_sum": 70.16753831132642
+        },
+        "opponent": {
+          "nll": 2.6880667235580655,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 31.29298862204597,
+          "later_nll_sum": 70.85354687316052
+        },
+        "shared": {
+          "nll": 2.6762906834225815,
+          "top1": 10,
+          "top3": 19,
+          "early_nll_sum": 31.197992033967346,
+          "later_nll_sum": 70.50105393609077
+        }
+      }
+    },
+    {
+      "id": "corpus-63121",
+      "date": "2019-10-25",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "0f48b80ad88249322e9ee27868764af99a468da02540463f4daa8bd7c02ef4ea",
+      "black_is_target": false,
+      "black_plies": 55,
+      "n": 55,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.299012472265795,
+          "top1": 19,
+          "top3": 31,
+          "early_nll_sum": 16.904784046332573,
+          "later_nll_sum": 109.54090192828617
+        },
+        "opponent": {
+          "nll": 2.3499553411147196,
+          "top1": 19,
+          "top3": 28,
+          "early_nll_sum": 18.810184512201573,
+          "later_nll_sum": 110.43735924910798
+        },
+        "shared": {
+          "nll": 2.3254239435445334,
+          "top1": 19,
+          "top3": 28,
+          "early_nll_sum": 17.892586760535636,
+          "later_nll_sum": 110.0057301344137
+        }
+      }
+    },
+    {
+      "id": "corpus-63144",
+      "date": "2019-10-26",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "2968fa51badc6e4cb1976ee07d53e22facd1dc53bbbc3927e6adda3d5bfb2a53",
+      "black_is_target": false,
+      "black_plies": 29,
+      "n": 29,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 1.73615112424752,
+          "top1": 16,
+          "top3": 20,
+          "early_nll_sum": 13.781051340158072,
+          "later_nll_sum": 36.56733126302002
+        },
+        "opponent": {
+          "nll": 1.76568560239267,
+          "top1": 15,
+          "top3": 20,
+          "early_nll_sum": 14.72631629428619,
+          "later_nll_sum": 36.47856617510125
+        },
+        "shared": {
+          "nll": 1.7527258350979642,
+          "top1": 15,
+          "top3": 20,
+          "early_nll_sum": 14.29768294448591,
+          "later_nll_sum": 36.531366273355054
+        }
+      }
+    },
+    {
+      "id": "corpus-63313",
+      "date": "2019-11-01",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "2cea514c6f978ab74dc8cc9d206fc4cf68561aed296402877e2c20acbc3064fb",
+      "black_is_target": false,
+      "black_plies": 102,
+      "n": 99,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.722748281180801,
+          "top1": 15,
+          "top3": 37,
+          "early_nll_sum": 34.39684561989888,
+          "later_nll_sum": 235.1552342170005
+        },
+        "opponent": {
+          "nll": 2.7145195406558167,
+          "top1": 17,
+          "top3": 41,
+          "early_nll_sum": 33.17313398412881,
+          "later_nll_sum": 235.56430054079706
+        },
+        "shared": {
+          "nll": 2.714404800538977,
+          "top1": 17,
+          "top3": 38,
+          "early_nll_sum": 33.630290556576945,
+          "later_nll_sum": 235.09578469678178
+        }
+      }
+    },
+    {
+      "id": "corpus-63329",
+      "date": "2019-11-02",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "26dfe1dd7544756a9efb01a6c4c0d70186b4150f5ea8fca88f99f1ab409a8cee",
+      "black_is_target": false,
+      "black_plies": 31,
+      "n": 31,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.3617464028104207,
+          "top1": 10,
+          "top3": 18,
+          "early_nll_sum": 27.436236237230332,
+          "later_nll_sum": 45.777902249892705
+        },
+        "opponent": {
+          "nll": 2.3225159423323674,
+          "top1": 13,
+          "top3": 17,
+          "early_nll_sum": 26.00517513364818,
+          "later_nll_sum": 45.9928190786552
+        },
+        "shared": {
+          "nll": 2.3336326618187644,
+          "top1": 12,
+          "top3": 18,
+          "early_nll_sum": 26.479079084412668,
+          "later_nll_sum": 45.863533431969024
+        }
+      }
+    },
+    {
+      "id": "corpus-63356",
+      "date": "2019-11-03",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "119f554f9d4c0c347949b3e8e550701f32e55b3117e6b8df0bb340027b0ce640",
+      "black_is_target": false,
+      "black_plies": 25,
+      "n": 25,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 1.8510489640703827,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 19.644603900773742,
+          "later_nll_sum": 26.63162020098582
+        },
+        "opponent": {
+          "nll": 1.8557747253559724,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 19.534947127205566,
+          "later_nll_sum": 26.859421006693747
+        },
+        "shared": {
+          "nll": 1.846674626674705,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 19.455255032759798,
+          "later_nll_sum": 26.711610634107824
+        }
+      }
+    },
+    {
+      "id": "corpus-74373",
+      "date": "2020-09-19",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "d11c97c49e20bb01d6f2efd1c0226646a340200f5a1f16ca4663f9f5d1bc9ba8",
+      "black_is_target": false,
+      "black_plies": 60,
+      "n": 60,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.6912214031862574,
+          "top1": 10,
+          "top3": 33,
+          "early_nll_sum": 32.98309747030046,
+          "later_nll_sum": 128.490186720875
+        },
+        "opponent": {
+          "nll": 2.6584599812733436,
+          "top1": 13,
+          "top3": 29,
+          "early_nll_sum": 33.16441917589007,
+          "later_nll_sum": 126.34317970051056
+        },
+        "shared": {
+          "nll": 2.6666026825764324,
+          "top1": 13,
+          "top3": 32,
+          "early_nll_sum": 32.85215998400505,
+          "later_nll_sum": 127.14400097058092
+        }
+      }
+    },
+    {
+      "id": "corpus-74394",
+      "date": "2020-09-20",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "606eb32e14fba37724767c2102f7454681faf4776427cfd0b9105d2f017c5603",
+      "black_is_target": false,
+      "black_plies": 63,
+      "n": 61,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4759002035357414,
+          "top1": 25,
+          "top3": 36,
+          "early_nll_sum": 21.98162015438515,
+          "later_nll_sum": 129.04829226129505
+        },
+        "opponent": {
+          "nll": 2.4747812444770725,
+          "top1": 25,
+          "top3": 36,
+          "early_nll_sum": 21.15852630734,
+          "later_nll_sum": 129.80312960576143
+        },
+        "shared": {
+          "nll": 2.473817473907404,
+          "top1": 24,
+          "top3": 36,
+          "early_nll_sum": 21.471323132660675,
+          "later_nll_sum": 129.43154277569096
+        }
+      }
+    },
+    {
+      "id": "corpus-74410",
+      "date": "2020-09-20",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "88d7149a7beae8a13edc7df958d0931a8664341406113af246dc3eab70f64ec3",
+      "black_is_target": true,
+      "black_plies": 22,
+      "n": 22,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 1.941042960664012,
+          "top1": 10,
+          "top3": 13,
+          "early_nll_sum": 25.191119985444747,
+          "later_nll_sum": 17.511825149163514
+        },
+        "opponent": {
+          "nll": 1.9615229526336706,
+          "top1": 10,
+          "top3": 14,
+          "early_nll_sum": 24.985730855494324,
+          "later_nll_sum": 18.16777410244643
+        },
+        "shared": {
+          "nll": 1.9421694299908345,
+          "top1": 10,
+          "top3": 13,
+          "early_nll_sum": 24.88386705779463,
+          "later_nll_sum": 17.843860402003735
+        }
+      }
+    },
+    {
+      "id": "corpus-74441",
+      "date": "2020-09-21",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "a5389497d5b4a79660137b7eebad20ffd3f9a2d8a3159ba55d175837b1dca65c",
+      "black_is_target": true,
+      "black_plies": 35,
+      "n": 35,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4542611220753443,
+          "top1": 9,
+          "top3": 19,
+          "early_nll_sum": 23.790892289959366,
+          "later_nll_sum": 62.108246982677706
+        },
+        "opponent": {
+          "nll": 2.5034982171804216,
+          "top1": 9,
+          "top3": 20,
+          "early_nll_sum": 25.901821098177773,
+          "later_nll_sum": 61.72061650313699
+        },
+        "shared": {
+          "nll": 2.473888811368155,
+          "top1": 9,
+          "top3": 19,
+          "early_nll_sum": 24.726351963698928,
+          "later_nll_sum": 61.859756434186465
+        }
+      }
+    },
+    {
+      "id": "corpus-74477",
+      "date": "2020-09-22",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "89d310377a56e703ffb776c0b7f8610e6851f031692ca3702023d6a05c4d5361",
+      "black_is_target": false,
+      "black_plies": 24,
+      "n": 24,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.1386001201115277,
+          "top1": 11,
+          "top3": 17,
+          "early_nll_sum": 24.574369298783136,
+          "later_nll_sum": 26.752033583893525
+        },
+        "opponent": {
+          "nll": 2.1472285579783166,
+          "top1": 11,
+          "top3": 16,
+          "early_nll_sum": 24.093806846813887,
+          "later_nll_sum": 27.439678544665703
+        },
+        "shared": {
+          "nll": 2.1388958642026856,
+          "top1": 11,
+          "top3": 16,
+          "early_nll_sum": 24.242796490212523,
+          "later_nll_sum": 27.090704250651928
+        }
+      }
+    },
+    {
+      "id": "corpus-74500",
+      "date": "2020-09-22",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "a2a09c19ede2513dbe123e6ac4ceea557554cd964357d381279a924f10a00e6b",
+      "black_is_target": false,
+      "black_plies": 24,
+      "n": 24,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.512393517930317,
+          "top1": 7,
+          "top3": 11,
+          "early_nll_sum": 26.43066472422659,
+          "later_nll_sum": 33.86677970610101
+        },
+        "opponent": {
+          "nll": 2.552151923424956,
+          "top1": 7,
+          "top3": 11,
+          "early_nll_sum": 27.446932310475447,
+          "later_nll_sum": 33.8047138517235
+        },
+        "shared": {
+          "nll": 2.527789518299519,
+          "top1": 7,
+          "top3": 11,
+          "early_nll_sum": 26.88817422572636,
+          "later_nll_sum": 33.77877421346211
+        }
+      }
+    },
+    {
+      "id": "corpus-74514",
+      "date": "2020-09-23",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "1e9f77f620cd59ebf2f2e89ee218d140b33b11c50b0a5a5b700f3168279e3f3b",
+      "black_is_target": false,
+      "black_plies": 30,
+      "n": 29,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.96063536814803,
+          "top1": 8,
+          "top3": 9,
+          "early_nll_sum": 27.836670195595357,
+          "later_nll_sum": 58.0217554806975
+        },
+        "opponent": {
+          "nll": 2.858472070679695,
+          "top1": 7,
+          "top3": 10,
+          "early_nll_sum": 26.4313648228963,
+          "later_nll_sum": 56.46432522681482
+        },
+        "shared": {
+          "nll": 2.89740889927938,
+          "top1": 8,
+          "top3": 10,
+          "early_nll_sum": 26.91080861467543,
+          "later_nll_sum": 57.1140494644266
+        }
+      }
+    },
+    {
+      "id": "corpus-74536",
+      "date": "2020-09-24",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "a27aef0cc0af693133e15ace2f15aec600ff052db1d15e80193431b3201e078b",
+      "black_is_target": true,
+      "black_plies": 45,
+      "n": 44,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.628726167758136,
+          "top1": 8,
+          "top3": 20,
+          "early_nll_sum": 26.431762614001485,
+          "later_nll_sum": 89.23218876735652
+        },
+        "opponent": {
+          "nll": 2.5943674749244328,
+          "top1": 9,
+          "top3": 20,
+          "early_nll_sum": 25.898921864177797,
+          "later_nll_sum": 88.25324703249727
+        },
+        "shared": {
+          "nll": 2.60674124304091,
+          "top1": 9,
+          "top3": 20,
+          "early_nll_sum": 26.050352824993773,
+          "later_nll_sum": 88.64626186880628
+        }
+      }
+    },
+    {
+      "id": "corpus-74584",
+      "date": "2020-09-25",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "c79df9a00f225b2133e7027d7236b5a7aa45a5b4db51b790a66788dd106a2faa",
+      "black_is_target": true,
+      "black_plies": 52,
+      "n": 52,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4608654063736703,
+          "top1": 14,
+          "top3": 28,
+          "early_nll_sum": 23.56836468621989,
+          "later_nll_sum": 104.39663644521099
+        },
+        "opponent": {
+          "nll": 2.4194268740172866,
+          "top1": 14,
+          "top3": 30,
+          "early_nll_sum": 21.69252487573352,
+          "later_nll_sum": 104.11767257316538
+        },
+        "shared": {
+          "nll": 2.43955537571682,
+          "top1": 13,
+          "top3": 31,
+          "early_nll_sum": 22.67376438992553,
+          "later_nll_sum": 104.1831151473491
+        }
+      }
+    },
+    {
+      "id": "corpus-74595",
+      "date": "2020-09-24",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "e83c694130acd30e4cb7df5f1651658e2afbc4b979cc3883bc4b3781fcf5ec73",
+      "black_is_target": true,
+      "black_plies": 29,
+      "n": 29,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.502949880578843,
+          "top1": 10,
+          "top3": 15,
+          "early_nll_sum": 31.080126797633888,
+          "later_nll_sum": 41.505419739152536
+        },
+        "opponent": {
+          "nll": 2.504355122564154,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 30.99614232178503,
+          "later_nll_sum": 41.63015623257543
+        },
+        "shared": {
+          "nll": 2.5002552993383262,
+          "top1": 11,
+          "top3": 15,
+          "early_nll_sum": 30.99588188285533,
+          "later_nll_sum": 41.511521797956135
+        }
+      }
+    },
+    {
+      "id": "corpus-74625",
+      "date": "2020-09-26",
+      "event": "2020年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "58b73a376d290cc30cdb0a8a2e4bf5ff1582bd40df0214c186b833eba09de32a",
+      "black_is_target": false,
+      "black_plies": 27,
+      "n": 27,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.232717002484995,
+          "top1": 8,
+          "top3": 17,
+          "early_nll_sum": 23.301264492084222,
+          "later_nll_sum": 36.98209457501065
+        },
+        "opponent": {
+          "nll": 2.222192768899922,
+          "top1": 8,
+          "top3": 17,
+          "early_nll_sum": 22.783399520003083,
+          "later_nll_sum": 37.215805240294806
+        },
+        "shared": {
+          "nll": 2.2225471975831863,
+          "top1": 8,
+          "top3": 17,
+          "early_nll_sum": 22.9266496226291,
+          "later_nll_sum": 37.08212471211694
+        }
+      }
+    },
+    {
+      "id": "corpus-77820",
+      "date": "2019-08-17",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "67946e02728611fee0f3177752617ecf795567c24db6c18641ab18e7752f4f00",
+      "black_is_target": true,
+      "black_plies": 64,
+      "n": 64,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.470373202724698,
+          "top1": 20,
+          "top3": 32,
+          "early_nll_sum": 22.48300682935997,
+          "later_nll_sum": 135.62087814502067
+        },
+        "opponent": {
+          "nll": 2.5015321590522603,
+          "top1": 18,
+          "top3": 30,
+          "early_nll_sum": 23.062770132420255,
+          "later_nll_sum": 137.03528804692436
+        },
+        "shared": {
+          "nll": 2.4845713047273508,
+          "top1": 19,
+          "top3": 31,
+          "early_nll_sum": 22.685821125682818,
+          "later_nll_sum": 136.32674237686766
+        }
+      }
+    },
+    {
+      "id": "corpus-77851",
+      "date": "2019-08-18",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "46b01135b1832edaa4dcb7e40fb0495fc884dfb549a538cdbf020cf30134def2",
+      "black_is_target": false,
+      "black_plies": 42,
+      "n": 40,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4417169835830803,
+          "top1": 14,
+          "top3": 22,
+          "early_nll_sum": 23.67012067979261,
+          "later_nll_sum": 73.99855866353059
+        },
+        "opponent": {
+          "nll": 2.454278902171088,
+          "top1": 15,
+          "top3": 24,
+          "early_nll_sum": 22.448300299068396,
+          "later_nll_sum": 75.72285578777512
+        },
+        "shared": {
+          "nll": 2.4420927209205456,
+          "top1": 14,
+          "top3": 23,
+          "early_nll_sum": 22.930053191592535,
+          "later_nll_sum": 74.75365564522929
+        }
+      }
+    },
+    {
+      "id": "corpus-77900",
+      "date": "2019-08-19",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "1fc54d069ca6566518b083584440146f2e2c91948a6eafa581f4736285a4fcab",
+      "black_is_target": true,
+      "black_plies": 26,
+      "n": 26,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 1.5911206939784768,
+          "top1": 13,
+          "top3": 19,
+          "early_nll_sum": 9.86164603895804,
+          "later_nll_sum": 31.50749200448235
+        },
+        "opponent": {
+          "nll": 1.5856267108888387,
+          "top1": 13,
+          "top3": 20,
+          "early_nll_sum": 9.429522948275682,
+          "later_nll_sum": 31.796771534834114
+        },
+        "shared": {
+          "nll": 1.58529151660032,
+          "top1": 13,
+          "top3": 20,
+          "early_nll_sum": 9.532491254955964,
+          "later_nll_sum": 31.68508817665235
+        }
+      }
+    },
+    {
+      "id": "corpus-77930",
+      "date": "2019-08-20",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "199d198b410d9b6f556fb3d91f0a0575d22d6ff5103d52249ed39597ae674596",
+      "black_is_target": true,
+      "black_plies": 23,
+      "n": 23,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.0503736678169084,
+          "top1": 9,
+          "top3": 11,
+          "early_nll_sum": 20.026605952187023,
+          "later_nll_sum": 27.131988407601867
+        },
+        "opponent": {
+          "nll": 1.9967500288366673,
+          "top1": 9,
+          "top3": 14,
+          "early_nll_sum": 20.063161268654923,
+          "later_nll_sum": 25.862089394588416
+        },
+        "shared": {
+          "nll": 2.015750314638446,
+          "top1": 9,
+          "top3": 14,
+          "early_nll_sum": 19.948325665622093,
+          "later_nll_sum": 26.41393157106217
+        }
+      }
+    },
+    {
+      "id": "corpus-78215",
+      "date": "2019-09-06",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "be7d5454950f806b5d0d6716e77fd1605d2f2681295bbd435fcae5f3320545bd",
+      "black_is_target": true,
+      "black_plies": 37,
+      "n": 37,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.832659102631242,
+          "top1": 9,
+          "top3": 17,
+          "early_nll_sum": 41.43758758019979,
+          "later_nll_sum": 63.37079921715618
+        },
+        "opponent": {
+          "nll": 2.7630921795635897,
+          "top1": 9,
+          "top3": 18,
+          "early_nll_sum": 38.86530521924307,
+          "later_nll_sum": 63.369105424609764
+        },
+        "shared": {
+          "nll": 2.795163625677884,
+          "top1": 9,
+          "top3": 18,
+          "early_nll_sum": 40.02739376287789,
+          "later_nll_sum": 63.39366038720379
+        }
+      }
+    },
+    {
+      "id": "corpus-78228",
+      "date": "2019-09-08",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "7d442ed1051eac635ebc24a72bcea11c36a7a597be6e90079c0fa7b46033cf8e",
+      "black_is_target": false,
+      "black_plies": 30,
+      "n": 30,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.666214889064818,
+          "top1": 5,
+          "top3": 9,
+          "early_nll_sum": 26.73980888244823,
+          "later_nll_sum": 53.24663778949633
+        },
+        "opponent": {
+          "nll": 2.6886398947798256,
+          "top1": 5,
+          "top3": 8,
+          "early_nll_sum": 28.1418136404689,
+          "later_nll_sum": 52.51738320292586
+        },
+        "shared": {
+          "nll": 2.674988678489159,
+          "top1": 5,
+          "top3": 8,
+          "early_nll_sum": 27.454570114071366,
+          "later_nll_sum": 52.79509024060344
+        }
+      }
+    },
+    {
+      "id": "corpus-78493",
+      "date": "2019-09-15",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "b849cb969610a9adb3d5be011da6ce808afb4170b22256cf3f32c3e04ed0bd84",
+      "black_is_target": false,
+      "black_plies": 34,
+      "n": 34,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.526298871335041,
+          "top1": 7,
+          "top3": 19,
+          "early_nll_sum": 28.666563223019914,
+          "later_nll_sum": 57.22759840237148
+        },
+        "opponent": {
+          "nll": 2.535068830754042,
+          "top1": 8,
+          "top3": 16,
+          "early_nll_sum": 28.19585224044117,
+          "later_nll_sum": 57.996488005196255
+        },
+        "shared": {
+          "nll": 2.5239482984963844,
+          "top1": 7,
+          "top3": 16,
+          "early_nll_sum": 28.1796163680779,
+          "later_nll_sum": 57.634625780799176
+        }
+      }
+    },
+    {
+      "id": "corpus-78639",
+      "date": "2019-09-17",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "a2e78a95a4f972be60d055ff1d597fdf687d9ccdf208785bf27ed4b6c17eaf8d",
+      "black_is_target": false,
+      "black_plies": 32,
+      "n": 32,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.7096880268794883,
+          "top1": 11,
+          "top3": 16,
+          "early_nll_sum": 27.375830272016135,
+          "later_nll_sum": 59.33418658812749
+        },
+        "opponent": {
+          "nll": 2.6642069081232886,
+          "top1": 13,
+          "top3": 16,
+          "early_nll_sum": 26.797695807320956,
+          "later_nll_sum": 58.45692525262427
+        },
+        "shared": {
+          "nll": 2.6802237999653737,
+          "top1": 11,
+          "top3": 16,
+          "early_nll_sum": 27.01801172733993,
+          "later_nll_sum": 58.74914987155204
+        }
+      }
+    },
+    {
+      "id": "corpus-78666",
+      "date": "2019-09-19",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "28cdd64947d15123566607de7c3d606f17cb1c80de2058d29225a540f0f9c99f",
+      "black_is_target": true,
+      "black_plies": 64,
+      "n": 64,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.8524352366118597,
+          "top1": 17,
+          "top3": 24,
+          "early_nll_sum": 31.04329889588946,
+          "later_nll_sum": 151.51255624726957
+        },
+        "opponent": {
+          "nll": 2.827749487240541,
+          "top1": 18,
+          "top3": 25,
+          "early_nll_sum": 29.88738451399055,
+          "later_nll_sum": 151.08858266940408
+        },
+        "shared": {
+          "nll": 2.8337158999255037,
+          "top1": 17,
+          "top3": 24,
+          "early_nll_sum": 30.230585420311176,
+          "later_nll_sum": 151.12723217492103
+        }
+      }
+    },
+    {
+      "id": "corpus-78675",
+      "date": "2019-09-19",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "304163bbe00ca533f89e1637c095141fbeb950626e611dc084b2fc14632f46cf",
+      "black_is_target": true,
+      "black_plies": 53,
+      "n": 53,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4159946052759698,
+          "top1": 18,
+          "top3": 31,
+          "early_nll_sum": 24.104362176687744,
+          "later_nll_sum": 103.94335190293866
+        },
+        "opponent": {
+          "nll": 2.419419937657075,
+          "top1": 17,
+          "top3": 30,
+          "early_nll_sum": 23.766911804302836,
+          "later_nll_sum": 104.46234489152215
+        },
+        "shared": {
+          "nll": 2.416913854539997,
+          "top1": 16,
+          "top3": 29,
+          "early_nll_sum": 23.907094047853967,
+          "later_nll_sum": 104.18934024276588
+        }
+      }
+    },
+    {
+      "id": "corpus-78676",
+      "date": "2019-09-19",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "3b2608a83b4470c72ef3df0778b2a3d69019573d3fb20f7c7de0ff900e73213d",
+      "black_is_target": false,
+      "black_plies": 91,
+      "n": 89,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.627857098122254,
+          "top1": 18,
+          "top3": 35,
+          "early_nll_sum": 35.58388778417443,
+          "later_nll_sum": 198.29539394870616
+        },
+        "opponent": {
+          "nll": 2.6122946107155744,
+          "top1": 17,
+          "top3": 37,
+          "early_nll_sum": 34.490290875062456,
+          "later_nll_sum": 198.00392947862366
+        },
+        "shared": {
+          "nll": 2.614217120528881,
+          "top1": 19,
+          "top3": 37,
+          "early_nll_sum": 34.652625560582145,
+          "later_nll_sum": 198.0126981664883
+        }
+      }
+    },
+    {
+      "id": "corpus-78685",
+      "date": "2019-09-20",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "9bb3ca8219fb792270fa4ebbcbc17c191c98bc84832b3adc9913340698063fe8",
+      "black_is_target": false,
+      "black_plies": 61,
+      "n": 61,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.6894615673815245,
+          "top1": 12,
+          "top3": 26,
+          "early_nll_sum": 26.860995034056845,
+          "later_nll_sum": 137.1961605762161
+        },
+        "opponent": {
+          "nll": 2.694458440864314,
+          "top1": 14,
+          "top3": 31,
+          "early_nll_sum": 28.34629458776954,
+          "later_nll_sum": 136.0156703049536
+        },
+        "shared": {
+          "nll": 2.691843847101185,
+          "top1": 12,
+          "top3": 29,
+          "early_nll_sum": 27.70785789025397,
+          "later_nll_sum": 136.49461678291834
+        }
+      }
+    },
+    {
+      "id": "corpus-78692",
+      "date": "2019-09-21",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "72617cdc4f2b0db53882d99383ffce06f478142c9c2ed9f67246fbaaffbbd8c9",
+      "black_is_target": true,
+      "black_plies": 92,
+      "n": 89,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.2511839427964184,
+          "top1": 24,
+          "top3": 51,
+          "early_nll_sum": 22.870882874119182,
+          "later_nll_sum": 177.48448803476208
+        },
+        "opponent": {
+          "nll": 2.2812444369358538,
+          "top1": 25,
+          "top3": 52,
+          "early_nll_sum": 24.5780254762754,
+          "later_nll_sum": 178.4527294110156
+        },
+        "shared": {
+          "nll": 2.2667292261305705,
+          "top1": 24,
+          "top3": 53,
+          "early_nll_sum": 23.8413169539533,
+          "later_nll_sum": 177.89758417166743
+        }
+      }
+    },
+    {
+      "id": "corpus-78700",
+      "date": "2019-09-21",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "41ab637a56513916e2b427fac34bd1d81a9d915abff5e0d8fb28996d691dbc62",
+      "black_is_target": false,
+      "black_plies": 54,
+      "n": 50,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.4298790286717877,
+          "top1": 12,
+          "top3": 23,
+          "early_nll_sum": 27.767686895740333,
+          "later_nll_sum": 93.72626453784903
+        },
+        "opponent": {
+          "nll": 2.429697087661396,
+          "top1": 12,
+          "top3": 24,
+          "early_nll_sum": 26.50565150000998,
+          "later_nll_sum": 94.97920288305983
+        },
+        "shared": {
+          "nll": 2.42705235701629,
+          "top1": 12,
+          "top3": 23,
+          "early_nll_sum": 27.029712138073773,
+          "later_nll_sum": 94.32290571274075
+        }
+      }
+    },
+    {
+      "id": "corpus-78711",
+      "date": "2019-09-22",
+      "event": "2019年“一带一路”四川航空\\u00B7熊猫之路杯全球象棋双人赛",
+      "sequence": "0dde30e8e5e41d75e32cbe85f18b91e9b5391e65b6fdb5100f0e2a04fdef14d6",
+      "black_is_target": true,
+      "black_plies": 33,
+      "n": 31,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.491920630051075,
+          "top1": 9,
+          "top3": 16,
+          "early_nll_sum": 19.044499076529352,
+          "later_nll_sum": 58.205040455053975
+        },
+        "opponent": {
+          "nll": 2.3788295442173553,
+          "top1": 12,
+          "top3": 16,
+          "early_nll_sum": 15.681689624834668,
+          "later_nll_sum": 58.06202624590334
+        },
+        "shared": {
+          "nll": 2.433770362333582,
+          "top1": 10,
+          "top3": 16,
+          "early_nll_sum": 17.348761505187007,
+          "later_nll_sum": 58.09811972715404
+        }
+      }
+    },
+    {
+      "id": "corpus-95812",
+      "date": "2019-06-28",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "f9ba8bbf2f85544e6cf6b352e85e4133d3cfee5563758ac93113ba5e67cbd16e",
+      "black_is_target": true,
+      "black_plies": 43,
+      "n": 43,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.716420292964457,
+          "top1": 11,
+          "top3": 20,
+          "early_nll_sum": 23.477451144240757,
+          "later_nll_sum": 93.32862145323087
+        },
+        "opponent": {
+          "nll": 2.716491847958273,
+          "top1": 11,
+          "top3": 22,
+          "early_nll_sum": 23.656373679957248,
+          "later_nll_sum": 93.15277578224851
+        },
+        "shared": {
+          "nll": 2.709713293892233,
+          "top1": 11,
+          "top3": 20,
+          "early_nll_sum": 23.355936916312714,
+          "later_nll_sum": 93.1617347210533
+        }
+      }
+    },
+    {
+      "id": "corpus-95849",
+      "date": "2019-06-30",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "00c2a75eae3ef4ec435730f0757c8e21b408a72baf6798c0de03172ecc38f0e6",
+      "black_is_target": false,
+      "black_plies": 53,
+      "n": 53,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.391197031834532,
+          "top1": 14,
+          "top3": 27,
+          "early_nll_sum": 25.767345992353214,
+          "later_nll_sum": 100.96609669487695
+        },
+        "opponent": {
+          "nll": 2.3980629833399245,
+          "top1": 13,
+          "top3": 26,
+          "early_nll_sum": 24.685278632769162,
+          "later_nll_sum": 102.41205948424687
+        },
+        "shared": {
+          "nll": 2.3930227784461477,
+          "top1": 14,
+          "top3": 26,
+          "early_nll_sum": 25.13830898453908,
+          "later_nll_sum": 101.69189827310676
+        }
+      }
+    },
+    {
+      "id": "corpus-95882",
+      "date": "2019-07-05",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "5de9b4bb1ab2428f7a235eedd15e2844cad6458b1a020d4327602aadc8aca705",
+      "black_is_target": true,
+      "black_plies": 106,
+      "n": 105,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.44152701784025,
+          "top1": 21,
+          "top3": 54,
+          "early_nll_sum": 27.160470840065116,
+          "later_nll_sum": 229.19986603316113
+        },
+        "opponent": {
+          "nll": 2.4570576986750416,
+          "top1": 23,
+          "top3": 50,
+          "early_nll_sum": 27.912018375316794,
+          "later_nll_sum": 230.07903998556256
+        },
+        "shared": {
+          "nll": 2.44724176298074,
+          "top1": 21,
+          "top3": 51,
+          "early_nll_sum": 27.517366768371815,
+          "later_nll_sum": 229.44301834460583
+        }
+      }
+    },
+    {
+      "id": "corpus-95909",
+      "date": "2019-07-07",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "5c912754345b42ae6b9a5f056cd9ff45450063b66e18f7b3c0ae95a90c8786e6",
+      "black_is_target": false,
+      "black_plies": 47,
+      "n": 47,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.6556305636889954,
+          "top1": 10,
+          "top3": 20,
+          "early_nll_sum": 29.434474858558335,
+          "later_nll_sum": 95.38016163482445
+        },
+        "opponent": {
+          "nll": 2.5827383451480945,
+          "top1": 10,
+          "top3": 20,
+          "early_nll_sum": 27.981882999544855,
+          "later_nll_sum": 93.4068192224156
+        },
+        "shared": {
+          "nll": 2.606753317755865,
+          "top1": 10,
+          "top3": 20,
+          "early_nll_sum": 28.29474069171652,
+          "later_nll_sum": 94.22266524280911
+        }
+      }
+    },
+    {
+      "id": "corpus-95974",
+      "date": "2019-07-19",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "8803a09de1b25f4210f2320188a060beb73d624e95aae0076e680fea99230d64",
+      "black_is_target": true,
+      "black_plies": 25,
+      "n": 25,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 1.5612322827368426,
+          "top1": 15,
+          "top3": 18,
+          "early_nll_sum": 13.48046341167616,
+          "later_nll_sum": 25.550343656744896
+        },
+        "opponent": {
+          "nll": 1.5652645224680257,
+          "top1": 15,
+          "top3": 18,
+          "early_nll_sum": 13.678032281163176,
+          "later_nll_sum": 25.453580780537465
+        },
+        "shared": {
+          "nll": 1.5571684797318008,
+          "top1": 15,
+          "top3": 18,
+          "early_nll_sum": 13.417704211017735,
+          "later_nll_sum": 25.511507782277285
+        }
+      }
+    },
+    {
+      "id": "corpus-96008",
+      "date": "2019-07-21",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "c8879227a905a098f009825f6fe2fd6f7c11c15fa63ad3f43d3724445d973a53",
+      "black_is_target": false,
+      "black_plies": 23,
+      "n": 23,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.1086747265439683,
+          "top1": 9,
+          "top3": 14,
+          "early_nll_sum": 22.766461706593812,
+          "later_nll_sum": 25.733057003917466
+        },
+        "opponent": {
+          "nll": 2.0820900290882447,
+          "top1": 9,
+          "top3": 13,
+          "early_nll_sum": 22.250558479019784,
+          "later_nll_sum": 25.637512190009854
+        },
+        "shared": {
+          "nll": 2.0896642874089966,
+          "top1": 9,
+          "top3": 14,
+          "early_nll_sum": 22.375565053366277,
+          "later_nll_sum": 25.686713557040637
+        }
+      }
+    },
+    {
+      "id": "corpus-96748",
+      "date": "2019-08-15",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "8e05a83d79a8fd081eed0256cd8d9731f5982be2bf755f7b3f0d7c430f8cc53c",
+      "black_is_target": false,
+      "black_plies": 46,
+      "n": 46,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.5309733730524897,
+          "top1": 13,
+          "top3": 22,
+          "early_nll_sum": 36.97408124878183,
+          "later_nll_sum": 79.45069391163268
+        },
+        "opponent": {
+          "nll": 2.5243103174264845,
+          "top1": 14,
+          "top3": 21,
+          "early_nll_sum": 35.891931734363176,
+          "later_nll_sum": 80.22634286725514
+        },
+        "shared": {
+          "nll": 2.5233207018643022,
+          "top1": 14,
+          "top3": 22,
+          "early_nll_sum": 36.20430825417366,
+          "later_nll_sum": 79.86844403158425
+        }
+      }
+    },
+    {
+      "id": "corpus-96774",
+      "date": "2019-08-16",
+      "event": "2019年腾讯棋牌天天象棋全国象棋甲级联赛",
+      "sequence": "fe95e690c56ca871ee630e2167936422afeee81a607066dbeae7028cc2b9f405",
+      "black_is_target": false,
+      "black_plies": 36,
+      "n": 36,
+      "early": 12,
+      "metrics": {
+        "target": {
+          "nll": 2.5519650691207225,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 32.01649439078,
+          "later_nll_sum": 59.85424809756602
+        },
+        "opponent": {
+          "nll": 2.541598723847792,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 32.01394211586042,
+          "later_nll_sum": 59.48361194266009
+        },
+        "shared": {
+          "nll": 2.5446120711237006,
+          "top1": 10,
+          "top3": 17,
+          "early_nll_sum": 31.96996176604581,
+          "later_nll_sum": 59.6360727944074
+        }
+      }
+    }
+  ],
+  "target_gains": {
+    "opponent": {
+      "mean": -0.005828295185941446,
+      "ci95": [
+        -0.021781794662925087,
+        0.009137277099980719
+      ]
+    },
+    "shared": {
+      "mean": -0.006626098627141159,
+      "ci95": [
+        -0.014899210807917899,
+        0.0011477186507199508
+      ]
+    }
+  },
+  "other_gain": {
+    "mean": -0.009788206717107222,
+    "ci95": [
+      -0.016890844413448423,
+      -0.0033933075238423366
+    ]
+  },
+  "offline_pass": false,
+  "hashes": {
+    "target": "c80ddbb54758e05ad8e27c6dc004e7d8ca6ab1b651d037523f813844c434dd30",
+    "opponent": "ca764fe2d0cc6d858a142a855d66fd23f769926669d555c63007a62a52afdab5",
+    "shared": "ee0c241a44bfd5e2ddf6a5e867495399b67431020a76dfd6395bade6eae4e107"
+  }
+}

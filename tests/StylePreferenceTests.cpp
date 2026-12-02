@@ -35,6 +35,8 @@ int main(int argc, char**) {
     assert(recent.active && recent.contextual && deployment.active && deployment.contextual);
     const auto history = StylePolicy::Load(L"research/wang-tianyi/policy-v5/models/target.xqpolicy");
     assert(history.active && history.squares.size()==1400 && history.repertoire.size()==14242);
+    assert(StylePolicy::Load(L"research/xu-yinchuan/policy-v1/models/target.xqpolicy").active);
+    assert(StylePolicy::Load(L"research/zheng-weitong/policy-v1/models/target.xqpolicy").active);
     ChessBoard opening(board);
     assert(opening.MovePiece(7,7,4,7));
     // 离线提取的同一中炮局面、黑方马8进7打分；同时覆盖黑方坐标、格点表与谱表。

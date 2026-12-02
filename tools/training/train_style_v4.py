@@ -19,6 +19,7 @@ def matrices(cache, mode, black_only=False, limit=None):
     for game, path in cache:
         with np.load(path) as z:
             lens = np.diff(z['starts'])
+            if not len(lens): continue
             own = z['black'] == (game['side']=='b')
             keep = lens > 1
             if black_only:

@@ -43,11 +43,13 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--batch',type=Path)
     p.add_argument('--v5',action='store_true')
+    p.add_argument('--player', choices=('wang','xu','zheng'),default='wang')
     for arg in ('exe','out'):
         p.add_argument('--'+arg,type=Path,required=True)
     a=p.parse_args()
     if a.v5:
-        from style_v5_data import split
-        run([g for g in split()[1] if g['side']=='b'],a.exe,a.out,3)
+        from style_v5_data import split, CORPUS
+        corpus=CORPUS if a.player=='wang' else CORPUS.with_name(a.player+'.json')
+        run([g for g in split(corpus)[1] if g['side']=='b'],a.exe,a.out,3)
     else:
         run(external(a.batch)[0],a.exe,a.out)

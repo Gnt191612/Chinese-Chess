@@ -52,17 +52,17 @@ def repertoire(train):
     return books
 
 
-def train_model():
-    folder=V5/'models'
+def train_model(root=V5, corpus=CORPUS):
+    folder=root/'models'
     if folder.exists(): raise ValueError('不覆盖冻结模型')
-    train,test=split()
-    cache=list(extract(train))
+    train,test=split(corpus)
+    cache=list(extract(train,corpus.stem if corpus!=CORPUS else None))
     books=repertoire(train)
     shared=fit(matrices(cache,'both',True,12),np.zeros(1448),False)
     pars={'shared':shared}
     for name in ('target','opponent'):
         pars[name]=fit(matrices(cache,name,True,12),shared,True,shrink=12)
-    folder.mkdir()
+    folder.mkdir(parents=True)
     for name,theta in pars.items():
         book=books[name]
         if len(book)>32000: raise ValueError('谱表超过运行时上限')
@@ -71,7 +71,7 @@ def train_model():
             for key,bias in sorted(book.items()):
                 f.write(f'{key} {bias:.7f}\n')
     put(folder/'split.json',dict(train=[g['sequence_sha256'] for g in train],
-        test=[g['sequence_sha256'] for g in test],excluded=read(CORPUS)['excluded'],
+        test=[g['sequence_sha256'] for g in test],excluded=read(corpus)['excluded'],
         black_training_games=sum(g['side']=='b' for g in train), entries=len(books['target'])))
 
 
@@ -86,10 +86,10 @@ def bootstrap(diff):
     return dict(mean=float(diff.mean()),ci95=np.quantile(diff[idx].mean(1),[.025,.975]).tolist())
 
 
-def evaluate():
-    train,test=split()
-    files={k:V5/'models'/(k+'.xqpolicy') for k in ('target','opponent','shared')}
-    files['v3']=OUT.parent/'policy-v3/deployment/style.xqpolicy'
+def evaluate(root=V5, corpus=CORPUS):
+    train,test=split(corpus)
+    files={k:root/'models'/(k+'.xqpolicy') for k in ('target','opponent','shared')}
+    if root==V5: files['v3']=OUT.parent/'policy-v3/deployment/style.xqpolicy'
     pars={k:load_model(p) for k,p in files.items()}
     results=[]
     probe=Probe(PROBE)
@@ -131,18 +131,23 @@ def evaluate():
         return bootstrap([g['metrics'][name]['nll']-g['metrics']['target']['nll'] for g in rows])
     target=[r for r in results if r['black_is_target']]
     other=[r for r in results if not r['black_is_target']]
-    gains={k:gain(target,k) for k in ('shared','opponent','v3')}
+    gains={k:gain(target,k) for k in files if k!='target'}
     control=gain(other,'shared')
     passed=(len(target)>=20 and all(v['mean']>0 for v in gains.values()) and gains['shared']['ci95'][0]>0
             and gains['shared']['mean']>control['mean'])
     report=dict(training_games=len(train),rows=results, target_gains=gains, other_gain=control,offline_pass=bool(passed),
         hashes={k:hashlib.sha256(p.read_bytes()).hexdigest() for k,p in files.items()})
-    put(V5/'external.json',report)
+    put(root/'external.json',report)
     print(len(target),len(other),gains,control,passed,flush=True)
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--evaluate',action='store_true')
-    if p.parse_args().evaluate: evaluate()
-    else: train_model()
+    p.add_argument('--player',choices=('wang','xu','zheng'),default='wang')
+    a=p.parse_args()
+    folders={'xu':'xu-yinchuan','zheng':'zheng-weitong'}
+    root=V5 if a.player=='wang' else V5.parents[1]/folders[a.player]/'policy-v1'
+    corpus=CORPUS if a.player=='wang' else CORPUS.with_name(a.player+'.json')
+    if a.evaluate: evaluate(root,corpus)
+    else: train_model(root,corpus)

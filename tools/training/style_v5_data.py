@@ -12,11 +12,12 @@ def event(g):
     return re.sub(r'[\W_]+','',g.get('event') or s.get('event') or s.get('tags',{}).get('Event',''))
 
 
-def split():
-    rows=read(CORPUS)['games']
+def split(corpus=CORPUS):
+    rows=read(corpus)['games']
     test=[g for g in rows if g['date'][:4] in ('2019','2020')]
     events={event(g) for g in test}
-    train=[g for g in training_games()+rows if g['date'][:4] not in ('2019','2020') and event(g) not in events]
+    extra=training_games() if corpus==CORPUS else []
+    train=[g for g in extra+rows if g['date'][:4] not in ('2019','2020') and event(g) not in events]
     # 同一主线可能在另一年份录成截断局；保留测试盘，保守移除前32步相同的训练盘。
     def prefix(moves):
         return min(tuple(moves[:32]),tuple(m.translate(str.maketrans('abcdefghi','ihgfedcba')) for m in moves[:32]))

@@ -22,23 +22,23 @@ def blocks(f):
     if tags: yield tags, lines
 
 
-def import_games(path, out):
+def import_games(path, out, player='王天一'):
     if out.exists(): raise ValueError('输出已存在')
     blob=hashlib.sha1(f'blob {path.stat().st_size}\0'.encode())
     with path.open('rb') as f:
         for chunk in iter(lambda:f.read(1<<20),b''): blob.update(chunk)
     if blob.hexdigest()!='fc7b814d7efd81f54b3cf332e04107eb053db765': raise ValueError('档案版本不符')
-    seen={g['sequence_sha256'] for g in read(DATA/'manifest.json')['games']}
+    seen={g['sequence_sha256'] for g in read(DATA/'manifest.json')['games']} if player=='王天一' else set()
     games, excluded=[],[]
     probe=Probe(PROBE)
     try:
         with path.open(encoding='utf-8-sig') as f:
             for index,(t,lines) in enumerate(blocks(f)):
                 names=[t.get(k,'').strip().split() for k in ('Red','Black')]
-                if not any(n and n[-1]=='王天一' for n in names): continue
+                if not any(n and n[-1]==player for n in names): continue
                 try:
                     if not all(names) or names[0][-1]==names[1][-1]: raise ValueError('身份不明')
-                    side='b' if names[1][-1]=='王天一' else 'w'
+                    side='b' if names[1][-1]==player else 'w'
                     date=datetime.date.fromisoformat(t['Date'][:10]).isoformat()
                     event=t['Event']
                     if not event.strip('- ') or any(s in event for s in ('车轮','表演','盲棋','让子','约战','人机','网络','擂台')): raise ValueError('非正式或未知赛事')
@@ -63,11 +63,16 @@ def import_games(path, out):
                     excluded.append(dict(index=index,reason=str(err)))
     finally: probe.close()
     out.parent.mkdir(exist_ok=True,parents=True)
-    with out.open('x',encoding='utf-8') as f: json.dump(dict(games=games,excluded=excluded),f,ensure_ascii=False)
+    if player!='王天一':
+        last=max(datetime.date.fromisoformat(g['date']) for g in games)
+        for g in games:
+            g['time_weight']=2**(-((last-datetime.date.fromisoformat(g['date'])).days/365.2425)/3)*(.6 if '快棋' in g['event'] else 1)
+    with out.open('x',encoding='utf-8') as f: json.dump(dict(player=player,games=games,excluded=excluded),f,ensure_ascii=False)
     print(len(games),len(excluded),collections.Counter(g['date'][:4] for g in games),flush=True)
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('source',type=Path); p.add_argument('out',type=Path)
-    a=p.parse_args(); import_games(a.source,a.out)
+    p.add_argument('--player',choices=('王天一','许银川','郑惟桐'),default='王天一')
+    a=p.parse_args(); import_games(a.source,a.out,a.player)
