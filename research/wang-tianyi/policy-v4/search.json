@@ -1,0 +1,1337 @@
+{
+  "model_sha256": "e78988f20c9830449f8d95a59786906acd3e684fd7376e72c6ced0ce2fa37caf",
+  "rows": [
+    {
+      "id": "dpxq-124324",
+      "ply": 1,
+      "ms": 91,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124324",
+      "ply": 21,
+      "ms": 9007,
+      "depth": 5,
+      "chosen": "e8e5",
+      "legal": true,
+      "actual": "g4g3",
+      "candidates": {
+        "e8e5": [
+          4,
+          512
+        ],
+        "g4g3": [
+          4,
+          177
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124314",
+      "ply": 1,
+      "ms": 88,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124314",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 5,
+      "chosen": "b7e7",
+      "legal": true,
+      "actual": "b7e7",
+      "candidates": {
+        "b7e7": [
+          4,
+          512
+        ],
+        "b7d7": [
+          4,
+          147
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124312",
+      "ply": 1,
+      "ms": 71,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124312",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 6,
+      "chosen": "i7i3",
+      "legal": true,
+      "actual": "c7d5",
+      "candidates": {
+        "i7i3": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-124310",
+      "ply": 1,
+      "ms": 78,
+      "depth": 3,
+      "chosen": "g6g5",
+      "legal": true,
+      "actual": "b9c7",
+      "candidates": {
+        "h7f7": [
+          50,
+          691
+        ],
+        "g6g5": [
+          50,
+          6400
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124310",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 6,
+      "chosen": "e6e5",
+      "legal": true,
+      "actual": "e7e3",
+      "candidates": {
+        "e6e5": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-124296",
+      "ply": 1,
+      "ms": 74,
+      "depth": 3,
+      "chosen": "g6g5",
+      "legal": true,
+      "actual": "h7e7",
+      "candidates": {
+        "h7f7": [
+          50,
+          691
+        ],
+        "g6g5": [
+          50,
+          6400
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124296",
+      "ply": 21,
+      "ms": 9005,
+      "depth": 5,
+      "chosen": "c8e8",
+      "legal": true,
+      "actual": "d9e8",
+      "candidates": {
+        "c8e8": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-124270",
+      "ply": 1,
+      "ms": 73,
+      "depth": 3,
+      "chosen": "g6g5",
+      "legal": true,
+      "actual": "c6c5",
+      "candidates": {
+        "h7f7": [
+          50,
+          691
+        ],
+        "g6g5": [
+          50,
+          6400
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124270",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 5,
+      "chosen": "b5a3",
+      "legal": true,
+      "actual": "b5a3",
+      "candidates": {
+        "b5a3": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-124240",
+      "ply": 1,
+      "ms": 95,
+      "depth": 3,
+      "chosen": "g6g5",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-124240",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 6,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "i6i5",
+      "candidates": {
+        "d8d3": [
+          4,
+          152
+        ],
+        "b9c7": [
+          4,
+          512
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-123332",
+      "ply": 1,
+      "ms": 103,
+      "depth": 3,
+      "chosen": "c9e7",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-123332",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 6,
+      "chosen": "b9b0",
+      "legal": true,
+      "actual": "b9b0",
+      "candidates": {
+        "b9b0": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-123316",
+      "ply": 1,
+      "ms": 66,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-123316",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 5,
+      "chosen": "h9h4",
+      "legal": true,
+      "actual": "h9h4",
+      "candidates": {
+        "h9h4": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-123264",
+      "ply": 1,
+      "ms": 64,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-123264",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 5,
+      "chosen": "b7c7",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7d7": [
+          4,
+          25
+        ],
+        "g6g5": [
+          4,
+          186
+        ],
+        "h5f5": [
+          4,
+          512
+        ],
+        "b7c7": [
+          4,
+          94
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120122",
+      "ply": 1,
+      "ms": 89,
+      "depth": 3,
+      "chosen": "c9e7",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120122",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 6,
+      "chosen": "d9e8",
+      "legal": true,
+      "actual": "f9e8",
+      "candidates": {
+        "d9e8": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-120111",
+      "ply": 1,
+      "ms": 95,
+      "depth": 3,
+      "chosen": "c9e7",
+      "legal": true,
+      "actual": "g6g5",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120111",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 6,
+      "chosen": "g5g4",
+      "legal": true,
+      "actual": "g5g4",
+      "candidates": {
+        "g7f5": [
+          4,
+          81
+        ],
+        "g5g4": [
+          4,
+          512
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120101",
+      "ply": 1,
+      "ms": 92,
+      "depth": 3,
+      "chosen": "b7e7",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120101",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 5,
+      "chosen": "c6c5",
+      "legal": true,
+      "actual": "d9b9",
+      "candidates": {
+        "c6c5": [
+          4,
+          512
+        ],
+        "d8d1": [
+          4,
+          322
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120093",
+      "ply": 1,
+      "ms": 101,
+      "depth": 3,
+      "chosen": "c9e7",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120093",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 5,
+      "chosen": "h7g7",
+      "legal": true,
+      "actual": "h7f7",
+      "candidates": {
+        "h7g7": [
+          4,
+          512
+        ],
+        "h7f7": [
+          4,
+          171
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120062",
+      "ply": 1,
+      "ms": 73,
+      "depth": 3,
+      "chosen": "g6g5",
+      "legal": true,
+      "actual": "b9c7",
+      "candidates": {
+        "h7f7": [
+          50,
+          691
+        ],
+        "g6g5": [
+          50,
+          6400
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120062",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 5,
+      "chosen": "b7b5",
+      "legal": true,
+      "actual": "c7d5",
+      "candidates": {
+        "c7d5": [
+          4,
+          512
+        ],
+        "b7b8": [
+          4,
+          38
+        ],
+        "b7b3": [
+          4,
+          79
+        ],
+        "h9f8": [
+          4,
+          174
+        ],
+        "h5h1": [
+          4,
+          30
+        ],
+        "i9i8": [
+          4,
+          165
+        ],
+        "h5f5": [
+          4,
+          115
+        ],
+        "a6a5": [
+          4,
+          31
+        ],
+        "b7b5": [
+          4,
+          45
+        ],
+        "h5a5": [
+          4,
+          25
+        ],
+        "h5b5": [
+          4,
+          164
+        ],
+        "h5e5": [
+          4,
+          75
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120060",
+      "ply": 1,
+      "ms": 61,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120060",
+      "ply": 21,
+      "ms": 9005,
+      "depth": 5,
+      "chosen": "f8f1",
+      "legal": true,
+      "actual": "b3c3",
+      "candidates": {
+        "c6c5": [
+          4,
+          26
+        ],
+        "f8f1": [
+          4,
+          512
+        ],
+        "b3c3": [
+          4,
+          25
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120005",
+      "ply": 1,
+      "ms": 70,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "b9c7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-120005",
+      "ply": 21,
+      "ms": 9005,
+      "depth": 6,
+      "chosen": "b9b2",
+      "legal": true,
+      "actual": "b9b2",
+      "candidates": {
+        "b9b2": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-119868",
+      "ply": 1,
+      "ms": 68,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-119868",
+      "ply": 21,
+      "ms": 9005,
+      "depth": 5,
+      "chosen": "i8g8",
+      "legal": true,
+      "actual": "i8g8",
+      "candidates": {
+        "i8g8": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-119766",
+      "ply": 1,
+      "ms": 71,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-119766",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 6,
+      "chosen": "g4h4",
+      "legal": true,
+      "actual": "g4g5",
+      "candidates": {
+        "e7e3": [
+          4,
+          25
+        ],
+        "g4h4": [
+          4,
+          512
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121754",
+      "ply": 1,
+      "ms": 109,
+      "depth": 3,
+      "chosen": "g6g5",
+      "legal": true,
+      "actual": "g6g5",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121754",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 4,
+      "chosen": "b7b8",
+      "legal": true,
+      "actual": "b7b8",
+      "candidates": {
+        "f5h4": [
+          4,
+          512
+        ],
+        "b7b8": [
+          4,
+          200
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121752",
+      "ply": 1,
+      "ms": 70,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121752",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 6,
+      "chosen": "a9c9",
+      "legal": true,
+      "actual": "a6a5",
+      "candidates": {
+        "a9d9": [
+          4,
+          512
+        ],
+        "a9c9": [
+          4,
+          427
+        ],
+        "i7g7": [
+          4,
+          102
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121750",
+      "ply": 1,
+      "ms": 70,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121750",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 5,
+      "chosen": "e7e3",
+      "legal": true,
+      "actual": "h7h5",
+      "candidates": {
+        "e7e3": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-121742",
+      "ply": 1,
+      "ms": 106,
+      "depth": 3,
+      "chosen": "b7e7",
+      "legal": true,
+      "actual": "g6g5",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121742",
+      "ply": 21,
+      "ms": 9004,
+      "depth": 5,
+      "chosen": "e7c5",
+      "legal": true,
+      "actual": "e7c5",
+      "candidates": {
+        "e7c5": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-121740",
+      "ply": 1,
+      "ms": 67,
+      "depth": 3,
+      "chosen": "h7e7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121740",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 4,
+      "chosen": "b3c3",
+      "legal": true,
+      "actual": "b3c3",
+      "candidates": {
+        "b3g3": [
+          4,
+          512
+        ],
+        "b3c3": [
+          4,
+          80
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121739",
+      "ply": 1,
+      "ms": 72,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121739",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 4,
+      "chosen": "c9e7",
+      "legal": true,
+      "actual": "c9e7",
+      "candidates": {
+        "e5e4": [
+          4,
+          30
+        ],
+        "c9e7": [
+          4,
+          512
+        ],
+        "d7c7": [
+          4,
+          32
+        ],
+        "h7h8": [
+          4,
+          27
+        ],
+        "g9e7": [
+          4,
+          300
+        ],
+        "h7i7": [
+          4,
+          177
+        ],
+        "i6i5": [
+          4,
+          46
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121714",
+      "ply": 1,
+      "ms": 77,
+      "depth": 3,
+      "chosen": "b9c7",
+      "legal": true,
+      "actual": "b9c7",
+      "candidates": {
+        "b9c7": [
+          55,
+          4237
+        ],
+        "h9g7": [
+          25,
+          3200
+        ],
+        "b7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121714",
+      "ply": 21,
+      "ms": 9006,
+      "depth": 6,
+      "chosen": "d5c3",
+      "legal": true,
+      "actual": "d5c3",
+      "candidates": {
+        "d7d2": [
+          4,
+          129
+        ],
+        "d5c3": [
+          4,
+          512
+        ],
+        "h5i5": [
+          4,
+          25
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121700",
+      "ply": 1,
+      "ms": 111,
+      "depth": 3,
+      "chosen": "b7e7",
+      "legal": true,
+      "actual": "b7c7",
+      "candidates": {
+        "b7e7": [
+          15,
+          879
+        ],
+        "b7c7": [
+          45,
+          1698
+        ],
+        "g6g5": [
+          35,
+          3988
+        ],
+        "c9e7": [
+          20,
+          2560
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121700",
+      "ply": 21,
+      "ms": 8908,
+      "depth": 6,
+      "chosen": "e6c5",
+      "legal": true,
+      "actual": "e6c5",
+      "candidates": {
+        "i8d8": [
+          4,
+          63
+        ],
+        "e6c5": [
+          4,
+          512
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121692",
+      "ply": 1,
+      "ms": 77,
+      "depth": 3,
+      "chosen": "h9g7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121692",
+      "ply": 21,
+      "ms": 9005,
+      "depth": 6,
+      "chosen": "h5g5",
+      "legal": true,
+      "actual": "h5g5",
+      "candidates": {
+        "h5g5": [
+          1,
+          1
+        ]
+      },
+      "distribution_changed": false
+    },
+    {
+      "id": "dpxq-121680",
+      "ply": 1,
+      "ms": 77,
+      "depth": 3,
+      "chosen": "h7e7",
+      "legal": true,
+      "actual": "h9g7",
+      "candidates": {
+        "h9g7": [
+          55,
+          4237
+        ],
+        "b9c7": [
+          25,
+          3200
+        ],
+        "h7e7": [
+          20,
+          470
+        ]
+      },
+      "distribution_changed": true
+    },
+    {
+      "id": "dpxq-121680",
+      "ply": 21,
+      "ms": 9008,
+      "depth": 6,
+      "chosen": "d9e8",
+      "legal": true,
+      "actual": "d9e8",
+      "candidates": {
+        "d9e8": [
+          4,
+          512
+        ],
+        "c7e8": [
+          4,
+          33
+        ],
+        "f9e8": [
+          4,
+          512
+        ]
+      },
+      "distribution_changed": true
+    }
+  ]
+}

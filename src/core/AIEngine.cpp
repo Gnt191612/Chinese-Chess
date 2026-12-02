@@ -33,7 +33,9 @@ void AIEngine::RememberOpeningFamily(int family) {
     if (family > 0 && family <= OpeningBook::FamilyCount) lastOpeningFamily.store(family);
 }
 
-AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<bool>* cancellation) {
+AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<bool>* cancellation,
+                                     std::vector<RootChoice>* audit) {
+    if (audit) audit->clear();
     m_cancellation = cancellation;
     StylePolicy::Current(); // 在限时搜索前一次性加载可选小模型。
     if (board.IsGameOver() || (cancellation && cancellation->load()))
@@ -104,7 +106,7 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
         m_fastBookSearch = false;
         if (m_completedDepth.load() >= 2 && !m_openingFamily && !completedSafeMoves.empty()) {
             // 只在复核通过的布局中按权重选一次，后续棋步不重新抽签。
-            struct Choice { int family; ChessMove move; int weight; };
+            struct Choice { int family; ChessMove move; int weight; int original; };
             std::vector<Choice> choices;
             int total = 0;
             for (int family = 1; family <= OpeningBook::FamilyCount; ++family) {
@@ -115,10 +117,14 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
                     if (!safe) continue;
                     int weight = family == lastOpeningFamily.load() ?
                         (std::max)(1, OpeningBook::Weight(family) / 8) : OpeningBook::Weight(family);
-                    weight = StylePolicy::Weight(board, move, weight);
-                    choices.push_back({family, move, weight}); total += weight;
+                    choices.push_back({family, move, weight, weight});
                     break;
                 }
+            }
+            StylePolicy::Reweight(board, choices);
+            for (const auto& c : choices) {
+                total += c.weight;
+                if (audit) audit->push_back({c.move,c.original,c.weight});
             }
             if (total) {
                 static thread_local std::mt19937 random(std::random_device{}());
@@ -140,6 +146,7 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
         m_timedOut = false;
     }
     std::vector<ChessMove> completedSearchMoves;
+    if (!fastBookAccepted && audit) audit->clear();
     for (int depth = 1; !fastBookAccepted && depth <= MAX_SEARCH_DEPTH; ++depth) {
         int alpha = depth == 1 ? -WIN_SCORE : previousScore - ASPIRATION_WINDOW;
         int beta = depth == 1 ? WIN_SCORE : previousScore + ASPIRATION_WINDOW;
@@ -167,21 +174,24 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
     if (!fastBookAccepted && m_completedDepth.load() >= 2 &&
         !board.IsCheck(board.GetCurrentPlayer()) && completedSearchMoves.size() > 1) {
         // 只在最后完整迭代的精确评分近似着中变化；同子延续加权，原路退回降权。
-        std::vector<int> weights;
+        std::vector<RootChoice> weights;
         int total = 0;
         for (const auto& move : completedSearchMoves) {
             int weight = 4;
             if (move.fromX == m_planMove.toX && move.fromY == m_planMove.toY) {
                 weight = move.toX == m_planMove.fromX && move.toY == m_planMove.fromY ? 1 : 6;
             }
-            weight = StylePolicy::Current().active ? StylePolicy::Weight(board, move, weight) :
-                weight + StylePreference::Bonus(board, move);
-            weights.push_back(weight); total += weight;
+            const int base = weight;
+            if (!StylePolicy::Current().active) weight += StylePreference::Bonus(board, move);
+            weights.push_back({move,base,weight});
         }
+        StylePolicy::Reweight(board, weights);
+        for (const auto& c : weights) total += c.weight;
+        if (audit) *audit = weights;
         static thread_local std::mt19937 random(std::random_device{}());
         int ticket = std::uniform_int_distribution<int>(1, total)(random);
         for (size_t index = 0; index < completedSearchMoves.size(); ++index) {
-            ticket -= weights[index];
+            ticket -= weights[index].weight;
             if (ticket <= 0) { completedBest = completedSearchMoves[index]; break; }
         }
     }

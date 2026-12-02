@@ -11,9 +11,11 @@ class ExperienceBook;
 class AIEngine {
 public:
     using Move = std::pair<std::pair<int, int>, std::pair<int, int>>;
+    struct RootChoice { ChessMove move; int original; int weight; };
 
     explicit AIEngine(int softLimitMs = 8500, int hardLimitMs = 9000);
-    Move GetBestMove(const ChessBoard& board, const std::atomic<bool>* cancellation = nullptr);
+    Move GetBestMove(const ChessBoard& board, const std::atomic<bool>* cancellation = nullptr,
+                     std::vector<RootChoice>* audit = nullptr);
     void SetExperienceBook(const ExperienceBook* book) { m_experienceBook = book; }
     void RequestStop();
     int EvaluateForTraining(const ChessBoard& board) const { return Evaluate(board, RED_P); }

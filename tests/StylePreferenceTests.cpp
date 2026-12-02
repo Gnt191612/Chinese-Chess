@@ -33,6 +33,14 @@ int main(int argc, char**) {
     const auto recent = StylePolicy::Load(L"research/wang-tianyi/policy-v3/style.xqpolicy");
     const auto deployment = StylePolicy::Load(L"research/wang-tianyi/policy-v3/deployment/style.xqpolicy");
     assert(recent.active && recent.contextual && deployment.active && deployment.contextual);
+    const auto history = StylePolicy::Load(L"research/wang-tianyi/policy-v5/models/target.xqpolicy");
+    assert(history.active && history.squares.size()==1400 && history.repertoire.size()==14242);
+    ChessBoard opening(board);
+    assert(opening.MovePiece(7,7,4,7));
+    // 离线提取的同一中炮局面、黑方马8进7打分；同时覆盖黑方坐标、格点表与谱表。
+    assert(std::abs(StylePolicy::Score(history,opening,ChessMove{7,0,6,2})-8.674690803518995)<1e-5);
+    { std::ofstream output(file); output << "XQPOLICY4\n0 1\n"; }
+    assert(!StylePolicy::Load(file).active);
     StyleContext::Grid geometry;
     geometry.fill(-1);
     geometry[4*9+4] = PIECE_R_HORSE;

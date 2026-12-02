@@ -15,4 +15,6 @@ research/wang-tianyi/ccpd-expanded-v2/*.pgn -text
 research/wang-tianyi/ccpd-expanded-v2/CCPD-* -text
 research/wang-tianyi/recent-2024-v3/*.pgn -text
 research/wang-tianyi/recent-2024-v3/CCPD-* -text
+research/wang-tianyi/policy-v4/models/*.xqpolicy text eol=lf
+research/wang-tianyi/policy-v5/models/*.xqpolicy text eol=lf
 

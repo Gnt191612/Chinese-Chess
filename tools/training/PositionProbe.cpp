@@ -9,11 +9,37 @@
 #include <iomanip>
 
 // 持续读取FEN，输出红方视角基线分、共享特征及当前合法着；不启动图形窗口。
-int main(int argc, char**) {
+int main(int argc, char** argv) {
     AIEngine engine;
     std::string line;
     while (std::getline(std::cin, line)) {
         std::istringstream input(line);
+        if (argc == 2 && std::string(argv[1]) == "--style-audit") {
+            if (!StylePolicy::Current().active) return 2;
+            ChessBoard replay;
+            replay.Initialize();
+            std::string token;
+            while (input >> token) {
+                if (token.size()!=4 || token[0]<'a' || token[0]>'i' || token[2]<'a' || token[2]>'i' ||
+                    token[1]<'0' || token[1]>'9' || token[3]<'0' || token[3]>'9' ||
+                    !replay.MovePiece(token[0]-'a','9'-token[1],token[2]-'a','9'-token[3])) return 3;
+            }
+            AIEngine live;
+            std::vector<AIEngine::RootChoice> audit;
+            const auto start=std::chrono::steady_clock::now();
+            const auto chosen=live.GetBestMove(replay,nullptr,&audit);
+            const auto ms=std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now()-start).count();
+            auto uci=[](int x,int y,int tx,int ty) {
+                return std::string{char('a'+x),char('9'-y),char('a'+tx),char('9'-ty)};
+            };
+            const auto a=chosen.first,b=chosen.second;
+            std::cout << ms << ' ' << live.GetCompletedDepth() << ' ' << uci(a.first,a.second,b.first,b.second)
+                      << ' ' << replay.MovePiece(a.first,a.second,b.first,b.second);
+            for (const auto& c:audit) std::cout << ' ' << uci(c.move.fromX,c.move.fromY,c.move.toX,c.move.toY)
+                << ':' << c.original << ':' << c.weight;
+            std::cout << std::endl;
+            continue;
+        }
         std::string ranks, side;
         input >> ranks >> side;
         std::array<int, 90> pieces;
