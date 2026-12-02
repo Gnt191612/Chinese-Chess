@@ -1,5 +1,7 @@
 # 中国象棋
 
+Windows 玩家可直接[下载王天一历史棋风 v5 安装版](https://github.com/Gnt191612/Chinese-Chess/raw/refs/heads/main/downloads/v0.5.0-wang.1/Chinese-Chess-Wang-Style-Setup.exe)，不需要 VS、Python 或单独下载模型。SHA256：`d7cc20b5462b59780f93014336087dccaebae34ff5b54de4e72215e86d0529d0`。
+
 新增[王天一历史棋风体验版 v5](research/wang-tianyi/policy-v5/README.md)：玩家执红，黑方在原搜索复核过的候选中参考真实比赛的应手偏好；训练资料截至2024年4月6日。它是历史比赛风格插件，不代表本人参与或本人棋力。
 
 按赛事隔离的100盘王天一执黑比赛中，4904步非强制着首选命中1637步，同配置通用模型1634步；对本人着法概率的小幅改善主要来自布局。另95盘对手执黑作对照。200次限时真实搜索均合法且低于10秒。保留[未通过的v4实验](research/wang-tianyi/policy-v4/README.md)和[早期v3结果](research/wang-tianyi/policy-v3/README.md)，不以离线指标代替棋力或人类盲评。
