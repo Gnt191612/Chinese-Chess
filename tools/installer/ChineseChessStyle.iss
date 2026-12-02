@@ -2,10 +2,13 @@
 #ifndef GameExe
   #error 请指定当前源码构建的GameExe
 #endif
+#ifndef StyleRoot
+  #define StyleRoot "..\..\research\wang-tianyi\policy-v2"
+#endif
 [Setup]
 AppId={{6F2C6581-A34E-487C-8692-AF5A332CD3A1}
 AppName=中国象棋-王天一历史棋风实验
-AppVersion=0.1.0-style-experiment
+AppVersion=0.2.0-style-experiment
 AppPublisher=Gnt191612
 DefaultDirName={localappdata}\Programs\ChineseChessStyle
 DefaultGroupName=中国象棋-棋风实验
@@ -19,14 +22,14 @@ OutputBaseFilename=Chinese-Chess-Wang-Style-Setup
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
-InfoBeforeFile=..\..\research\wang-tianyi\policy-v1\README.md
+InfoBeforeFile={#StyleRoot}\README.md
 [Languages]
 Name: "chinesesimplified"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
 [Files]
 Source: "{#GameExe}"; DestDir: "{app}"; DestName: "中国象棋.exe"; Flags: ignoreversion
-Source: "..\..\research\wang-tianyi\policy-v1\style.xqpolicy"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\..\research\wang-tianyi\policy-v1\report.json"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\..\research\wang-tianyi\policy-v1\README.md"; DestDir: "{app}"; DestName: "棋风实验说明.md"; Flags: ignoreversion
+Source: "{#StyleRoot}\style.xqpolicy"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#StyleRoot}\report.json"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#StyleRoot}\README.md"; DestDir: "{app}"; DestName: "棋风实验说明.md"; Flags: ignoreversion
 Source: "..\..\research\wang-tianyi\ccpd-368a47a\CCPD-LICENSE"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\..\research\wang-tianyi\ccpd-368a47a\CCPD-README.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion

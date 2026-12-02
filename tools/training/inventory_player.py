@@ -8,6 +8,11 @@ import zipfile
 from pathlib import Path
 
 
+def matches_player(value, player):
+    # 仅接受经本次档案检查发现的明确“地区 空格 姓名”，不做模糊姓名匹配。
+    return value.strip() in (player, '北京 ' + player)
+
+
 def inventory(archive, player):
     games = {}
     unknown = 0
@@ -26,7 +31,7 @@ def inventory(archive, player):
                 except UnicodeDecodeError:
                     continue
             tags = dict(re.findall(r'^\[(\w+) "(.*?)"\]\s*$', text, re.M))
-            if not any(tags.get(key, '').strip() == player for key in ('Red', 'Black', 'White')):
+            if not any(matches_player(tags.get(key, ''), player) for key in ('Red', 'Black', 'White')):
                 continue
             digest = hashlib.sha256(raw).hexdigest()
             if digest in games:

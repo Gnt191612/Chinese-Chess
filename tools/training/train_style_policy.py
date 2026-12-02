@@ -33,7 +33,7 @@ def features(fen, move):
 
 def pack(examples):
     maximum = max(len(x[0]) for x in examples)
-    data = np.zeros((len(examples), maximum, COUNT))
+    data = np.zeros((len(examples), maximum, len(examples[0][0][0])))
     mask = np.zeros((len(examples), maximum), dtype=bool)
     labels, weights = [], []
     for index, (choices, label, weight) in enumerate(examples):
@@ -55,8 +55,8 @@ def probabilities(data, mask, weights):
 def fit(examples, baseline):
     data, mask, labels, importance = pack(examples)
     importance /= importance.sum()
-    delta = np.zeros(COUNT)
-    momentum, variance = np.zeros(COUNT), np.zeros(COUNT)
+    delta = np.zeros(len(baseline))
+    momentum, variance = np.zeros(len(baseline)), np.zeros(len(baseline))
     # 参数在读测试集评价前固定，不以测试集决定轮数、正则或学习率。
     for epoch in range(1, 201):
         probs = probabilities(data, mask, baseline + delta)

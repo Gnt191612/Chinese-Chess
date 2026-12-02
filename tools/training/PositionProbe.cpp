@@ -5,9 +5,11 @@
 #include <sstream>
 #include <string>
 #include <cctype>
+#include "StylePolicy.h"
+#include <iomanip>
 
 // 持续读取FEN，输出红方视角基线分、共享特征及当前合法着；不启动图形窗口。
-int main() {
+int main(int argc, char**) {
     AIEngine engine;
     std::string line;
     while (std::getline(std::cin, line)) {
@@ -32,6 +34,20 @@ int main() {
         ChessBoard board;
         if (!valid || x != 9 || y != 9 || !board.ImportPosition(pieces, side == "w" ? RED_P : BLACK_P)) {
             std::cout << "ERROR" << std::endl; continue;
+        }
+        if (argc > 1) {
+            ChessMove choices[256];
+            const int count = board.GenerateLegalMoves(choices, 256);
+            std::cout << std::setprecision(17);
+            for (int index = 0; index < count; ++index) {
+                const auto& move = choices[index];
+                std::cout << char('a'+move.fromX) << char('0'+9-move.fromY) << char('a'+move.toX) << char('0'+9-move.toY) << ':';
+                for (double v : StylePolicy::Features(board, move)) std::cout << v << ',';
+                for (double v : StyleContext::Extract(board, move)) std::cout << v << ',';
+                std::cout << ';';
+            }
+            std::cout << std::endl;
+            continue;
         }
         std::cout << engine.EvaluateForTraining(board) - LightFeatures::Correction(board, RED_P) << '|';
         for (double feature : LightFeatures::Extract(board)) std::cout << feature << ',';

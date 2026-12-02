@@ -6,11 +6,13 @@
 #include <fstream>
 #include <string>
 #include <windows.h>
+#include "StyleContext.h"
 
 // 28维着法偏好，仅影响根节点已通过搜索复核的候选抽样。
 namespace StylePolicy {
 constexpr size_t Count = 28;
-struct Model { bool active = false; std::array<double, Count> weights{}; };
+constexpr size_t ExtendedCount = Count + StyleContext::Count;
+struct Model { bool active = false; bool contextual = false; std::array<double, ExtendedCount> weights{}; };
 inline std::array<double, Count> Features(const ChessBoard& board, const ChessMove& move) {
     std::array<double, Count> v{};
     const auto* piece = board.GetPiece(move.fromX, move.fromY);
@@ -39,9 +41,11 @@ inline Model Load(const std::wstring& path) {
     if (!input || input.tellg() > 8192) return model;
     input.seekg(0);
     std::string header;
-    if (!(input >> header) || header != "XQPOLICY1") return model;
-    for (auto& weight : model.weights)
-        if (!(input >> weight) || !std::isfinite(weight) || std::abs(weight) > 16) return Model{};
+    if (!(input >> header) || (header != "XQPOLICY1" && header != "XQPOLICY2")) return model;
+    model.contextual = header == "XQPOLICY2";
+    const size_t count = model.contextual ? ExtendedCount : Count;
+    for (size_t i = 0; i < count; ++i)
+        if (!(input >> model.weights[i]) || !std::isfinite(model.weights[i]) || std::abs(model.weights[i]) > 16) return Model{};
     if (input >> header) return Model{};
     model.active = true;
     return model;
@@ -62,6 +66,10 @@ inline int Weight(const ChessBoard& board, const ChessMove& move, int original) 
     const auto features = Features(board, move);
     double score = 0;
     for (size_t i = 0; i < Count; ++i) score += features[i] * model.weights[i];
+    if (model.contextual) {
+        const auto context = StyleContext::Extract(board, move);
+        for (size_t i = 0; i < StyleContext::Count; ++i) score += context[i] * model.weights[Count+i];
+    }
     score = (std::max)(-1.5, (std::min)(1.5, score));
     return (std::max)(1, static_cast<int>(std::lround(original * std::exp(score))));
 }

@@ -28,6 +28,32 @@ int main(int argc, char**) {
     assert(features[20] == 0 && features[24] == 1);
     { std::ofstream output(file); output << "XQPOLICY1\n1 2 nan\n"; }
     assert(!StylePolicy::Load(file).active);
+    const auto extended = StylePolicy::Load(L"research/wang-tianyi/policy-v2/style.xqpolicy");
+    assert(extended.active && extended.contextual);
+    StyleContext::Grid geometry;
+    geometry.fill(-1);
+    geometry[4*9+4] = PIECE_R_HORSE;
+    assert(StyleContext::Attacks(geometry, 4*9+4, 6*9+5));
+    geometry[5*9+4] = PIECE_R_SOLDIER;
+    assert(!StyleContext::Attacks(geometry, 4*9+4, 6*9+5));
+    geometry.fill(-1);
+    geometry[4*9+4] = PIECE_R_CANNON;
+    assert(!StyleContext::Attacks(geometry, 4*9+4, 4*9+8));
+    geometry[4*9+6] = PIECE_R_SOLDIER;
+    assert(StyleContext::Attacks(geometry, 4*9+4, 4*9+8));
+    geometry[4*9+7] = PIECE_B_SOLDIER;
+    assert(!StyleContext::Attacks(geometry, 4*9+4, 4*9+8));
+    const auto initialHash = board.GetHash(), ruleHash = board.GetRuleHash();
+    ChessMove legal[256];
+    const int legalCount = board.GenerateLegalMoves(legal, 256);
+    for (int i = 0; i < legalCount; ++i) {
+        const auto context = StyleContext::Extract(board, legal[i]);
+        for (double value : context) assert(std::isfinite(value));
+        assert(context[9] == 0); // 合法着之后己方将帅不应受到几何攻击。
+    }
+    assert(board.GetHash() == initialHash && board.GetRuleHash() == ruleHash);
+    { std::ofstream output(file); output << "XQPOLICY2\n1 2\n"; }
+    assert(!StylePolicy::Load(file).active);
     if (argc > 1) {
         assert(StylePolicy::Current().active);
         const auto hash = board.GetHash();

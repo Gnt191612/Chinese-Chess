@@ -9,7 +9,7 @@ import re
 import zipfile
 from pathlib import Path
 from convert_pgn import Probe, convert, grid
-from inventory_player import inventory
+from inventory_player import inventory, matches_player
 
 
 def parse_date(value):
@@ -59,7 +59,7 @@ def build(archive, probe_path, output, half_life=3.0):
                     date = parse_date(tags.get('Date', ''))
                     if date is None:
                         raise ValueError('日期无法可靠解析；不从赛事名猜测')
-                    side = 'w' if tags.get('Red', tags.get('White')) == '王天一' else 'b'
+                    side = 'w' if matches_player(tags.get('Red', tags.get('White', '')), '王天一') else 'b'
                     games.append({'file': name, 'date': date.isoformat(), 'side': side,
                                   'sequence_sha256': sequence, 'records': records, 'source': candidate})
                 except ValueError as error:
