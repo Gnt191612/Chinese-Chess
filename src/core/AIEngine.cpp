@@ -2,6 +2,7 @@
 #include "ExperienceBook.h"
 #include "OpeningBook.h"
 #include "LightFeatures.h"
+#include "StylePreference.h"
 #include <algorithm>
 #include <climits>
 #include <cstring>
@@ -170,6 +171,7 @@ AIEngine::Move AIEngine::GetBestMove(const ChessBoard& board, const std::atomic<
             if (move.fromX == m_planMove.toX && move.fromY == m_planMove.toY) {
                 weight = move.toX == m_planMove.fromX && move.toY == m_planMove.fromY ? 1 : 6;
             }
+            weight += StylePreference::Bonus(board, move);
             weights.push_back(weight); total += weight;
         }
         static thread_local std::mt19937 random(std::random_device{}());

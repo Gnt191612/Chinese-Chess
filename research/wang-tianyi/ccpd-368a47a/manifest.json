@@ -1,0 +1,1102 @@
+{
+  "player": "王天一",
+  "prototype": "历史同局面偏好，不是泛化棋风或本人模拟",
+  "source": "https://github.com/Yvonne761/Chinese-Chess-Practical-Dataset",
+  "authors": "Yu-Han Tseng and Bo-Nian Chen (2026)",
+  "license": "CC-BY-4.0",
+  "source_commit": "368a47a947773dd8692c026e286dd19b6277b993",
+  "archive_sha256": "1502f88361e507fae834cc36c0cfd3c1b15bcfe09eb55227bddf5b7f768357b3",
+  "reference_date": "2013-04-17",
+  "half_life_years": 3.0,
+  "input_raw_unique": 43,
+  "accepted": 34,
+  "rejected": [
+    {
+      "file": "c6348330013dbc6ec4ac261cc49b188f99ce51fcf57bd7bbc1c79d7ecfd0074e.pgn",
+      "reason": "日期无法可靠解析；不从赛事名猜测",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00000038.pgn",
+        "sha256": "c6348330013dbc6ec4ac261cc49b188f99ce51fcf57bd7bbc1c79d7ecfd0074e",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "07五方杯梁榮先負王天一",
+          "Round": "",
+          "Date": "2009年11月8日",
+          "Site": "深圳",
+          "Red": "梁榮",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "C68",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "8ceadb87c666136919d9835007289469f7c008c364c9b3564c085121bcf4e957.pgn",
+      "reason": "日期无法可靠解析；不从赛事名猜测",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00000075.pgn",
+        "sha256": "8ceadb87c666136919d9835007289469f7c008c364c9b3564c085121bcf4e957",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "16五方杯王天一先勝童豔忠",
+          "Round": "",
+          "Date": "2009年11月7日",
+          "Site": "深圳",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "童豔忠",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A39",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "b9137b098c3a5dc7b1ac321e7cbf182b1195c27f7ece1bc83cb66e65b06e93a7.pgn",
+      "reason": "日期无法可靠解析；不从赛事名猜测",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00000278.pgn",
+        "sha256": "b9137b098c3a5dc7b1ac321e7cbf182b1195c27f7ece1bc83cb66e65b06e93a7",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "19五方杯王天一先勝張學潮",
+          "Round": "",
+          "Date": "2009年11月8日",
+          "Site": "深圳",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "張學潮",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E32",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "7580c58a9ccc869f112e0de1a6ee8d012ab6a81926d647a6fc6ca50e4902b53f.pgn",
+      "reason": "日期无法可靠解析；不从赛事名猜测",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00002694.pgn",
+        "sha256": "7580c58a9ccc869f112e0de1a6ee8d012ab6a81926d647a6fc6ca50e4902b53f",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "五方杯王天一5分快棋先勝蔣川",
+          "Round": "",
+          "Date": "2009年11月9日",
+          "Site": "深圳",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "蔣川",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A26",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "7ad26525db9d790dca88f0cb6ff4d0200c4d24851cb78efea9c282a07bcee7b8.pgn",
+      "reason": "重复着法序列",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/中炮局/00003831.pgn",
+        "sha256": "7ad26525db9d790dca88f0cb6ff4d0200c4d24851cb78efea9c282a07bcee7b8",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年惠州華軒杯全國象棋甲級聯賽 江蘇南京珍珠泉 王斌 和 境之谷沈陽 王天一",
+          "Round": "",
+          "Date": "2009-06-20",
+          "Site": "",
+          "Red": "王斌",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C04",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "143d258868cff06df043cc9edc37153aed34e1546de1e8fc2268c4b4eae7e326.pgn",
+      "reason": "重复着法序列",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/仙人指路/00000018.pgn",
+        "sha256": "143d258868cff06df043cc9edc37153aed34e1546de1e8fc2268c4b4eae7e326",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年“惠州華軒杯”全國象棋甲級聯賽第5輪 20090701 惠州華軒杯 5-13 廣東莊玉庭 和 沈陽王天一",
+          "Round": "",
+          "Date": "20090701",
+          "Site": "",
+          "Red": "莊玉庭",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E04",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "5b84bf1e00f00df8ecae3d016c7a5669d4cb2f372fe27f1367f6c28285d9d680.pgn",
+      "reason": "重复着法序列",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/仙人指路/00000050.pgn",
+        "sha256": "5b84bf1e00f00df8ecae3d016c7a5669d4cb2f372fe27f1367f6c28285d9d680",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年“惠州華軒杯”全國象棋甲級聯賽第10輪 20090818 惠州華軒杯 10-1 湖北李雪松 和 沈陽王天一",
+          "Round": "",
+          "Date": "20090818",
+          "Site": "萬事達華僑酒店",
+          "Red": "李雪松",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "5328320fbdd1edaf6bd3315e4b187c9a246dabcfb814080069188016cd21db9f.pgn",
+      "reason": "重复着法序列",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/仙人指路/00000064.pgn",
+        "sha256": "5328320fbdd1edaf6bd3315e4b187c9a246dabcfb814080069188016cd21db9f",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年“惠州華軒杯”全國象棋甲級聯賽第13輪 20090822 惠州華軒杯 13-1 沈陽王天一 和 湖北李雪松",
+          "Round": "",
+          "Date": "20090822",
+          "Site": "萬事達華僑酒店",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "李雪松",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    },
+    {
+      "file": "212259efd708210facd5da35134c20830c44e87a2722a5cd2a38208defd123aa.pgn",
+      "reason": "重复着法序列",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/仙人指路/00000084.pgn",
+        "sha256": "212259efd708210facd5da35134c20830c44e87a2722a5cd2a38208defd123aa",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年“惠州華軒杯”全國象棋甲級聯賽第16輪 20091014 惠州華軒杯 16-18 沈陽王天一 勝 黑龍江趙國榮",
+          "Round": "",
+          "Date": "20091014",
+          "Site": "昌平境之谷",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "趙國榮",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      }
+    }
+  ],
+  "games": [
+    {
+      "file": "734d8f633f7d7d952aba195394eb98a3a4fe89b3c7a0bd7586c4b20a5a96506d.pgn",
+      "date": "2004-11-25",
+      "side": "w",
+      "sequence_sha256": "ddec18e1e85a02d53d35b9b07d69bf19f790536d4ac17f3a993b865d98ec6b91",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以開局分類/中炮局/00003188.pgn",
+        "sha256": "734d8f633f7d7d952aba195394eb98a3a4fe89b3c7a0bd7586c4b20a5a96506d",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2004年第13屆亞洲象棋錦標賽少年個人組第 7 輪 中國 王天一 勝 菲律賓 蔡培青 中炮過河車七路馬對屏風馬兩頭蛇",
+          "Round": "",
+          "Date": "20041125",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "蔡培青",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "C21",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.1438634163355899
+    },
+    {
+      "file": "32e51b9d27dbd364b3fb9d0a10f222b376bf214759633bed1c4b0306d63e4507.pgn",
+      "date": "2009-06-20",
+      "side": "b",
+      "sequence_sha256": "1b1906ca7b2dc853edef33ac1d44c217569ca43185bb62d2a0baf283f588a849",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001622.pgn",
+        "sha256": "32e51b9d27dbd364b3fb9d0a10f222b376bf214759633bed1c4b0306d63e4507",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R1 王斌(先和)王天一 中炮對屏風馬雙炮過河",
+          "Round": "",
+          "Date": "20-6-2009",
+          "Site": "",
+          "Red": "王斌",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C04",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4132388992718613
+    },
+    {
+      "file": "cf23a5343dff406efe009dda257fa65f2da75b779b644786aa63f4685065eda6.pgn",
+      "date": "2009-06-21",
+      "side": "w",
+      "sequence_sha256": "725fef0aa99d437f387520f8870369019907fa823795f0db1b2455d29c1dbc41",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001807.pgn",
+        "sha256": "cf23a5343dff406efe009dda257fa65f2da75b779b644786aa63f4685065eda6",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R2 王天一(先勝)陳富傑 對兵局",
+          "Round": "",
+          "Date": "21-6-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "陳富傑",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E46",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4135003931152057
+    },
+    {
+      "file": "94db2acd2fcf1c472d8b669923238973eb1f37e7b7f82ab5e3a17b3103175c0e.pgn",
+      "date": "2009-06-23",
+      "side": "w",
+      "sequence_sha256": "2cf9159b26b502bd5ff0ca5cc0cb3ebfa93f31abd1a4a30a3229db7673e0ff95",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001863.pgn",
+        "sha256": "94db2acd2fcf1c472d8b669923238973eb1f37e7b7f82ab5e3a17b3103175c0e",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R4 王天一(先和)程吉俊 上象對還中炮",
+          "Round": "",
+          "Date": "23-6-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "程吉俊",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A27",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.41402387731943036
+    },
+    {
+      "file": "67f87f4163e7285355780bb3e20dcf5f153fb255ed5e414c950480a5a29dba4a.pgn",
+      "date": "2009-07-01",
+      "side": "b",
+      "sequence_sha256": "9196820ef61396c9e7dd1198af9c2be8bf73471fa5865caa768fe4e8b5f4cc2c",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001884.pgn",
+        "sha256": "67f87f4163e7285355780bb3e20dcf5f153fb255ed5e414c950480a5a29dba4a",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R5 莊玉庭(先和)王天一 仙人指路",
+          "Round": "",
+          "Date": "1-7-2009",
+          "Site": "",
+          "Red": "莊玉庭",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E04",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.41612444974927304
+    },
+    {
+      "file": "9628bd1f4794fabb55de63aa139c97dd96389999bef15482b94a7d9a05f968f8.pgn",
+      "date": "2009-07-08",
+      "side": "w",
+      "sequence_sha256": "610cd2486696bcb99c18102ce0b4ff4e9022a5754a28666d8525e65340df5fde",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001909.pgn",
+        "sha256": "9628bd1f4794fabb55de63aa139c97dd96389999bef15482b94a7d9a05f968f8",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R6 王天一(先勝)孫勇徵 中炮局",
+          "Round": "",
+          "Date": "8-7-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "孫勇徵",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "C99",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.41797119115151254
+    },
+    {
+      "file": "a80a298116c69b466e73d35ba14db99e919c3f20aea3711e6ed71dd072d2b0ac.pgn",
+      "date": "2009-07-22",
+      "side": "w",
+      "sequence_sha256": "e7a561f212fb43d12016c34f08ac9cd245a859afc1e8407b93bdae689206619f",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001959.pgn",
+        "sha256": "a80a298116c69b466e73d35ba14db99e919c3f20aea3711e6ed71dd072d2b0ac",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R8 王天一(先和)武俊強 上馬對挺卒",
+          "Round": "",
+          "Date": "22-7-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "武俊強",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.42168929759169826
+    },
+    {
+      "file": "9a57969eb877ec08f128c9d78094515f9a8ace866750e4f1d288dc0eef4e2ddd.pgn",
+      "date": "2009-07-29",
+      "side": "b",
+      "sequence_sha256": "05b96948e0e342b836b66f1120294183bae115c0b4054a6fc03b896f947567cf",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001975.pgn",
+        "sha256": "9a57969eb877ec08f128c9d78094515f9a8ace866750e4f1d288dc0eef4e2ddd",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R9 苗利明(先勝)王天一 上象對過宮炮",
+          "Round": "",
+          "Date": "29-7-2009",
+          "Site": "",
+          "Red": "苗利明",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A34",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4235607355358351
+    },
+    {
+      "file": "cbb1486fe9914d1923c6b2daf12449fb155c714097cb1249c2f8fdcee1f2179c.pgn",
+      "date": "2009-08-02",
+      "side": "w",
+      "sequence_sha256": "274728e532c4032a4d0a70c9d066a8178bc1c2315f57f8e380a2afa3c14be9c8",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004198.pgn",
+        "sha256": "cbb1486fe9914d1923c6b2daf12449fb155c714097cb1249c2f8fdcee1f2179c",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)單德成 仙人指路卒底炮",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "單德成",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E25",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.424633855221992
+    },
+    {
+      "file": "0fda3628325d5424b47d5d9f3fa35f92ef860bb4931ed4cfb146a5912652f0dd.pgn",
+      "date": "2009-08-02",
+      "side": "w",
+      "sequence_sha256": "6f5355d1da646b6f21c996fc0609d687555c932969d739add6e9bd59bc1c28fc",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004199.pgn",
+        "sha256": "0fda3628325d5424b47d5d9f3fa35f92ef860bb4931ed4cfb146a5912652f0dd",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)金波 仙人指路卒底炮",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "金波",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.424633855221992
+    },
+    {
+      "file": "dfdf696d152c97fc566867064c74b71e47669ab144a7b2f815d82adba1eda571.pgn",
+      "date": "2009-08-02",
+      "side": "b",
+      "sequence_sha256": "a6d44404e4d293e27f29944da7917566d714ed87a26aa26ec8bec25d93a73673",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005403.pgn",
+        "sha256": "dfdf696d152c97fc566867064c74b71e47669ab144a7b2f815d82adba1eda571",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 鞠豔軍(先負)王天一 上馬對挺卒",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "鞠豔軍",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "A41",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.424633855221992
+    },
+    {
+      "file": "f3c96771205ada7eed94f933a94b1c556575560569c91f0cd0f81170557c7174.pgn",
+      "date": "2009-08-02",
+      "side": "b",
+      "sequence_sha256": "e0f25d964aef5bc17ef6922744335be6443af6303154d0a77b1b446d60ecf131",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005266.pgn",
+        "sha256": "f3c96771205ada7eed94f933a94b1c556575560569c91f0cd0f81170557c7174",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 金松(先和)王天一 對兵局",
+          "Round": "",
+          "Date": "2-8-2009",
+          "Site": "盤錦市",
+          "Red": "金松",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.424633855221992
+    },
+    {
+      "file": "f669cd204bf4da12d0af37109980110eec64a2fa2cf80ceb1b5f873da855f829.pgn",
+      "date": "2009-08-03",
+      "side": "w",
+      "sequence_sha256": "5e44377a125e7e2b603d8c0a44867ce816ed6c4f0fa1e74a83c4cd5eff46463c",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004200.pgn",
+        "sha256": "f669cd204bf4da12d0af37109980110eec64a2fa2cf80ceb1b5f873da855f829",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)馬權 對兵局",
+          "Round": "",
+          "Date": "3-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "馬權",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4249025596905495
+    },
+    {
+      "file": "531e0477e8e64498a17c48aed92d46c22e6d8103b64913f278e72cddd64d1758.pgn",
+      "date": "2009-08-03",
+      "side": "b",
+      "sequence_sha256": "913259aa358e1fb61204486f58ae16476e10e81718ca0801e91b786df2505aa0",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00005201.pgn",
+        "sha256": "531e0477e8e64498a17c48aed92d46c22e6d8103b64913f278e72cddd64d1758",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 郝繼超(先負)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "3-8-2009",
+          "Site": "盤錦市",
+          "Red": "郝繼超",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "E40",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4249025596905495
+    },
+    {
+      "file": "596f4a32cdabdf7dd5b3d68c6c2370a7761e99dff0935906c6b7450e43de9896.pgn",
+      "date": "2009-08-04",
+      "side": "b",
+      "sequence_sha256": "1b5c82a13fd6f9fda690b095d46c04e609537faab86315e597527ac324837251",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004120.pgn",
+        "sha256": "596f4a32cdabdf7dd5b3d68c6c2370a7761e99dff0935906c6b7450e43de9896",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 潘振波(先和)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "4-8-2009",
+          "Site": "盤錦市",
+          "Red": "潘振波",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E40",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.42517143419286796
+    },
+    {
+      "file": "7ddaf661da528a560677c3887fe593459899643449ba2960f8dea93e8d2a4ed5.pgn",
+      "date": "2009-08-04",
+      "side": "w",
+      "sequence_sha256": "86f985f5df72aa355a04390eebc0070ffd0deb02505a289cf0c7a75d31c7f84b",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004197.pgn",
+        "sha256": "7ddaf661da528a560677c3887fe593459899643449ba2960f8dea93e8d2a4ed5",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先勝)劉宗澤 五六炮對反宮馬",
+          "Round": "",
+          "Date": "4-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "劉宗澤",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "B44",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.42517143419286796
+    },
+    {
+      "file": "f15f65845b31faee576e43bd91bcebd8da1bf968e6d7e1db45797c754a80b002.pgn",
+      "date": "2009-08-04",
+      "side": "b",
+      "sequence_sha256": "a07a83c3e089f9395434afb6cc6ff408793e86f62aad5bb2c10ff89cb640714b",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00003056.pgn",
+        "sha256": "f15f65845b31faee576e43bd91bcebd8da1bf968e6d7e1db45797c754a80b002",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 姚洪新(先和)王天一 順手炮局",
+          "Round": "",
+          "Date": "4-8-2009",
+          "Site": "盤錦市",
+          "Red": "姚洪新",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "D03",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.42517143419286796
+    },
+    {
+      "file": "d9ef8103f9cf6698f7d52a3fabf06eb869dfa17ed7d39191c4a5522d9bce2f91.pgn",
+      "date": "2009-08-05",
+      "side": "w",
+      "sequence_sha256": "00115903b58d56f37c4b27ceb0a8fbdb70d4f07a7fa011d49ee6ed2f41dc1db2",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00004201.pgn",
+        "sha256": "d9ef8103f9cf6698f7d52a3fabf06eb869dfa17ed7d39191c4a5522d9bce2f91",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 王天一(先和)趙金成 仙人指路",
+          "Round": "",
+          "Date": "5-8-2009",
+          "Site": "盤錦市",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "趙金成",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E05",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4254404788365432
+    },
+    {
+      "file": "0fd5af973ada129f2db8f6e16a0ded2e7f183c66ad50890eb21b6de2379ab7be.pgn",
+      "date": "2009-08-05",
+      "side": "b",
+      "sequence_sha256": "0084ac81d9828e5a1e97a30e8e6b5458bad2cc00c595d717dfe94a030a4ac961",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00003606.pgn",
+        "sha256": "0fd5af973ada129f2db8f6e16a0ded2e7f183c66ad50890eb21b6de2379ab7be",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;遼寧省雪花純生杯象棋精英賽 李邁新(先負)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "5-8-2009",
+          "Site": "盤錦市",
+          "Red": "李邁新",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "C77",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4254404788365432
+    },
+    {
+      "file": "f6ecdd5a055e31c4f8f7bf7b75cf1b50319f10a620897df5c97987bbbcc920fa.pgn",
+      "date": "2009-08-18",
+      "side": "b",
+      "sequence_sha256": "f003610436b0a72314f633def76a255eef9eab5305eb6f0bea25bb409cc1a52f",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001640.pgn",
+        "sha256": "f6ecdd5a055e31c4f8f7bf7b75cf1b50319f10a620897df5c97987bbbcc920fa",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R10 李雪松(先和)王天一 對兵局",
+          "Round": "",
+          "Date": "18-8-2009",
+          "Site": "",
+          "Red": "李雪松",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.42895359114799275
+    },
+    {
+      "file": "62362e03b3cf31c60492740cefa343dcbf5ad663ee319b2e2dfac16a4737adc6.pgn",
+      "date": "2009-08-21",
+      "side": "b",
+      "sequence_sha256": "aac029f3c90aa93e702c2a7e78f3398a3cbb2f2e7149eac07d2c199f8be82b34",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001686.pgn",
+        "sha256": "62362e03b3cf31c60492740cefa343dcbf5ad663ee319b2e2dfac16a4737adc6",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R12 金波(先和)王天一 中炮對屏風馬",
+          "Round": "",
+          "Date": "21-8-2009",
+          "Site": "",
+          "Red": "金波",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C60",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4297684204224642
+    },
+    {
+      "file": "cb40118c26360e4ff25ee8b6e8979db3144adee3b0f6240bfe036e3f863c7e34.pgn",
+      "date": "2009-08-22",
+      "side": "w",
+      "sequence_sha256": "5d62d6dcbcfbf7a1a859f243f687cbeed23bac758be2637a371eef6d6eb53b9d",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001698.pgn",
+        "sha256": "cb40118c26360e4ff25ee8b6e8979db3144adee3b0f6240bfe036e3f863c7e34",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R13 王天一(先和)李雪松 對兵局",
+          "Round": "",
+          "Date": "22-8-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "李雪松",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E47",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.43004037399750844
+    },
+    {
+      "file": "f102d105c8ccb3eb762f4924277eb23ca7686175c65554c31b3329f6c3347315.pgn",
+      "date": "2009-09-16",
+      "side": "b",
+      "sequence_sha256": "2fd0f0249e7f1875b599ccef699f5c03c2b7d8069f270b8eebbdae706b410c36",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001747.pgn",
+        "sha256": "f102d105c8ccb3eb762f4924277eb23ca7686175c65554c31b3329f6c3347315",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R15 黨斐(先和)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "16-9-2009",
+          "Site": "",
+          "Red": "黨斐",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C77",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4368954267124935
+    },
+    {
+      "file": "2631e74af45c5bbb35d7ced86ddcaa3b16fd20c57b860355df95469c59ed600b.pgn",
+      "date": "2009-10-14",
+      "side": "w",
+      "sequence_sha256": "1fb2c1b270d09883c714d9b25e71d095bbb05b24bec5567e8589adce900901fa",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001757.pgn",
+        "sha256": "2631e74af45c5bbb35d7ced86ddcaa3b16fd20c57b860355df95469c59ed600b",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R16 王天一(先勝)趙國榮 仙人指路卒底炮",
+          "Round": "",
+          "Date": "14-10-2009",
+          "Site": "",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "趙國榮",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4447028969388492
+    },
+    {
+      "file": "55718371db0c6bb728959ce9f2d88e4eb3f73687d9eb9e406771f536054188bc.pgn",
+      "date": "2009-10-21",
+      "side": "b",
+      "sequence_sha256": "c2dfb55d0fc3b76b76650fdc2f2882227fb74611b0d52fa0f5437cd0aaee6b64",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/各地杯賽/00001768.pgn",
+        "sha256": "55718371db0c6bb728959ce9f2d88e4eb3f73687d9eb9e406771f536054188bc",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009;全國象棋甲級聯賽 R17 孫勇徵(先和)王天一 五七炮對屏風馬",
+          "Round": "",
+          "Date": "21-10-2009",
+          "Site": "",
+          "Red": "孫勇徵",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "C77",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.44667646819131374
+    },
+    {
+      "file": "f183b1f6d043ff68e626036b5b322252e0b215aa711d198a85cb150d3bd921ca.pgn",
+      "date": "2009-11-20",
+      "side": "w",
+      "sequence_sha256": "0747b50c011b48528f063f1f46328942b24d7147d0436e472ae31a6154a96795",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以賽事分類/世界智力運動會/00000324.pgn",
+        "sha256": "f183b1f6d043ff68e626036b5b322252e0b215aa711d198a85cb150d3bd921ca",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2009年第一屆全國智力運動會象棋青年男子團體賽第7輪 2009120 智運男團 7-1 北京王天一 勝 湖北黨  斐",
+          "Round": "",
+          "Date": "20091120-09：00",
+          "Site": "成都體院體育館",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "黨  斐",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A16",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.4552343188949959
+    },
+    {
+      "file": "d46f0842d65a33803f979386532fff944667e7f897e3bd60640efd67cf25e45a.pgn",
+      "date": "2010-05-07",
+      "side": "w",
+      "sequence_sha256": "c07e60175a87d2ad21b6660c61ee0deafb312de8933a30e8dd683659adf77136",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00001349.pgn",
+        "sha256": "d46f0842d65a33803f979386532fff944667e7f897e3bd60640efd67cf25e45a",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年“伊泰杯”全國象棋精英賽第6輪 20100507 伊泰杯 6-5 北京王天一 負 廣東許銀川",
+          "Round": "",
+          "Date": "20100507-15:00",
+          "Site": "鄂爾多斯",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "A15",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "train",
+      "time_weight": 0.5062788144509177
+    },
+    {
+      "file": "1c7e2c3ee4c6387af767e77b40b3b1955dcb39d30cd33a930a073a3dbbf1b09d.pgn",
+      "date": "2010-05-24",
+      "side": "w",
+      "sequence_sha256": "248e9b316efc6823ec44fcbabeb289737ff6e1885b82989e52dd679cd9bfa782",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002988.pgn",
+        "sha256": "1c7e2c3ee4c6387af767e77b40b3b1955dcb39d30cd33a930a073a3dbbf1b09d",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年第04屆全國體育大會 第256局 遼寧省 王天一 負 廣東省 許銀川",
+          "Round": "菴08謫",
+          "Date": "2010-05-24 13:00",
+          "Site": "合肥聖大國際酒店",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "0-1",
+          "ECCO": "E36",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.5117527399106216
+    },
+    {
+      "file": "ff2e419c154e715e88d13818b7432404d703ac93ed60b6d37e34ac334dbebf0c.pgn",
+      "date": "2010-08-14",
+      "side": "b",
+      "sequence_sha256": "fcd803ff6ab0ec3b8f6aecce56f094a3976022fe49a11c09e21990987ca934d0",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002962.pgn",
+        "sha256": "ff2e419c154e715e88d13818b7432404d703ac93ed60b6d37e34ac334dbebf0c",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年楠溪江杯全國象棋甲級聯賽 第232局 廣東碧桂園 許銀川 勝 境之谷瀋陽 王天一",
+          "Round": "菴10謫",
+          "Date": "2010-08-14",
+          "Site": "浙江永嘉",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1-0",
+          "ECCO": "A42",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.5389991680915475
+    },
+    {
+      "file": "718dfee1aa836016dd1b3be02c27accb5781ff1e016ab3c721d7fd73d0bc6800.pgn",
+      "date": "2010-08-17",
+      "side": "w",
+      "sequence_sha256": "09caa897b79155b96f4f85b6d3b7574cbf34b198729914dce1fe7d1241495655",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002957.pgn",
+        "sha256": "718dfee1aa836016dd1b3be02c27accb5781ff1e016ab3c721d7fd73d0bc6800",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年楠溪江杯全國象棋甲級聯賽 第229局 境之谷瀋陽 王天一 和 廣東碧桂園 許銀川",
+          "Round": "菴13謫",
+          "Date": "2010-08-17 13:00",
+          "Site": "浙江永嘉",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A26",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.5400230371303899
+    },
+    {
+      "file": "5b6ee6e4ca56df163583e9c2c47675f68bc0ae9bf231d10c9ff0b23e160615bf.pgn",
+      "date": "2010-09-16",
+      "side": "w",
+      "sequence_sha256": "dbe343ea4360e0323e8c3de2348edfd62a315903e5f1bfece9c716ab04189e48",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00002527.pgn",
+        "sha256": "5b6ee6e4ca56df163583e9c2c47675f68bc0ae9bf231d10c9ff0b23e160615bf",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2010年第04屆楊官璘杯全國象棋公開賽 第03輪 北京 王天一 和 廣東 許銀川",
+          "Round": "",
+          "Date": "2010-09-16 09:0",
+          "Site": "楊官磷象棋館",
+          "Red": "王天一",
+          "RedTeam": "",
+          "Black": "許銀川",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A15",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.5503693097850119
+    },
+    {
+      "file": "4728d7e7952e07adfb98535efeb6f72e3140c388c9508a2c9e4cb15402070a0e.pgn",
+      "date": "2012-05-10",
+      "side": "b",
+      "sequence_sha256": "66e33ac83e68415fa6d8d05db3f80f85db29d33c3a1f5966a50c16e83342fc29",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00003542.pgn",
+        "sha256": "4728d7e7952e07adfb98535efeb6f72e3140c388c9508a2c9e4cb15402070a0e",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2012年伊泰杯全國象棋甲級聯賽 第98局 廣東碧桂園 許銀川 和 北京威凱建設 王天一",
+          "Round": "菴03謫",
+          "Date": "2012-05-10 13:00",
+          "Site": "呼和浩特",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A43",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.8054565112598023
+    },
+    {
+      "file": "b3648a8a7b0d49bdbc1102184af212abd3b6b755ce4c8963e40d944b8766723d.pgn",
+      "date": "2012-10-15",
+      "side": "b",
+      "sequence_sha256": "a6ecbc668651c2d27005435c704d1ef976c552b1e811c9a1c565ecc04b5b9450",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00003154.pgn",
+        "sha256": "b3648a8a7b0d49bdbc1102184af212abd3b6b755ce4c8963e40d944b8766723d",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2012年磐安偉業杯全國象棋個人賽 第41局 廣東碧桂園象棋隊 許銀川 和 北京威凱建設象棋隊 王天一",
+          "Round": "菴06謫",
+          "Date": "2012-10-15 13:00",
+          "Site": "浙江磐安縣偉業大酒店",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "E21",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 0.890122028736298
+    },
+    {
+      "file": "2e42e97c6832389028b87ee16c735b3b5f562af77b2f2aa222b90e926376753b.pgn",
+      "date": "2013-04-17",
+      "side": "b",
+      "sequence_sha256": "8b303ae13df70f85a7f95a09a5b72324fbc47a8c8e9e211693efdc49f10e352d",
+      "source": {
+        "source_path": "Yvonne761-Chinese-Chess-Practical-Dataset-368a47a/Dataset/對局/大師對局/以棋手分類/許銀川/00003134.pgn",
+        "sha256": "2e42e97c6832389028b87ee16c735b3b5f562af77b2f2aa222b90e926376753b",
+        "tags": {
+          "Game": "Chinese Chess",
+          "Event": "2013年第05屆句容茅山·餘坤杯全國象棋冠軍邀請賽 第3局 廣東 許銀川 和 北京 王天一",
+          "Round": "菴01謫",
+          "Date": "2013-04-17 09:30",
+          "Site": "江蘇省句容市",
+          "Red": "許銀川",
+          "RedTeam": "",
+          "Black": "王天一",
+          "BlackTeam": "",
+          "Result": "1/2-1/2",
+          "ECCO": "A60",
+          "FEN": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+        }
+      },
+      "split": "test",
+      "time_weight": 1.0
+    }
+  ],
+  "plugin_records": 1143,
+  "plugin_sha256": "aca15b1d416eec584d75537653d5b2c6f4b30e87029466c0f5573da3e14af01f",
+  "validation": "最新20%整盘留出；尚未进行棋风预测准确率或对弈棋力验收；无同期棋手基线"
+}

@@ -10,7 +10,7 @@ if ($LASTEXITCODE -ne 0) { throw '无法读取源码文件清单。' }
 $ignored = @($paths | & git -c "safe.directory=$($projectRoot.Replace('\','/'))" -c core.quotepath=false -C $projectRoot check-ignore --no-index --stdin)
 if ($LASTEXITCODE -gt 1) { throw '无法校验忽略规则。' }
 $paths = @($paths | Sort-Object -Unique | Where-Object {
-    $_ -notin $ignored -and ($_ -match '^(src|tests|tools|training|docs|community-experience|\.github)/' -or
+    $_ -notin $ignored -and ($_ -match '^(src|tests|tools|training|docs|research|community-experience|\.github)/' -or
         $_ -match '^([^/]+\.md|LICENSE|中国象棋\.(sln|vcxproj|vcxproj\.filters)|\.gitignore|\.gitattributes)$')
 })
 if ($paths.Count -eq 0) { throw '源码清单为空。' }
