@@ -1,6 +1,11 @@
 # 中国象棋
 
-Windows 玩家可直接[下载王天一历史棋风 v5 安装版](https://github.com/Gnt191612/Chinese-Chess/raw/refs/heads/main/downloads/v0.5.0-wang.1/Chinese-Chess-Wang-Style-Setup.exe)，不需要 VS、Python 或单独下载模型。SHA256：`d7cc20b5462b59780f93014336087dccaebae34ff5b54de4e72215e86d0529d0`。
+Windows 玩家可直接下载 **v0.5.1 走子与落子特效版**，两种安装包任选其一，不需要 VS 或 Python：
+
+- [标准版安装包](https://github.com/Gnt191612/Chinese-Chess/releases/download/v0.5.1/Chinese-Chess-Setup.exe)：玩家执红，使用默认 AI。
+- [王天一历史棋风体验版安装包](https://github.com/Gnt191612/Chinese-Chess/releases/download/v0.5.1/Chinese-Chess-Wang-Style-Setup.exe)：相同的新动画，附原有 v5 棋风参数，与标准版分目录安装。本次没有升级棋风模型。
+
+棋子轻提后贴盘滑行，普通落子在交叉点旁留下短暂的半透明回纹；吃子、将军仍用各自的字章。两种安装包的 SHA-256 见[本次发布说明](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.5.1)。
 
 新增[王天一历史棋风体验版 v5](research/wang-tianyi/policy-v5/README.md)：玩家执红，黑方在原搜索复核过的候选中参考真实比赛的应手偏好；训练资料截至2024年4月6日。它是历史比赛风格插件，不代表本人参与或本人棋力。
 
@@ -18,7 +23,7 @@ Windows 玩家可直接[下载王天一历史棋风 v5 安装版](https://github
 
 首次开源的仓库资料、发布范围和确认事项见 [GitHub发布准备](docs/GITHUB_PUBLICATION.md)。玩家成品只提供 `中国象棋-Setup.exe` 安装版，不提供便携ZIP；安装包的验证与发布状态见 [安装版说明](docs/PORTABLE_PACKAGE.md)。不附已训练模型。
 
-玩家下载入口：[Windows安装版 Releases](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.1.0-rc.1)。下载附件 `Chinese-Chess-Setup.exe`，按中文向导安装即可；不需要开发环境。GitHub上传会移除中文附件名，线上使用英文名称，与本地“中国象棋-Setup.exe”内容相同。首版为候选版，功能与测试范围详见版本说明。
+玩家下载入口：[当前 Windows 安装版](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.5.1)。标准版附件名为 `Chinese-Chess-Setup.exe`，按中文向导安装即可。若需复现最早的版本，可查阅[首版候选安装包](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.1.0-rc.1)。
 
 ## 项目特色与发展计划
 

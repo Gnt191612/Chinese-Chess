@@ -49,6 +49,17 @@ static void PlayerPawn(GameLogic& game) {
 }
 
 int main(int argc, char** argv) {
+    {
+        GameLogic game; game.Initialize();
+        const auto first = game.GetBoard().GetHash();
+        game.HandleClick(470,470); game.HandleClick(290,470);
+        assert(game.IsAnimating() && game.UpdatePresentation()==0);
+        game.m_animationStartedAt -= std::chrono::milliseconds(321);
+        assert(game.UpdatePresentation()==1 && game.HasTacticalEffect() && !game.IsAnimating());
+        game.AIPlay(); // 回纹仍在时，黑方就能开始应手。
+        assert(game.IsAIThinking() && game.UpdatePresentation()==0);
+        assert(game.UndoTurn() && game.GetBoard().GetHash()==first && !game.HasTacticalEffect());
+    }
     for (bool mirror : {false, true}) {
         ChessBoard board = CheckingBoard(mirror);
         Cycle(board, mirror); Cycle(board, mirror);

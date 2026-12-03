@@ -5,10 +5,13 @@
 #ifndef StyleRoot
   #define StyleRoot "..\..\research\wang-tianyi\policy-v5"
 #endif
+#ifndef PackageVersion
+  #define PackageVersion "0.5.0"
+#endif
 [Setup]
 AppId={{6F2C6581-A34E-487C-8692-AF5A332CD3A1}
 AppName=中国象棋-王天一历史棋风实验
-AppVersion=0.5.0
+AppVersion={#PackageVersion}
 AppPublisher=Gnt191612
 DefaultDirName={localappdata}\Programs\ChineseChessStyle
 DefaultGroupName=中国象棋-棋风实验

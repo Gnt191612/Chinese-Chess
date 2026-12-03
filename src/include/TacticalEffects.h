@@ -2,16 +2,17 @@
 #include <graphics.h>
 #include <chrono>
 #include <cmath>
+#include "MovePatina.h"
 
 // 纯展示层，不延长走子锁定，不参与规则或缓存。
 class TacticalEffects {
 public:
     void Start(int event, int x, int y, int generalX, int generalY) {
-        m_event = event & 6; m_x = x; m_y = y; m_generalX = generalX; m_generalY = generalY;
+        m_event = event & 7; m_x = x; m_y = y; m_generalX = generalX; m_generalY = generalY;
         m_started = std::chrono::steady_clock::now();
     }
     void Clear() { m_event = 0; }
-    static double DurationSeconds(int event) { return event & 4 ? 0.85 : event & 2 ? 0.65 : 0; }
+    static double DurationSeconds(int event) { return event & 4 ? 0.85 : event & 2 ? 0.65 : event & 1 ? 0.20 : 0; }
     static double RevealAt(int event, double time) {
         const double duration = DurationSeconds(event);
         if (time <= 0 || time >= duration) return 0;
@@ -23,6 +24,14 @@ public:
     void Draw() const { DrawAt(Elapsed()); }
     void DrawAt(double time) const {
         if (!m_event || time < 0 || time >= DurationSeconds(m_event)) return;
+        if (m_event == 1) {
+            // 普通落子只留一圈短促回纹，可在对方思考或下一次点击时自然消退。
+            const double u = time / DurationSeconds(1), strength = (1-u)*(1-u);
+            const double radius = 28 + 7*(1-strength);
+            MovePatina::ArcWash(m_x, m_y, radius, .78*strength, .8, .6, false);
+            MovePatina::ArcWash(m_x, m_y, radius+1.7, .43*strength, .8, .6, true);
+            return;
+        }
         setbkmode(TRANSPARENT);
         if ((m_event & 2) && time < 0.7) {
             const double p = time / 0.7;

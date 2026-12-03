@@ -73,9 +73,9 @@ int main() {
     assert(SoundEffects::MakeWave(2).size() == 44 + 22050 * 280 / 1000 * 2);
     assert(SoundEffects::MakeWave(6).size() == 44 + 22050 * 640 / 1000 * 2);
     TacticalEffects tactical;
-    tactical.Start(1, 290, 290, 290, 50); assert(!tactical.IsActive());
+    tactical.Start(1, 290, 290, 290, 50); assert(tactical.IsActive());
     tactical.Start(6, 230, 230, 290, 50); assert(tactical.IsActive());
-    assert(TacticalEffects::DurationSeconds(1) == 0);
+    assert(TacticalEffects::DurationSeconds(1) == 0.20);
     assert(TacticalEffects::DurationSeconds(2) == 0.65);
     assert(TacticalEffects::DurationSeconds(4) == 0.85);
     assert(TacticalEffects::DurationSeconds(6) == 0.85);
@@ -172,6 +172,31 @@ int main() {
     MoveEffects::Draw(*display.GetPiece(7, 9), moving, 0.5);
     assert(display.GetHash() == original);
     saveimage(_T("tests\\move-preview.png"));
+    // 在离屏双缓冲里实绘完整马步和落定，验证端点复原、回纹只动落点附近。
+    IMAGE stages(940,700), baseline(940,700);
+    SetWorkingImage(&stages);
+    for (int i=0; i<=12; ++i) {
+        cleardevice(); display.DrawWithSelection(-1,-1,moving.fromX,moving.fromY);
+        MoveEffects::Draw(*display.GetPiece(7,9),moving,i/12.0);
+        TCHAR path[80]; _stprintf_s(path,_T("tests\\motion-%02d.png"),i); saveimage(path,&stages);
+    }
+    assert(display.MovePiece(7,9,6,7));
+    SetWorkingImage(&baseline); cleardevice(); display.DrawWithSelection(-1,-1); GdiFlush();
+    assert(std::memcmp(GetImageBuffer(&baseline),GetImageBuffer(&stages),940*700*sizeof(DWORD))==0);
+    SetWorkingImage(&stages); tactical.Start(1,410,470,-100,-100);
+    for (int i=0; i<=6; ++i) {
+        putimage(0,0,&baseline); tactical.DrawAt(i/30.0); GdiFlush();
+        int changed=0;
+        for (int y=0;y<700;++y) for (int x=0;x<940;++x) {
+            int n=y*940+x;
+            if (GetImageBuffer(&stages)[n]==GetImageBuffer(&baseline)[n]) continue;
+            ++changed; assert(std::abs(x-410)<=39 && std::abs(y-470)<=39);
+        }
+        if (i==0) assert(changed>50);
+        if (i==6) assert(changed==0);
+        TCHAR path[80]; _stprintf_s(path,_T("tests\\land-%02d.png"),i); saveimage(path,&stages);
+    }
+    SetWorkingImage(nullptr);
     closegraph();
     std::cout << "开局路线、胜利生命周期和音效测试通过。\n";
 }

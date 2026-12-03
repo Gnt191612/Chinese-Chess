@@ -149,6 +149,7 @@
     <ClInclude Include="src\include\VictoryEffects.h" />
     <ClInclude Include="src\include\TacticalEffects.h" />
     <ClInclude Include="src\include\MoveEffects.h" />
+    <ClInclude Include="src\include\MovePatina.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\core\AIEngine.cpp" />
