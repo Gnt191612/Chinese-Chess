@@ -1,5 +1,13 @@
 # 中国象棋
 
+想换一位棋风对手？**第五轮棋风试玩版（Windows x64）**已经开放。直接安装，可与标准版及彼此共存：
+
+- [王天一棋风试玩](https://github.com/Gnt191612/Chinese-Chess/releases/download/v0.6.0-preview.1/Chinese-Chess-Wang-Preview-Setup.exe) · 保留历史布局并试验新的选招倾向，不替换原 v5。
+- [许银川棋风试玩](https://github.com/Gnt191612/Chinese-Chess/releases/download/v0.6.0-preview.1/Chinese-Chess-Xu-Preview-Setup.exe) · 以许银川早年正式比赛为训练资料。
+- [郑惟桐棋风试玩](https://github.com/Gnt191612/Chinese-Chess/releases/download/v0.6.0-preview.1/Chinese-Chess-Zheng-Preview-Setup.exe) · 从正式对局学习同档好棋间的选择，补充了中局训练样本。
+
+这是非官方历史棋风实验，不表示本人参与或已通过棋风还原验收。玩家执红、AI 执黑。[模型说明与证据](plugins/styles/preview-1/README.md) · [试玩发布页](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.6.0-preview.1)。
+
 Windows 玩家可直接下载 **v0.5.1 走子与落子特效版**，两种安装包任选其一，不需要 VS 或 Python：
 
 - [标准版安装包](https://github.com/Gnt191612/Chinese-Chess/releases/download/v0.5.1/Chinese-Chess-Setup.exe)：玩家执红，使用默认 AI。
@@ -13,7 +21,7 @@ Windows 玩家可直接下载 **v0.5.1 走子与落子特效版**，两种安装
 
 一款以本地人机对弈为核心、重视棋力、响应速度与真人体验平衡的中国象棋程序。
 
-[许银川、郑惟桐候选插件研究](research/player-extensions.md)已各自训练并公开完整评价；两者尚未通过棋风上线门槛，不提供玩家安装包。
+[许银川、郑惟桐首批研究记录](research/player-extensions.md)保留当时未通过的结果；本页顶部的安装包是之后的第五轮试玩，不是对首批结果重新定级。
 
 详细的功能、设计目标与验证状态见 [FEATURES.md](FEATURES.md)。
 
@@ -21,7 +29,7 @@ Windows 玩家可直接下载 **v0.5.1 走子与落子特效版**，两种安装
 
 [开发与训练安装版dev.2](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.2.0-dev.2)另附固定皮卡鱼教师、匹配NNUE、GPL源码许可及CCPD档案；先配置官方开发依赖，再启用训练环境。具体步骤与独立许可见[训练快速开始](docs/TRAINING_QUICKSTART.md)，不自动开始训练，不声称第三方文件为MIT或任意新机无需配置即可训练。
 
-首次开源的仓库资料、发布范围和确认事项见 [GitHub发布准备](docs/GITHUB_PUBLICATION.md)。玩家成品只提供 `中国象棋-Setup.exe` 安装版，不提供便携ZIP；安装包的验证与发布状态见 [安装版说明](docs/PORTABLE_PACKAGE.md)。不附已训练模型。
+首次开源的仓库资料、发布范围和确认事项见 [GitHub发布准备](docs/GITHUB_PUBLICATION.md)。玩家成品仅提供安装版，不提供便携 ZIP；[标准安装版](docs/PORTABLE_PACKAGE.md)不附棋风模型，各棋风试玩包分别附对应的实验参数。
 
 玩家下载入口：[当前 Windows 安装版](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.5.1)。标准版附件名为 `Chinese-Chess-Setup.exe`，按中文向导安装即可。若需复现最早的版本，可查阅[首版候选安装包](https://github.com/Gnt191612/Chinese-Chess/releases/tag/v0.1.0-rc.1)。
 
@@ -32,10 +40,10 @@ Windows 玩家可直接下载 **v0.5.1 走子与落子特效版**，两种安装
 从大学生C++大作业逐步完善而来，面向学习象棋、棋类人工智能与开源算法研究。当前特色是本地限时搜索、轻量棋理评估、常见开局的多样应对、无限悔棋、续局切换和传统木质交互；不以浅搜索冒充“人类思考”，也不宣称已经达到顶级引擎水平。
 
 - **社区经验共建**：欢迎用户自愿提交本地经验库，按[经验贡献说明](docs/EXPERIENCE_CONTRIBUTIONS.md)通过Issue附件提出贡献。未经审查的记录不直接纳入发布库，不自动上传个人对局；当前经验只帮助候选排序，不等于模型训练。初始公共库为空，不纳入维护者个人经验。
-- **棋风配置插件（计划）**：分析有合法使用来源的知名棋手对局，提取开局、攻守、交换与计划偏好，让用户以后下载配置体验不同棋风。首期考虑轻量配置而非外部DLL；实时搜索与规则优先，插件只影响安全且评分接近的候选。接口、下载管理和具体棋手插件尚未实现。
+- **棋风插件（公开试玩）**：首批三款轻量参数已可下载，不加载第三方 DLL。搜索与规则优先，棋风只在引擎允许的候选之间调整概率。三个安装包独立运行，未提供游戏内下载管理器。
 - **进一步训练（计划）**：使用皮卡鱼（Pikafish）等强引擎及其评估网络作为离线教师，结合真实棋谱与经过验证的社区数据，训练轻量局面价值和人类选择先验；不是直接把对局经验文件灌入模型，也不把多教师原始分数简单平均。教师训练尚未开始，未来模型按数据与教师许可单独审查，暂不声明商业可用。
 
-棋风研究的候选示例包括胡荣华、许银川、吕钦、柳大华、赵国荣、徐天红等棋手。此处仅说明后续研究方向，不代表已有对应模型、本人参与或授权，也不承诺与本人对弈等效。具体人选以数据许可、分析结果和测试为准，不使用未经授权的肖像或背书。
+除已公开试玩的三位外，胡荣华、吕钦、柳大华、赵国荣、徐天红等仅为后续研究方向，不代表已有对应模型、本人参与或授权，也不承诺与本人对弈等效。
 
 开源候选版本为 `v0.1.0-rc.1`，更新内容见 [CHANGELOG.md](CHANGELOG.md)。当前开局库含168条黑方局面／候选记录；中炮过河车急进中兵两条分支延伸至第10、12回合，其他体系仍按各自已核对的覆盖范围处理。
 
@@ -147,7 +155,7 @@ tests\TimingTest.exe
 
 第三方来源和许可状态记录在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本项目自行编写的程序源码和文档采用 [MIT许可证](LICENSE)。该许可证不覆盖CCPD原始数据、第三方教师引擎、Pikafish NNUE权重或其他外部材料。
 
-未来训练得到的轻量模型在完成独立许可审查前，不声明可用于商业用途，也不会默认作为MIT源码的一部分发布。源码已公开至 [Gnt191612/Chinese-Chess](https://github.com/Gnt191612/Chinese-Chess)，安装版通过Releases分发；最终模型、原始数据和个人经验库尚未公开分发。
+源码已公开至 [Gnt191612/Chinese-Chess](https://github.com/Gnt191612/Chinese-Chess)，安装版通过 Releases 分发。棋风试玩包附轻量选招参数，但不声明参数可商用，也不将其标为 MIT；试玩包不附原始棋谱、教师权重或个人经验库。
 
 ## 许可证
 

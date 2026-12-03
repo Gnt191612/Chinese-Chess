@@ -19,4 +19,5 @@ research/wang-tianyi/policy-v4/models/*.xqpolicy text eol=lf
 research/wang-tianyi/policy-v5/models/*.xqpolicy text eol=lf
 research/xu-yinchuan/policy-v1/models/*.xqpolicy text eol=lf
 research/zheng-weitong/policy-v1/models/*.xqpolicy text eol=lf
+plugins/styles/preview-1/*/*.xqpolicy binary
 
